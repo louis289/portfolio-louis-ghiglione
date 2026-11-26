@@ -73,6 +73,11 @@ export function initSettingsUI() {
     window.dispatchEvent(new CustomEvent('request-a11y', { detail: 'true' }));
     syncUI();
   });
+
+  document.getElementById('btn-lock-site')?.addEventListener('click', async () => {
+    const { lockSite } = await import('./auth.js');
+    lockSite();
+  });
 }
 
 function syncUI() {

@@ -64,6 +64,7 @@ Dans la section `"welcome"`, la clé `"pitch_placeholder"` vous permet d'intégr
 2. **Circuit Canvas** : Arrière-plan animé génératif.
 3. **Data Binding** : Le JS (`i18n.js`) scanne les balises contenant `data-bind="href:config.cv_url; src:config.avatar_url"` et injecte dynamiquement les valeurs du JSON.
 4. **Fallback Navigation (Anti-Crash)** : Si le site est ouvert en local sans serveur web (double-clic `file:///`), le chargement de la navigation échouera par sécurité (CORS). Une fenêtre popup ("Fallback") apparaîtra alors automatiquement pour proposer au recruteur de télécharger directement votre Portfolio PDF global !
+5. **Protection par mot de passe** : Écran d'accueil sécurisé (lockscreen glassmorphism) protégeant les données personnelles. Mot de passe par défaut : `n7` (ou `cam2026`). Déverrouillage automatique possible via paramètre d'URL (ex: `?pwd=n7`) idéal pour la soumission sur Moodle.
 
 ## ⚡️ Déploiement & Hébergement
 

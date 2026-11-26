@@ -43,7 +43,8 @@
           "i18nTitle": "mobility.d3_title",
           "i18nDesc": "mobility.d3_desc"
         }
-      ]
+      ],
+      "site_password": "n7"
     },
     "nav": {
       "welcome": "Welcome",
@@ -1041,7 +1042,9 @@
       "a11y_off": "Standard",
       "a11y_on": "Accessible",
       "download": "Download",
-      "download_btn": "Download Portfolio as PDF"
+      "download_btn": "Download Portfolio as PDF",
+      "security": "Security & Access",
+      "lock_btn": "Lock Portfolio"
     },
     "footer_custom": "Portfolio of Louis Ghiglione",
     "footer_credits": "Created by Louis Ghiglione based on the CAM course guidelines 2026/2027 for FISA students (CAREERS AND MANAGEMENT - Fabienne Iché & Genevieve Casey) and the AI tool Antigravity. <br/> <a href=\"https://github.com/louis289/portfolio-louis-ghiglione.git\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--color-accent);\">Clone the Original GitHub Repo</a>",
@@ -1357,7 +1360,8 @@
           "i18nTitle": "mobility.d3_title",
           "i18nDesc": "mobility.d3_desc"
         }
-      ]
+      ],
+      "site_password": "n7"
     },
     "nav": {
       "welcome": "Accueil",
@@ -2353,7 +2357,9 @@
       "a11y_off": "Standard",
       "a11y_on": "Accessible",
       "download": "Télécharger",
-      "download_btn": "Télécharger le Portfolio en PDF"
+      "download_btn": "Télécharger le Portfolio en PDF",
+      "security": "Sécurité & Accès",
+      "lock_btn": "Verrouiller le Portfolio"
     },
     "footer_custom": "Portfolio de Louis Ghiglione",
     "footer_credits": "Créé par Louis Ghiglione en s'appuyant sur les consignes du cours de CAM 2026/2027 pour les étudiants FISA (CAREERS AND MANAGEMENT - Fabienne Iché & Genevieve Casey) et l'outil d'IA antigravity. <br/> <a href=\"https://github.com/louis289/portfolio-louis-ghiglione.git\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--color-accent);\">Lien du Github originel à cloner</a>",
