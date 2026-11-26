@@ -44,7 +44,13 @@
           "i18nDesc": "mobility.d3_desc"
         }
       ],
-      "site_password": "n7"
+      "site_password": "n7",
+      "passwords": {
+        "TtHhygQB": "Recruiter / Employer",
+        "N7cam2026/l": "CAM Evaluator S5",
+        "n7": "N7 Student / Standard",
+        "cam2026": "CAM General"
+      }
     },
     "nav": {
       "welcome": "Welcome",
@@ -1003,7 +1009,9 @@
       "download": "Download",
       "download_btn": "Download Portfolio as PDF",
       "security": "Security & Access",
-      "lock_btn": "Lock Portfolio"
+      "lock_btn": "Lock Portfolio",
+      "analytics": "Analytics & Tracking",
+      "analytics_btn": "Recruiter Insights Dashboard"
     },
     "footer_custom": "Portfolio of Louis Ghiglione",
     "footer_credits": "Created by Louis Ghiglione based on the CAM course guidelines 2026/2027 for FISA students (CAREERS AND MANAGEMENT - Fabienne Iché & Genevieve Casey) and the AI tool Antigravity. <br/> <a href=\"https://github.com/louis289/portfolio-louis-ghiglione.git\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--color-accent);\">Clone the Original GitHub Repo</a>",
@@ -1320,7 +1328,13 @@
           "i18nDesc": "mobility.d3_desc"
         }
       ],
-      "site_password": "n7"
+      "site_password": "n7",
+      "passwords": {
+        "TtHhygQB": "Recruteur Entreprise Ciblée",
+        "N7cam2026/l": "Évaluateur CAM FISA S5",
+        "n7": "Accès N7 Standard",
+        "cam2026": "Accès CAM Général"
+      }
     },
     "nav": {
       "welcome": "Accueil",
@@ -2277,7 +2291,9 @@
       "download": "Télécharger",
       "download_btn": "Télécharger le Portfolio en PDF",
       "security": "Sécurité & Accès",
-      "lock_btn": "Verrouiller le Portfolio"
+      "lock_btn": "Verrouiller le Portfolio",
+      "analytics": "Suivi des Recruteurs & Analytics",
+      "analytics_btn": "Tableau de Bord Recruteurs"
     },
     "footer_custom": "Portfolio de Louis Ghiglione",
     "footer_credits": "Créé par Louis Ghiglione en s'appuyant sur les consignes du cours de CAM 2026/2027 pour les étudiants FISA (CAREERS AND MANAGEMENT - Fabienne Iché & Genevieve Casey) et l'outil d'IA antigravity. <br/> <a href=\"https://github.com/louis289/portfolio-louis-ghiglione.git\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--color-accent);\">Lien du Github originel à cloner</a>",

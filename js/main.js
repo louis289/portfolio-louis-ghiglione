@@ -16,6 +16,7 @@ import { renderDynamicContent } from './renderer.js';
 import { initLuminanceEngine, evaluateLuminance } from './luminance.js';
 import { initContactExport } from './contact-export.js';
 import { initAuth }      from './auth.js';
+import { initAnalytics } from './analytics.js';
 
 /** Tries to init the Leaflet map; safe to call multiple times. */
 async function tryInitMap() {
@@ -47,8 +48,9 @@ function initFilters() {
 }
 
 document.addEventListener('DOMContentLoaded', async () => {
-  // 0. Password Protection Gate
+  // 0. Password Protection Gate & Analytics Tracking
   initAuth();
+  initAnalytics();
 
   // 0.5. Initialize theme (light/dark mode), luminance engine and accessibility
   initTheme();

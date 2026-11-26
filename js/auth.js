@@ -1,66 +1,114 @@
 /**
- * auth.js — Client-side Password Protection & Access Gate
- * Protects portfolio data from unauthorized public browsing while allowing easy evaluation access.
- * Supports:
- * - Direct access via URL param: ?pwd=n7 (or ?access=n7 or ?key=n7)
- * - Session persistence via sessionStorage & localStorage
- * - Sleek glassmorphic lockscreen overlay
+ * auth.js — Multi-Password Authentication & Identification System
+ * Manages access levels for different recruiters and evaluators.
+ * Tracks who unlocked the site to feed the analytics system.
  */
 
 const AUTH_STORAGE_KEY = 'portfolio_auth_status';
+const USER_STORAGE_KEY = 'portfolio_auth_user';
 
-// Default accepted passwords (lowercase comparison)
-const DEFAULT_PASSWORDS = ['n7', 'cam2026', 'enseeiht', 'louis289', 'inp'];
+// Predefined password profiles
+export const PASSWORD_PROFILES = {
+  'tthhygqb': {
+    id: 'recruiter_tthhygqb',
+    code: 'TtHhygQB',
+    label: 'Recruteur Entreprise (TtHhygQB)',
+    role: 'recruiter',
+    company: 'Entreprise Ciblée'
+  },
+  'n7cam2026/l': {
+    id: 'evaluator_n7cam',
+    code: 'N7cam2026/l',
+    label: 'Évaluateur CAM FISA S5 (N7cam2026/l)',
+    role: 'evaluator',
+    company: 'INP-ENSEEIHT'
+  },
+  'n7': {
+    id: 'student_n7',
+    code: 'n7',
+    label: 'Accès Standard N7',
+    role: 'student',
+    company: 'INP-ENSEEIHT'
+  },
+  'cam2026': {
+    id: 'evaluator_cam',
+    code: 'cam2026',
+    label: 'Évaluateur CAM (Général)',
+    role: 'evaluator',
+    company: 'INP-ENSEEIHT'
+  },
+  'enseeiht': {
+    id: 'guest_enseeiht',
+    code: 'enseeiht',
+    label: 'Invité ENSEEIHT',
+    role: 'guest',
+    company: 'INP-ENSEEIHT'
+  }
+};
 
 /**
- * Checks if the user is already authenticated or if the URL contains a valid access key.
+ * Returns the currently active profile or null.
  */
-export function isAccessGranted() {
-  // 1. Check storage
-  if (sessionStorage.getItem(AUTH_STORAGE_KEY) === 'granted' || localStorage.getItem(AUTH_STORAGE_KEY) === 'granted') {
-    return true;
+export function getCurrentAuthUser() {
+  try {
+    const raw = sessionStorage.getItem(USER_STORAGE_KEY) || localStorage.getItem(USER_STORAGE_KEY);
+    return raw ? JSON.parse(raw) : null;
+  } catch (e) {
+    return null;
   }
-
-  // 2. Check URL parameters
-  const params = new URLSearchParams(window.location.search);
-  const candidate = params.get('pwd') || params.get('access') || params.get('key');
-  if (candidate && checkPasswordMatch(candidate)) {
-    grantAccess();
-    return true;
-  }
-
-  // Check if a direct flag parameter like ?cam2026 is present
-  for (const pwd of DEFAULT_PASSWORDS) {
-    if (params.has(pwd)) {
-      grantAccess();
-      return true;
-    }
-  }
-
-  return false;
 }
 
 /**
- * Validates a password against accepted values.
+ * Validates a password and returns the matching profile if valid.
  */
-function checkPasswordMatch(input) {
-  if (!input) return false;
-  const clean = input.trim().toLowerCase();
-  
-  // Custom password from window config if present
-  if (window.__SITE_PASSWORD__ && clean === String(window.__SITE_PASSWORD__).trim().toLowerCase()) {
-    return true;
+export function matchPasswordProfile(input) {
+  if (!input) return null;
+  const clean = input.trim();
+  const lower = clean.toLowerCase();
+
+  // 1. Direct profile match
+  if (PASSWORD_PROFILES[lower]) {
+    return PASSWORD_PROFILES[lower];
   }
 
-  return DEFAULT_PASSWORDS.includes(clean);
+  // 2. Custom password match if configured on window
+  if (window.__SITE_PASSWORD__ && lower === String(window.__SITE_PASSWORD__).trim().toLowerCase()) {
+    return {
+      id: 'custom_' + lower,
+      code: clean,
+      label: 'Accès Personnalisé (' + clean + ')',
+      role: 'guest',
+      company: 'Visiteur'
+    };
+  }
+
+  return null;
 }
 
 /**
- * Grants access and persists to session.
+ * Grants access and stores user profile.
  */
-export function grantAccess() {
+export function grantAccess(profile) {
+  const user = profile || {
+    id: 'guest_default',
+    code: 'default',
+    label: 'Visiteur Autorisé',
+    role: 'guest',
+    company: 'Inconnu'
+  };
+
+  const payload = {
+    ...user,
+    loginTime: new Date().toISOString()
+  };
+
   sessionStorage.setItem(AUTH_STORAGE_KEY, 'granted');
   localStorage.setItem(AUTH_STORAGE_KEY, 'granted');
+  sessionStorage.setItem(USER_STORAGE_KEY, JSON.stringify(payload));
+  localStorage.setItem(USER_STORAGE_KEY, JSON.stringify(payload));
+
+  // Trigger custom event for analytics tracker
+  window.dispatchEvent(new CustomEvent('auth-granted', { detail: payload }));
 }
 
 /**
@@ -69,7 +117,40 @@ export function grantAccess() {
 export function lockSite() {
   sessionStorage.removeItem(AUTH_STORAGE_KEY);
   localStorage.removeItem(AUTH_STORAGE_KEY);
+  sessionStorage.removeItem(USER_STORAGE_KEY);
+  localStorage.removeItem(USER_STORAGE_KEY);
   window.location.reload();
+}
+
+/**
+ * Checks if the user is already authenticated or if URL contains a valid access key.
+ */
+export function isAccessGranted() {
+  // 1. Check URL parameters first (allows switching profile via ?pwd=...)
+  const params = new URLSearchParams(window.location.search);
+  const candidate = params.get('pwd') || params.get('access') || params.get('key');
+  if (candidate) {
+    const profile = matchPasswordProfile(candidate);
+    if (profile) {
+      grantAccess(profile);
+      return true;
+    }
+  }
+
+  // Check direct flags in URL e.g. ?TtHhygQB or ?N7cam2026/l
+  for (const [key, profile] of Object.entries(PASSWORD_PROFILES)) {
+    if (params.has(profile.code) || params.has(key)) {
+      grantAccess(profile);
+      return true;
+    }
+  }
+
+  // 2. Check storage
+  if (sessionStorage.getItem(AUTH_STORAGE_KEY) === 'granted' || localStorage.getItem(AUTH_STORAGE_KEY) === 'granted') {
+    return true;
+  }
+
+  return false;
 }
 
 /**
@@ -111,8 +192,8 @@ function renderLockScreen() {
       </div>
       <h2 class="auth-title">${isFr ? 'Accès Protégé' : 'Protected Access'}</h2>
       <p class="auth-desc">${isFr 
-        ? 'Ce portfolio contient des données professionnelles et académiques. Veuillez saisir le mot de passe pour y accéder.' 
-        : 'This portfolio contains academic and professional materials. Please enter the password to proceed.'}</p>
+        ? 'Ce portfolio contient des données professionnelles et académiques. Veuillez saisir le mot de passe qui vous a été transmis.' 
+        : 'This portfolio contains academic and professional materials. Please enter your provided access key.'}</p>
       
       <form class="auth-form" id="auth-form">
         <div class="auth-input-group">
@@ -120,14 +201,14 @@ function renderLockScreen() {
             type="password" 
             id="auth-pwd-input" 
             class="auth-input" 
-            placeholder="${isFr ? 'Mot de passe (ex: n7)' : 'Password (e.g. n7)'}" 
+            placeholder="${isFr ? 'Mot de passe d\'accès...' : 'Access code...'}" 
             autocomplete="current-password" 
             required 
             autofocus 
           />
           <button type="submit" class="auth-submit-btn">${isFr ? 'Déverrouiller' : 'Unlock'}</button>
         </div>
-        <div class="auth-error" id="auth-error" style="display: none;">${isFr ? 'Mot de passe incorrect.' : 'Incorrect password.'}</div>
+        <div class="auth-error" id="auth-error" style="display: none;">${isFr ? 'Mot de passe non reconnu.' : 'Unrecognized access code.'}</div>
       </form>
       
       <p class="auth-hint">CAM L3 FISA S5 &bull; INP-ENSEEIHT &bull; ISAE-SUPAERO</p>
@@ -140,14 +221,14 @@ function renderLockScreen() {
   const input = document.getElementById('auth-pwd-input');
   const errorEl = document.getElementById('auth-error');
 
-  // Focus input
   setTimeout(() => input?.focus(), 100);
 
   form.addEventListener('submit', (e) => {
     e.preventDefault();
     const val = input.value;
-    if (checkPasswordMatch(val)) {
-      grantAccess();
+    const profile = matchPasswordProfile(val);
+    if (profile) {
+      grantAccess(profile);
       lockscreen.classList.add('auth-unlocking');
       document.body.classList.remove('is-locked');
       setTimeout(() => {

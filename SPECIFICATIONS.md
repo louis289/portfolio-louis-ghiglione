@@ -63,6 +63,12 @@
   1. Le suivi de complétion (barres de progression via `up_to_date: true/false`).
   2. Une checklist des contraintes CAM.
   3. Un **Éditeur JSON Graphique** complet permettant d'ajouter des éléments (compétences, offres, etc.) et de télécharger le JSON final, destiné aux utilisateurs non-techniques.
+- **Sécurité Multi-Mots de Passe & Intelligence Recruteur (`analytics.html`)** :
+  1. Protection par mot de passe segmenté (`TtHhygQB` pour le recruteur cible, `N7cam2026/l` pour les enseignants CAM, `n7` standard).
+  2. Mémorisation de session et bypass automatique via URL (`?pwd=...`).
+  3. Suivi télémétrique des temps passés par onglet, projets cliqués, et téléchargements de CV.
+  4. Générateur de débrief d'entretien prédictif fournissant des recommandations concrètes à Louis avant son entretien d'embauche.
+  5. Passerelle webhook pour alerte instantanée sur mobile (Discord, Make, etc.).
 
 ### Authentification Git
 - **Méthode** : Token GitHub (PAT) intégré dans l'URL remote
