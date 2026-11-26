@@ -575,47 +575,6 @@
               ]
             },
             "id": "car_2"
-          },
-          {
-            "company": "IUT d'Aix-Marseille & PIA",
-            "role": "BUT GEII Student & Secretary / Tech Lead PIA",
-            "period": "Sep. 2023 – Aug. 2026 (3 years)",
-            "location": "Salon-de-Provence & Bucharest, Romania",
-            "desc": "Conception of Park4Move (CISAM+ Service-Learning award winner, Bucharest European Forum) and 3 editions of French Robotics Cup.",
-            "tags": [
-              "Park4Move",
-              "BUT GEII",
-              "CISAM+",
-              "Bucharest",
-              "Robotics",
-              "LoRaWAN",
-              "PMR"
-            ],
-            "article": {
-              "title": "IUT Aix-Marseille & PIA · Student & Tech Lead",
-              "tag": "Education & Projects",
-              "body": "<h4>Positions Held</h4><p><strong>BUT Electrical Engineering and Industrial Computing (GEII) Student</strong> and Secretary / Technical Lead of the student association <em>Provençal Intelligence Agency (PIA)</em>.</p><h4>Related Projects</h4><ul><li><strong>Park4Move:</strong> Smart real-time parking detection for disabled drivers (PMR) using LoRaWAN magnetometers and mobile PWA. Awarded Best Project at Aix-Marseille University Service-Learning (CISAM+ France 2030) and presented at the European Forum in Bucharest.</li><li><strong>French Robotics Cup:</strong> Participant for 2 editions and technical assistant during the 3rd edition.</li><li><strong>National GEII Colloquium 2024:</strong> Student organizer of the event in Marseille.</li></ul>",
-              "tags": [
-                "Park4Move",
-                "BUT GEII",
-                "CISAM+",
-                "Bucharest",
-                "Robotics",
-                "LoRaWAN",
-                "PMR"
-              ],
-              "links": [
-                {
-                  "label": "Park4Move CISAM+ Article",
-                  "url": "https://cisam-innovation.com/2024/05/07/le-projet-park4move-elu-meilleur-projet-du-service-learning-daix-marseille-universite-en-route-vers-le-forum-europeen-de-bucarest/"
-                },
-                {
-                  "label": "LinkedIn Profile",
-                  "url": "https://www.linkedin.com/in/louis-ghiglione-722165294/"
-                }
-              ]
-            },
-            "id": "car_3"
           }
         ]
       }
@@ -1892,47 +1851,6 @@
               ]
             },
             "id": "car_2"
-          },
-          {
-            "company": "IUT d'Aix-Marseille & PIA",
-            "role": "Étudiant BUT GEII & Secrétaire / Lead Technique PIA",
-            "period": "Sept. 2023 – Août 2026 (3 ans)",
-            "location": "Salon-de-Provence & Bucarest, Roumanie",
-            "desc": "Conception du projet Park4Move (lauréat Service-Learning CISAM+, Forum de Bucarest) et 3 participations à la Coupe de France de Robotique.",
-            "tags": [
-              "Park4Move",
-              "BUT GEII",
-              "CISAM+",
-              "Bucarest",
-              "Robotique",
-              "LoRaWAN",
-              "PMR"
-            ],
-            "article": {
-              "title": "IUT d'Aix-Marseille & PIA · Étudiant & Lead Technique",
-              "tag": "Formation & Projets",
-              "body": "<h4>Postes occupés</h4><p><strong>Étudiant en BUT Génie Électrique et Informatique Industrielle (GEII)</strong> et secrétaire / responsable technique de l'association étudiante <em>Provençal Intelligence Agency (PIA)</em>.</p><h4>Projets liés</h4><ul><li><strong>Park4Move :</strong> Système intelligent de guidage vers les places de stationnement PMR via réseau de capteurs LoRaWAN et application mobile/PWA. Projet élu meilleur projet du Service-Learning d'Aix-Marseille Université (CISAM+ France 2030) et présenté devant 5 universités européennes.</li><li><strong>Coupe de France de Robotique :</strong> Participant sur 2 éditions et aide technique lors de la 3ème édition.</li><li><strong>Colloque national GEII 2024 :</strong> Étudiant organisateur de l'événement à Marseille.</li></ul>",
-              "tags": [
-                "Park4Move",
-                "BUT GEII",
-                "CISAM+",
-                "Bucarest",
-                "Robotique",
-                "LoRaWAN",
-                "PMR"
-              ],
-              "links": [
-                {
-                  "label": "Projet Park4Move CISAM+",
-                  "url": "https://cisam-innovation.com/2024/05/07/le-projet-park4move-elu-meilleur-projet-du-service-learning-daix-marseille-universite-en-route-vers-le-forum-europeen-de-bucarest/"
-                },
-                {
-                  "label": "Profil LinkedIn",
-                  "url": "https://www.linkedin.com/in/louis-ghiglione-722165294/"
-                }
-              ]
-            },
-            "id": "car_3"
           }
         ]
       }
@@ -2770,10 +2688,6 @@
     "car_2": {
       "image": "./images/passion_vtt.jpg",
       "article_img": "./images/project_iter.jpg"
-    },
-    "car_3": {
-      "image": "./images/project_park4move.jpg",
-      "article_img": "./images/project_park4move.jpg"
     }
   }
 }
