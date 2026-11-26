@@ -73,3 +73,12 @@
 ### 14. 100% Data-Driven Flexible Contact Channels (COMPLETED on 2026-09-30)
 - [x] Eliminated hardcoded `CONTACT_INFO` from JS; completely powered by `data/translations.json`.
 - [x] Supports arbitrary channels (multiple emails, phones, LinkedIn, Instagram, GitHub) with dynamic SVGs on the 3D card, in the modal preview, and in `.vcf` export.
+
+### 15. GitHub Pages Deployment & CAM Compliance Audit (COMPLETED on 2026-11-26)
+- [x] Repositorium configuré en public et GitHub Pages activé avec succès sur `main` (`https://louis289.github.io/portfolio-louis-ghiglione/`).
+- [x] Vérification de l'accessibilité HTTP (200 OK) sur toutes les pages et ressources (index, projects, career, mobility, passions, civic, contact, translations.json, CV PDF).
+- [x] Génération de `assets/Portfolio_Fallback.pdf` pour le mode hors-ligne / secours.
+- [x] Mise en place de `assets/CV_Louis_Ghiglione_FR.pdf` pour prévenir les liens brisés sur le CV français.
+- [x] Création de `sitemap.xml` conforme à `robots.txt`.
+- [x] Nettoyage complet de tous les emojis restants sur le site pour une sobriété professionnelle conforme aux instructions.
+- [x] Audit complet des consignes `CAM_L3_FISA_S5_EVALUATION.pdf` et documentation détaillée des éléments restants pour l'étudiant.

@@ -21,7 +21,7 @@
           "lat": 41.3851,
           "lng": 2.1734,
           "city": "Barcelona",
-          "country": "🇪🇸 Spain",
+          "country": "Spain",
           "i18nTitle": "mobility.d1_title",
           "i18nDesc": "mobility.d1_desc"
         },
@@ -30,7 +30,7 @@
           "lat": 45.5017,
           "lng": -73.5673,
           "city": "Montréal",
-          "country": "🇨🇦 Canada",
+          "country": "Canada",
           "i18nTitle": "mobility.d2_title",
           "i18nDesc": "mobility.d2_desc"
         },
@@ -39,7 +39,7 @@
           "lat": 1.3521,
           "lng": 103.8198,
           "city": "Singapore",
-          "country": "🇸🇬 Singapore",
+          "country": "Singapore",
           "i18nTitle": "mobility.d3_title",
           "i18nDesc": "mobility.d3_desc"
         }
@@ -1335,7 +1335,7 @@
           "lat": 41.3851,
           "lng": 2.1734,
           "city": "Barcelone",
-          "country": "🇪🇸 Espagne",
+          "country": "Espagne",
           "i18nTitle": "mobility.d1_title",
           "i18nDesc": "mobility.d1_desc"
         },
@@ -1344,7 +1344,7 @@
           "lat": 45.5017,
           "lng": -73.5673,
           "city": "Montréal",
-          "country": "🇨🇦 Canada",
+          "country": "Canada",
           "i18nTitle": "mobility.d2_title",
           "i18nDesc": "mobility.d2_desc"
         },
@@ -1353,7 +1353,7 @@
           "lat": 1.3521,
           "lng": 103.8198,
           "city": "Singapour",
-          "country": "🇸🇬 Singapour",
+          "country": "Singapour",
           "i18nTitle": "mobility.d3_title",
           "i18nDesc": "mobility.d3_desc"
         }

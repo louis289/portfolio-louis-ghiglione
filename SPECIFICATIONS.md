@@ -127,23 +127,28 @@ PortfolioINP/
 ## ✅ Checklist globale
 
 ### Technique
-- [x] Repo GitHub créé (`portfolio-louis-ghiglione`)
+- [x] Repo GitHub configuré en public (`portfolio-louis-ghiglione`)
 - [x] Git initialisé en local
 - [x] Token GitHub configuré
-- [x] Premier push réussi
-- [x] GitHub Pages activé
+- [x] Pushes synchronisés sur `origin/main`
+- [x] GitHub Pages activé et en ligne : https://louis289.github.io/portfolio-louis-ghiglione/
+- [x] Fallback PDF généré (`assets/Portfolio_Fallback.pdf`)
+- [x] Sitemap SEO généré (`sitemap.xml`)
+- [x] Suppression de tous les emojis sur le site public
 - [x] Serveur local configuré (`python3 -m http.server 3000`)
 
-### Contenu (à compléter)
-- [ ] Welcome : photo réelle + bio + UVP
-- [ ] Projects : vrais projets N7 + apprentissage
-- [ ] Career : offre d'emploi + CV + lettre + LinkedIn + 2× MyJobGlasses
-- [ ] Mobility : 3 destinations concrètes
-- [ ] Passions : contenu personnel
-- [ ] Civic : engagements associatifs + heures
-- [ ] Pitch vidéo enregistrée et intégrée
+### Contenu intégré dans le site
+- [x] Welcome : bio complète N7 / ISAE-SUPAERO + UVP
+- [x] Projects : 11 projets documentés avec tags, photos et modales
+- [x] Mobility : 3 destinations concrètes (Barcelone, Montréal, Singapour) avec carte Leaflet
+- [x] Passions : 5 centres d'intérêt personnels (VTT, Escalade/Bloc, Maker, Scoutisme, Espace)
+- [x] Civic : 3 engagements associatifs détaillés (Chef scout, BDE, PIA/Park4Move)
+- [x] Contact : Carte 3D interactive, export vCard (.vcf) et coordonnées à jour
 
-### Avant le 3 décembre
-- [ ] Tous les liens testés depuis un autre appareil
-- [ ] Pas de placeholder text ni traduction machine
-- [ ] Dépôt sur Moodle avant 18h00
+### Actions restantes à réaliser par Louis (CAM S5)
+- [ ] Career : Choisir l'offre d'emploi ciblée réelle et insérer le lien
+- [ ] Career : Rédiger la lettre de motivation adaptée (FR & EN)
+- [ ] Career : Mettre à jour le fichier `CV_Louis_Ghiglione_FR.pdf` avec la version finale
+- [ ] Career : Réaliser les 2 interviews My Job Glasses et rédiger le bilan (qui, pourquoi, enseignements)
+- [ ] Pitch vidéo : Enregistrer la vidéo de 3 min (+/- 30s) en anglais (Now-Past-Future) et intégrer le lien YouTube
+- [ ] Avant le 3 décembre 18h00 : Tester tous les liens depuis un autre appareil et déposer sur Moodle
