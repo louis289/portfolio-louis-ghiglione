@@ -44,6 +44,13 @@ export function getContactData() {
         pref: true
       });
     }
+    if (config.email_isae) {
+      channels.push({
+        type: 'email',
+        label: config.email_isae,
+        url: `mailto:${config.email_isae}`
+      });
+    }
     if (config.linkedin_url) {
       channels.push({
         type: 'linkedin',

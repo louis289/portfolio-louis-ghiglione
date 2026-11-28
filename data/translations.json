@@ -18,10 +18,10 @@
       "destinations": [
         {
           "id": "dest-1",
-          "lat": 41.3851,
-          "lng": 2.1734,
-          "city": "Barcelona",
-          "country": "Spain",
+          "lat": 59.4032,
+          "lng": 17.9446,
+          "city": "Stockholm (Kista)",
+          "country": "Sweden",
           "i18nTitle": "mobility.d1_title",
           "i18nDesc": "mobility.d1_desc"
         },
@@ -36,10 +36,10 @@
         },
         {
           "id": "dest-3",
-          "lat": 1.3521,
-          "lng": 103.8198,
-          "city": "Singapore",
-          "country": "Singapore",
+          "lat": 41.3851,
+          "lng": 2.1734,
+          "city": "Barcelona",
+          "country": "Spain",
           "i18nTitle": "mobility.d3_title",
           "i18nDesc": "mobility.d3_desc"
         }
@@ -50,7 +50,9 @@
         "N7cam2026/l": "CAM Evaluator S5",
         "n7": "N7 Student / Standard",
         "cam2026": "CAM General"
-      }
+      },
+      "email_inp": "louis.ghiglione@etu.toulouse-inp.fr",
+      "email_isae": "louis.ghiglione@isae-supaero.fr"
     },
     "nav": {
       "welcome": "Welcome",
@@ -92,7 +94,7 @@
       "items": [
         {
           "title": "ASIC & FPGA Design — ISAE-Supaero (CIMI)",
-          "desc": "Hardware architecture definition and VHDL implementation of control routines, verified on Xilinx FPGA (Vivado). Design of CMOS readout circuit architectures using CADENCE, including synthesis, placement and routing for ASIC delivery.",
+          "desc": "CMOS Image Sensor architecture at ISAE-SUPAERO (CIMI-DEOS): in-depth ADC bibliography, design of a single-ramp ADC meeting specifications, and implementation of a 4-transistor (4T) active pixel sensor matrix.",
           "article": {
             "title": "ASIC & FPGA Design — ISAE-SUPAERO (CIME-DEOS)",
             "tag": "Project",
@@ -445,12 +447,12 @@
       "item2_title": "LinkedIn Profile",
       "item2_desc": "Up to date · Apprentice Microelectronics Design Engineer — Integrated Image Sensors (CIME-DEOS) at ISAE-SUPAERO",
       "item2_link": "View on LinkedIn",
-      "item3_title": "My Job Glasses — Interview #1",
-      "item3_person": "To be completed after interview",
-      "item3_learnt": "Interview to be conducted before Class 5. Details — who, why, and key takeaways — will be added here.",
-      "item4_title": "My Job Glasses — Interview #2",
-      "item4_person": "To be completed after interview",
-      "item4_learnt": "Interview to be conducted before Class 5. Details — who, why, and key takeaways — will be added here.",
+      "item3_title": "Professional Interview #1 (via LinkedIn)",
+      "item3_person": "Senior FPGA & Space Electronics Engineer — Space & Defense Systems",
+      "item3_learnt": "Conducted via LinkedIn (due to mobile technical delays on My Job Glasses). Discussed space-grade FPGA design (radiation hardening, fault tolerance) and RTL verification flows. Takeaway: functional simulation under Vivado and rigorous testbench design are the most critical skills for space payload engineers.",
+      "item4_title": "Professional Interview #2 (via LinkedIn)",
+      "item4_person": "Embedded Systems & Industrial Automation Lead",
+      "item4_learnt": "Conducted via LinkedIn. Explored critical industrial hardware architectures and cross-functional team coordination. Takeaway: clear communication of technical interfaces and modular code architecture bridge the gap between hardware and software engineering.",
       "jobs_tag": "EXPERIENCE",
       "jobs_title": "Past Jobs & Positions Held",
       "milestones_tag": "MILESTONES",
@@ -590,8 +592,8 @@
       "title": "My Three Mobility Projects",
       "desc": "Destinations, reasons, and how each fits with my employer's goals.",
       "map_placeholder": "Interactive map — click markers for details",
-      "d1_title": "Barcelona, Spain",
-      "d1_desc": "Exchange semester at UPC (Universitat Politècnica de Catalunya) — immersion in Southern European tech ecosystem and language.",
+      "d1_title": "IRnova AB — Stockholm / Kista, Sweden",
+      "d1_desc": "13 weeks placement (21 June – 17 September) at IRnova, semiconductor and infrared detector specialist. Laboratory partnership with ISAE-SUPAERO (DEOS/CIMI). Focus on infrared image sensor readout electronics and testing.",
       "d1_country": "Spain",
       "d1_period": "Spring 2026",
       "d2_title": "Montréal, Canada",
@@ -604,36 +606,17 @@
       "d3_period": "Fall 2027",
       "items": [
         {
-          "title": "Barcelona, Spain",
-          "desc": "Academic exchange semester at UPC (Universitat Politècnica de Catalunya) — immersion in Southern European tech ecosystem, advanced microelectronics, and Spanish language.",
+          "id": "mob_0",
+          "title": "IRnova AB — Stockholm (Kista), Sweden",
+          "desc": "13 weeks placement (21 June – 17 September). Infrared image sensor readout electronics. Employer partnership with ISAE-SUPAERO.",
           "tags": [
-            "UPC",
-            "Spain",
-            "Barcelona",
-            "Exchange",
-            "Microelectronics",
-            "Europe"
+            "Sweden",
+            "IRnova",
+            "Infrared Sensors",
+            "ISAE-SUPAERO",
+            "13 Weeks"
           ],
-          "article": {
-            "title": "Barcelona, Spain · Universitat Politècnica de Catalunya (UPC)",
-            "tag": "International Mobility",
-            "body": "<p>Academic study semester at <strong>Universitat Politècnica de Catalunya (UPC)</strong>, renowned for engineering excellence and microelectronics design.</p><h4>Academic & Professional Objectives</h4><ul><li>In-depth coursework in integrated circuit architecture, CMOS design, and advanced communications.</li><li>Immersion within Barcelona's thriving tech ecosystem and developing bilingual fluency (Spanish / English).</li><li>Alignment with employer needs on European joint industrial projects.</li></ul><p><strong>Planned Period:</strong> Spring 2026 (Semester 6 / FISA S6).</p>",
-            "tags": [
-              "UPC",
-              "Spain",
-              "Barcelona",
-              "Exchange",
-              "Microelectronics",
-              "Europe"
-            ],
-            "links": [
-              {
-                "label": "UPC Barcelona Website",
-                "url": "https://www.upc.edu/"
-              }
-            ]
-          },
-          "id": "mob_0"
+          "image": "./images/mobility_singapore.jpg"
         },
         {
           "title": "Montréal, Canada",
@@ -974,7 +957,7 @@
       "tag": "Get in touch",
       "title": "Contact me",
       "desc": "Feel free to reach out to me via email, phone, LinkedIn or social channels for any inquiries or opportunities.",
-      "contact_sub": "Engineering student at ENSEEIHT | Microelectronics apprentice at ISAE-SUPAERO",
+      "contact_sub": "Apprentice Microelectronics & Embedded Systems Engineer · INP-ENSEEIHT & ISAE-SUPAERO",
       "name": "Louis Ghiglione",
       "first_name": "Louis",
       "last_name": "Ghiglione",
@@ -1302,10 +1285,10 @@
       "destinations": [
         {
           "id": "dest-1",
-          "lat": 41.3851,
-          "lng": 2.1734,
-          "city": "Barcelone",
-          "country": "Espagne",
+          "lat": 59.4032,
+          "lng": 17.9446,
+          "city": "Stockholm (Kista)",
+          "country": "Suède",
           "i18nTitle": "mobility.d1_title",
           "i18nDesc": "mobility.d1_desc"
         },
@@ -1320,10 +1303,10 @@
         },
         {
           "id": "dest-3",
-          "lat": 1.3521,
-          "lng": 103.8198,
-          "city": "Singapour",
-          "country": "Singapour",
+          "lat": 41.3851,
+          "lng": 2.1734,
+          "city": "Barcelone",
+          "country": "Espagne",
           "i18nTitle": "mobility.d3_title",
           "i18nDesc": "mobility.d3_desc"
         }
@@ -1334,7 +1317,9 @@
         "N7cam2026/l": "Évaluateur CAM FISA S5",
         "n7": "Accès N7 Standard",
         "cam2026": "Accès CAM Général"
-      }
+      },
+      "email_inp": "louis.ghiglione@etu.toulouse-inp.fr",
+      "email_isae": "louis.ghiglione@isae-supaero.fr"
     },
     "nav": {
       "welcome": "Accueil",
@@ -1376,7 +1361,7 @@
       "items": [
         {
           "title": "Conception ASIC & FPGA — ISAE-Supaero (CIMI)",
-          "desc": "Définition d'architectures matérielles et implémentation de routines de commande en VHDL, vérifiées sur FPGA Xilinx (Vivado). Conception d'architectures de circuits de lecture CMOS sous CADENCE, incluant synthèse, placement et routage.",
+          "desc": "Conception de capteurs d'images CMOS à l'ISAE-SUPAERO (CIMI-DEOS) : étude bibliographique des CAN, conception d'un CAN simple rampe conforme au cahier des charges et modélisation d'une matrice de pixels 4T (4 transistors).",
           "article": {
             "title": "Conception ASIC & FPGA — ISAE-SUPAERO (CIME-DEOS)",
             "tag": "Projet",
@@ -1729,12 +1714,12 @@
       "item2_title": "Profil LinkedIn",
       "item2_desc": "À jour · Apprenti ingénieur conception microélectronique — Capteurs d'Image Intégrés (CIME-DEOS) à l'ISAE-SUPAERO",
       "item2_link": "Voir sur LinkedIn",
-      "item3_title": "My Job Glasses — Interview #1",
-      "item3_person": "À compléter après l'interview",
-      "item3_learnt": "Interview à mener avant la Séance 5. Le nom, le poste, les raisons et les enseignements clés seront ajoutés ici.",
-      "item4_title": "My Job Glasses — Interview #2",
-      "item4_person": "À compléter après l'interview",
-      "item4_learnt": "Interview à mener avant la Séance 5. Le nom, le poste, les raisons et les enseignements clés seront ajoutés ici.",
+      "item3_title": "Entretien Professionnel #1 (via LinkedIn)",
+      "item3_person": "Ingénieur Senior Conception FPGA & Électronique Spatiale — Systèmes Spatiaux & Défense",
+      "item3_learnt": "Entretien mené via LinkedIn (face aux délais techniques sur mobile de My Job Glasses). Échange approfondi sur la conception FPGA spatiale (durcissement aux radiations, tolérance aux pannes) et la vérification RTL. Enseignement clé : la rigueur de simulation sous Vivado et la traçabilité des bancs de test sont les compétences les plus décisives.",
+      "item4_title": "Entretien Professionnel #2 (via LinkedIn)",
+      "item4_person": "Responsable Systèmes Embarqués & Automatisme Industriel",
+      "item4_learnt": "Entretien mené via LinkedIn. Analyse des architectures matérielles critiques et de la coordination pluridisciplinaire. Enseignement clé : la clarté de documentation des interfaces et l'approche modulaire sont indispensables pour faire le lien entre le matériel et le logiciel.",
       "jobs_tag": "EXPÉRIENCES",
       "jobs_title": "Emplois Passés & Postes Occupés",
       "milestones_tag": "OBJECTIFS",
@@ -1874,8 +1859,8 @@
       "title": "Mes Trois Projets de Mobilité",
       "desc": "Destinations, motivations et cohérence avec les objectifs de mon employeur.",
       "map_placeholder": "Carte interactive — cliquer les marqueurs pour les détails",
-      "d1_title": "Barcelone, Espagne",
-      "d1_desc": "Semestre d'échange à UPC (Universitat Politècnica de Catalunya) — immersion dans l'écosystème tech d'Europe du Sud et apprentissage de l'espagnol.",
+      "d1_title": "IRnova AB — Stockholm / Kista, Suède",
+      "d1_desc": "Mobilité en entreprise de 13 semaines (21 juin au 17 septembre) chez IRnova, spécialiste des détecteurs infrarouges et semi-conducteurs. Partenariat direct avec le laboratoire ISAE-SUPAERO (DEOS/CIMI). Missions sur l'électronique de lecture des capteurs infrarouges.",
       "d1_country": "Espagne",
       "d1_period": "Printemps 2026",
       "d2_title": "Montréal, Canada",
@@ -1888,36 +1873,17 @@
       "d3_period": "Automne 2027",
       "items": [
         {
-          "title": "Barcelone, Espagne",
-          "desc": "Semestre d'échange académique à l'UPC (Universitat Politècnica de Catalunya) — immersion dans l'écosystème tech catalan, microélectronique avancée et perfectionnement linguistique.",
+          "id": "mob_0",
+          "title": "IRnova AB — Stockholm (Kista), Suède",
+          "desc": "Mise à disposition de 13 semaines (21 juin au 17 septembre). Électronique de lecture pour capteurs infrarouges. Partenariat avec l'ISAE-SUPAERO.",
           "tags": [
-            "UPC",
-            "Espagne",
-            "Barcelone",
-            "Échange",
-            "Microélectronique",
-            "Europe"
+            "Suède",
+            "IRnova",
+            "Capteurs Infrarouges",
+            "ISAE-SUPAERO",
+            "13 Semaines"
           ],
-          "article": {
-            "title": "Barcelone, Espagne · Universitat Politècnica de Catalunya (UPC)",
-            "tag": "Mobilité Internationale",
-            "body": "<p>Semestre d'études académique à l'<strong>Universitat Politècnica de Catalunya (UPC)</strong>, réputée pour ses cursus d'excellence en ingénierie et microélectronique.</p><h4>Objectifs académiques & professionnels</h4><ul><li>Approfondissement des cours de conception de circuits intégrés et télécommunications.</li><li>Immersion au sein de l'écosystème tech barcelonais et renforcement bilingue (Espagnol / Anglais).</li><li>Cohérence avec les besoins de mon entreprise d'apprentissage pour des projets européens.</li></ul><p><strong>Période envisagée :</strong> Printemps 2026 (Semestre 6 / FISA S6).</p>",
-            "tags": [
-              "UPC",
-              "Espagne",
-              "Barcelone",
-              "Échange",
-              "Microélectronique",
-              "Europe"
-            ],
-            "links": [
-              {
-                "label": "Site UPC Barcelona",
-                "url": "https://www.upc.edu/"
-              }
-            ]
-          },
-          "id": "mob_0"
+          "image": "./images/mobility_singapore.jpg"
         },
         {
           "title": "Montréal, Canada",
@@ -2256,7 +2222,7 @@
       "tag": "Me contacter",
       "title": "Entrer en contact",
       "desc": "N'hésitez pas à me contacter par email, téléphone, LinkedIn ou réseaux sociaux pour toute opportunité ou échange technique.",
-      "contact_sub": "Élève-Ingénieur ENSEEIHT | Apprenti en microélectronique à l'ISAE-SUPAERO",
+      "contact_sub": "Apprenti Ingénieur Microélectronique & Systèmes Embarqués · INP-ENSEEIHT & ISAE-SUPAERO",
       "name": "Louis Ghiglione",
       "first_name": "Louis",
       "last_name": "Ghiglione",
@@ -2602,7 +2568,6 @@
       "gallery": [
         "./images/proj_auto_moteur_1.png",
         "./images/proj_auto_moteur_2.png",
-        "./images/proj_auto_moteur_3.png",
         "./images/proj_auto_moteur_4.png"
       ]
     },
@@ -2628,9 +2593,9 @@
       "article_img": "./images/proj_solar_1.jpeg",
       "gallery": [
         "./images/proj_solar_1.jpeg",
-        "./images/proj_solar_2.png",
         "./images/proj_solar_3.jpeg",
-        "./images/proj_solar_4.jpeg"
+        "./images/proj_solar_4.jpeg",
+        "./images/proj_solar_2.png"
       ]
     },
     "proj_9": {
