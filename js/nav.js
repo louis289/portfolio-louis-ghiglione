@@ -32,7 +32,7 @@ async function loadNav() {
  */
 function showNavFallbackPopup() {
   const isFr = navigator.language.startsWith('fr');
-  const title = isFr ? "⚠️ Erreur de chargement" : "⚠️ Loading Error";
+  const title = isFr ? "Erreur de chargement" : "Loading Error";
   const text = isFr 
     ? "La navigation n'a pas pu être chargée (probablement car vous ouvrez ce fichier en local sans serveur). Veuillez télécharger mon portfolio complet au format PDF." 
     : "Navigation failed to load (likely because you opened this file locally without a server). Please download my full portfolio as a PDF instead.";

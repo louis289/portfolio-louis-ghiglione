@@ -18,30 +18,12 @@
       "destinations": [
         {
           "id": "dest-1",
-          "lat": 59.4032,
-          "lng": 17.9446,
+          "lat": 59.4049,
+          "lng": 17.9502,
           "city": "Stockholm (Kista)",
           "country": "Sweden",
           "i18nTitle": "mobility.d1_title",
           "i18nDesc": "mobility.d1_desc"
-        },
-        {
-          "id": "dest-2",
-          "lat": 45.5017,
-          "lng": -73.5673,
-          "city": "Montréal",
-          "country": "Canada",
-          "i18nTitle": "mobility.d2_title",
-          "i18nDesc": "mobility.d2_desc"
-        },
-        {
-          "id": "dest-3",
-          "lat": 41.3851,
-          "lng": 2.1734,
-          "city": "Barcelona",
-          "country": "Spain",
-          "i18nTitle": "mobility.d3_title",
-          "i18nDesc": "mobility.d3_desc"
         }
       ],
       "site_password": "n7",
@@ -71,12 +53,12 @@
     "welcome": {
       "tag": "E-Portfolio · INP N7 · 2026",
       "hero_name": "Louis<br/>Ghiglione",
-      "hero_sub": "Engineering student at ENSEEIHT (N7, 3EA), apprentice microelectronics design engineer in Integrated Image Sensors (CIME-DEOS) at ISAE-SUPAERO. Looking for a 12-week international mobility.",
+      "hero_sub": "Engineering student at ENSEEIHT (N7, 3EA) and apprentice microelectronics design engineer in Integrated Image Sensors (CIMI-DEOS) at ISAE-SUPAERO. Confirmed Summer 2027 international mobility at IRnova AB (Stockholm, Sweden).",
       "hero_cta": "Discover my profile →",
       "about_tag": "About me",
       "about_title": "Who am I?",
       "about_desc": "A quick introduction to my background, values and goals.",
-      "about_text1": "I am a 21-year-old engineering student at ENSEEIHT (N7, 3EA — Electronics, Electrical Energy and Automation), currently working as an apprentice microelectronics design engineer in the CIME-DEOS group (Integrated Image Sensors) at ISAE-SUPAERO. I work on CMOS readout circuit architectures (CADENCE), VHDL-based control routines verified on Xilinx FPGA (Vivado), and full ASIC design flows.",
+      "about_text1": "I am a 21-year-old engineering student at ENSEEIHT (N7, 3EA — Electronics, Electrical Energy and Automation), currently working as an apprentice microelectronics design engineer in the CIMI-DEOS group (Integrated Image Sensors) at ISAE-SUPAERO. I work on CMOS readout circuit architectures (CADENCE), VHDL-based control routines verified on Xilinx FPGA (Vivado), and full ASIC design flows.",
       "about_text2": "Before N7, I completed a BUT GEII (Top 3 of my class) at IUT Aix-Marseille (Salon-de-Provence), and two experiences at <strong>Fare Ingenierie</strong>: an internship automating a 80m superyacht and building a LoRaWAN IoT system, then a work-study developing safety-critical IoT architecture for the ITER nuclear site. I also hold: Cisco CCNA, BIA (aeronautics), PSC1, B2V, BAFA/ASF. Outside engineering: bouldering (6B+), mountain biking, maker culture, and Scout Leader for 10+ years.",
       "uvp_tag": "Unique Value Proposition",
       "uvp_title": "What makes me different?",
@@ -93,40 +75,26 @@
       "desc": "Projects from N7, my apprenticeship at ISAE-Supaero, and prior work in my field of expertise.",
       "items": [
         {
-          "title": "ASIC & FPGA Design — ISAE-Supaero (CIMI)",
+          "title": "ASIC & FPGA Design — ISAE-SUPAERO (CIMI-DEOS)",
           "desc": "CMOS Image Sensor architecture at ISAE-SUPAERO (CIMI-DEOS): in-depth ADC bibliography, design of a single-ramp ADC meeting specifications, and implementation of a 4-transistor (4T) active pixel sensor matrix.",
           "article": {
-            "title": "ASIC & FPGA Design — ISAE-SUPAERO (CIME-DEOS)",
+            "title": "ASIC & FPGA Design — ISAE-SUPAERO (CIMI-DEOS)",
             "tag": "Project",
-            "body": "<p>As an apprentice engineer in the <strong>CIME-DEOS group</strong> (Integrated Image Sensors) at ISAE-SUPAERO, I work on the full design chain for CMOS image sensor readout circuits.</p><ul><li><strong>CMOS readout circuit architectures</strong> — designed with CADENCE (Virtuoso)</li><li><strong>VHDL control routines</strong> — implemented and verified on Xilinx FPGA (Vivado)</li><li><strong>Full ASIC flow</strong> — synthesis, placement and routing</li><li>Integration in the <strong>CIMI research group</strong>, working on sensor systems for space and industrial imaging applications</li></ul><p>This apprenticeship directly connects my academic training in electronics (3EA, N7) with cutting-edge research in microelectronics.</p>",
+            "body": "<h4>Context &amp; Environment</h4>\n<p>As an apprentice microelectronics design engineer in the <strong>CIMI-DEOS research group</strong> (Integrated Image Sensors) at ISAE-SUPAERO (Toulouse), I contribute to CMOS image sensor architectures tailored for space and scientific imaging.</p>\n<h4>Problem Statement</h4>\n<p>Space-borne optical payloads require ultra-low-noise pixel readout chains and deterministic digital control under strict silicon area, power, and timing constraints.</p>\n<h4>Objectives &amp; Methodology</h4>\n<ul>\n  <li><strong>ADC Architecture Study:</strong> Conducted a comparative bibliographic analysis of analog-to-digital conversion topologies for column-parallel CMOS readout.</li>\n  <li><strong>Mixed-Signal Design (Cadence Virtuoso):</strong> Designed and simulated a single-ramp ADC meeting target resolution and noise specifications, alongside a 4-transistor (4T) active pixel sensor matrix.</li>\n  <li><strong>Digital Control &amp; Verification (VHDL / Vivado):</strong> Implemented deterministic sensor control routines in VHDL and validated timing behavior on Xilinx FPGA testbenches.</li>\n</ul>\n<h4>Measurable Outcomes &amp; Confidentiality</h4>\n<p>In line with industrial confidentiality (\"Show the skill, not the secret\"), simulation campaigns validated functional timing closure, ADC linearity targets, and FPGA-driven pixel sequencing across corner conditions.</p>\n<h4>Personal Role &amp; Soft Skills</h4>\n<p>Autonomous execution within a multidisciplinary research laboratory, structured technical reporting, and regular design reviews with analog, digital, and optical engineers.</p>",
             "tags": [
               "ISAE-SUPAERO",
-              "CIME-DEOS",
-              "Microelectronics",
+              "CIMI-DEOS",
               "CMOS",
-              "ASIC",
               "FPGA",
-              "CADENCE",
-              "VHDL",
-              "Xilinx",
-              "Hardware",
-              "N7",
-              "2025-2026"
+              "VHDL"
             ]
           },
           "tags": [
             "ISAE-SUPAERO",
-            "CIME-DEOS",
-            "Microelectronics",
+            "CIMI-DEOS",
             "CMOS",
-            "ASIC",
             "FPGA",
-            "CADENCE",
-            "VHDL",
-            "Xilinx",
-            "Hardware",
-            "N7",
-            "2025-2026"
+            "VHDL"
           ],
           "id": "proj_0",
           "status": "ongoing"
@@ -140,32 +108,18 @@
             "body": "<p>I completed both a 10-week internship and a 1-year apprenticeship at <strong>Fare Ingenierie</strong>, an engineering firm specializing in automation and supervision systems.</p>\n<p><strong>Key Projects:</strong></p>\n<ul>\n<li><strong>SY Tiara II Superyacht:</strong> Complete overhaul of the WAGO PLC programs for an 80-meter yacht.</li>\n<li><strong>ITER Nuclear Fusion Site:</strong> R&D IoT architecture integrating LoRaWAN sensors via MQTT protocol on PLCs for safety monitoring.</li>\n<li><strong>Custom SCADA Datalogger:</strong> Development of an industrial data transmission system utilizing an edge preprocessing algorithm, chunking, and a secure Docker/Python/FastAPI/MySQL stack.</li>\n<li><strong>FareOps:</strong> Internal business management web application.</li>\n<li><strong>Silos Supervision:</strong> Updating the supervision of a PLC controlling 75 plastic pellet silos.</li>\n</ul>",
             "tags": [
               "Fare Ingenierie",
-              "IoT",
-              "LoRaWAN",
-              "MQTT",
-              "Python",
-              "FastAPI",
-              "Docker",
-              "MySQL",
               "ITER",
-              "Automation",
-              "Hardware",
-              "2024-2026"
+              "LoRaWAN",
+              "Python",
+              "Automation"
             ]
           },
           "tags": [
             "Fare Ingenierie",
-            "IoT",
-            "LoRaWAN",
-            "MQTT",
-            "Python",
-            "FastAPI",
-            "Docker",
-            "MySQL",
             "ITER",
-            "Automation",
-            "Hardware",
-            "2024-2026"
+            "LoRaWAN",
+            "Python",
+            "Automation"
           ],
           "id": "proj_1",
           "status": "ongoing"
@@ -176,7 +130,7 @@
           "article": {
             "title": "Park4Move — LoRaWAN Smart Parking",
             "tag": "Project",
-            "body": "<p><strong>Park4Move</strong> is an end-to-end connected urban mobility solution developed within the PIA student association at IUT Salon-de-Provence. The system enables real-time detection of parking space availability for people with reduced mobility (PMR).</p><p><strong>Technical stack:</strong></p><ul><li><strong>LoRaWAN sensors</strong> deployed on parking spaces, transmitting via <strong>MQTT</strong> protocol</li><li><strong>Python / FastAPI</strong> secure web backend with <strong>Docker</strong></li><li><strong>MySQL</strong> database</li><li><strong>Progressive Web App</strong> with interactive Leaflet map (park4move.fr)</li></ul><p><strong>Impact:</strong> European Service Learning award winner — presented at the European forum in Bucharest representing Aix-Marseille University. Demonstrated to the French Minister of Higher Education.</p>",
+            "body": "<p><strong>Park4Move</strong> is an end-to-end connected urban mobility solution developed within the <strong>Provençal Intelligence Agency (PIA)</strong> student association at IUT Salon-de-Provence to display real-time availability of parking spaces for people with reduced mobility (PMR).</p><p><strong>How it works (from sensor to screen):</strong></p><ul><li><strong>Parking Sensor:</strong> Discrete sensors detect a vehicle's metallic mass over the spot.</li><li><strong>LoRaWAN &amp; Gateway:</strong> Long-range, low-power radio frames transmit state changes (multi-year battery life) via a municipal gateway.</li><li><strong>Backend &amp; Database:</strong> Python / FastAPI containerized with Docker processes MQTT payloads into a MySQL database.</li><li><strong>Interactive PWA Map:</strong> Color-coded real-time map (free, occupied, reserved, or in deployment) on park4move.fr.</li></ul><p><strong>Impact:</strong> Winner of Aix-Marseille University's Service Learning award, selected for the European Service Learning Forum in Bucharest, and demonstrated to the French Minister of Higher Education.</p>",
             "links": [
               {
                 "label": "park4move.fr",
@@ -184,35 +138,19 @@
               }
             ],
             "tags": [
-              "PIA",
               "Park4Move",
+              "PIA",
               "LoRaWAN",
-              "IoT",
-              "MQTT",
-              "Python",
               "FastAPI",
-              "Docker",
-              "PMR",
-              "Handicap",
-              "Service Learning",
-              "IUT Salon",
-              "2023-2025"
+              "PMR"
             ]
           },
           "tags": [
-            "PIA",
             "Park4Move",
+            "PIA",
             "LoRaWAN",
-            "IoT",
-            "MQTT",
-            "Python",
             "FastAPI",
-            "Docker",
-            "PMR",
-            "Handicap",
-            "Service Learning",
-            "IUT Salon",
-            "2023-2025"
+            "PMR"
           ],
           "id": "proj_2",
           "status": "past"
@@ -228,24 +166,14 @@
               "Robotics",
               "Embedded",
               "PCB",
-              "Hardware",
-              "C/C++",
-              "Arduino",
-              "IUT Salon",
-              "Problem Solving",
-              "2023-2026"
+              "Hardware"
             ]
           },
           "tags": [
             "Robotics",
             "Embedded",
             "PCB",
-            "Hardware",
-            "C/C++",
-            "Arduino",
-            "IUT Salon",
-            "Problem Solving",
-            "2023-2026"
+            "Hardware"
           ],
           "id": "proj_3",
           "status": "ongoing"
@@ -258,23 +186,15 @@
             "tag": "Project",
             "body": "<p>This project involved reverse-engineering and redesigning a lost legacy application in <strong>Visual Basic</strong> to control an I2C LED matrix via an <strong>Arduino Uno</strong>.</p><p><strong>Key features:</strong></p><ul><li>Development of a complete graphical user interface (GUI) with drawing, playback, and control modes.</li><li>Implementation of serial communication via the COM port to transmit I2C commands to the Arduino.</li><li>Creation of technical specifications and a manufacturing dossier.</li></ul>",
             "tags": [
-              "Visual Basic",
-              "IHM",
               "Arduino",
-              "I2C",
-              "Software",
-              "Hardware",
-              "IUT Salon"
+              "IHM",
+              "Hardware"
             ]
           },
           "tags": [
-            "Visual Basic",
-            "IHM",
             "Arduino",
-            "I2C",
-            "Software",
-            "Hardware",
-            "IUT Salon"
+            "IHM",
+            "Hardware"
           ],
           "id": "proj_4",
           "status": "past"
@@ -287,21 +207,15 @@
             "tag": "Project",
             "body": "<p>A comprehensive academic project on control theory (Automatique) focusing on the speed and position regulation of a DC motor.</p><p><strong>Process:</strong></p><ul><li>Mathematical modeling and transfer function derivation of the electromechanical system.</li><li>Simulation of step responses and closed-loop behavior using proportional, integral, and PID controllers.</li><li>Real-world implementation and tuning on a test bench with tachymetric feedback.</li></ul>",
             "tags": [
-              "Control Theory",
+              "Automation",
               "PID",
-              "DC Motor",
-              "Matlab/Simulink",
-              "Modeling",
-              "IUT Salon"
+              "MATLAB"
             ]
           },
           "tags": [
-            "Control Theory",
+            "Automation",
             "PID",
-            "DC Motor",
-            "Matlab/Simulink",
-            "Modeling",
-            "IUT Salon"
+            "MATLAB"
           ],
           "id": "proj_5",
           "status": "past"
@@ -314,19 +228,15 @@
             "tag": "Project",
             "body": "<p>During my first year (BUT1), I worked on the <strong>Battery Tester</strong> project, aiming to design an electronic device capable of measuring and indicating a battery's charge level.</p><p>The project involved:</p><ul><li><strong>Functional design:</strong> Analyzing specifications and defining the electronic architecture.</li><li><strong>Analog electronics:</strong> Designing the measurement and comparison circuits to drive LED indicators.</li><li><strong>Prototyping:</strong> Building and testing the circuit to validate its performance against the specifications.</li></ul>",
             "tags": [
-              "Electronics",
-              "Battery Tester",
               "Analog",
               "Prototyping",
-              "IUT Salon"
+              "Hardware"
             ]
           },
           "tags": [
-            "Electronics",
-            "Battery Tester",
             "Analog",
             "Prototyping",
-            "IUT Salon"
+            "Hardware"
           ],
           "id": "proj_6",
           "status": "past"
@@ -341,17 +251,13 @@
             "tags": [
               "VHDL",
               "FPGA",
-              "Digital Logic",
-              "Electronics",
-              "IUT Salon"
+              "Hardware"
             ]
           },
           "tags": [
             "VHDL",
             "FPGA",
-            "Digital Logic",
-            "Electronics",
-            "IUT Salon"
+            "Hardware"
           ],
           "id": "proj_7",
           "status": "past"
@@ -364,17 +270,15 @@
             "tag": "Project",
             "body": "<p>During a dedicated SAÉ at IUT Salon-de-Provence, we designed the control board for a solar power supply system.</p><p><strong>Objective:</strong> Safely and efficiently power a smartphone and an Altera microprocessor board using photovoltaic panels.</p><p>We bypassed standard voltage dividers to optimize energy yield and developed a robust electronic control circuit, culminating in system simulation and the drafting of maintenance and commissioning documents.</p>",
             "tags": [
-              "Electronics",
+              "Hardware",
               "Solar Power",
-              "Energy Management",
-              "IUT Salon"
+              "PCB"
             ]
           },
           "tags": [
-            "Electronics",
+            "Hardware",
             "Solar Power",
-            "Energy Management",
-            "IUT Salon"
+            "PCB"
           ],
           "id": "proj_8",
           "status": "past"
@@ -387,21 +291,15 @@
             "tag": "Project",
             "body": "<p>As part of an IUT GEII project, we built an <strong>analog line-follower robot</strong> entirely without programming. The robot was controlled via sound: one clap to start, a second clap to stop.</p><p>Working in pairs, our team specifically handled the <strong>Sound Card</strong>. We performed reverse engineering, calculated microphone polarization, designed analog sound amplification filters, and validated the circuits to authorize the robot's movement based on acoustic triggers.</p><p>This robot was presented at the <em>Fête de la Science</em> in Salon-de-Provence.</p>",
             "tags": [
-              "Electronics",
               "Analog",
               "Robotics",
-              "Sound Processing",
-              "Filters",
-              "IUT Salon"
+              "PCB"
             ]
           },
           "tags": [
-            "Electronics",
             "Analog",
             "Robotics",
-            "Sound Processing",
-            "Filters",
-            "IUT Salon"
+            "PCB"
           ],
           "id": "proj_9",
           "status": "past"
@@ -415,23 +313,38 @@
             "body": "<p>This practical project focused on controlling industrial robotic arms (<strong>Dobot</strong> and <strong>Niryo Ned</strong>).</p><p>We developed an automated scenario where the two robots operated independently to sort and store pieces in specific work zones. The project required understanding kinematics, defining operational specifications, and establishing a robust algorithm for task synchronization.</p>",
             "tags": [
               "Robotics",
-              "Industrial",
-              "Dobot",
-              "Niryo Ned",
-              "Kinematics",
-              "Automation"
+              "Automation",
+              "Industrial"
             ]
           },
           "tags": [
             "Robotics",
-            "Industrial",
-            "Dobot",
-            "Niryo Ned",
-            "Kinematics",
-            "Automation"
+            "Automation",
+            "Industrial"
           ],
           "id": "proj_10",
           "status": "past"
+        },
+        {
+          "id": "proj_11",
+          "status": "past",
+          "title": "Neural Network Regression — MATLAB SAÉ",
+          "desc": "Training and validation of a neural network regression model in MATLAB achieving R² = 0.968 on test parity.",
+          "tags": [
+            "MATLAB",
+            "Machine Learning",
+            "Modeling"
+          ],
+          "article": {
+            "title": "Neural Network Regression — MATLAB SAÉ",
+            "tag": "Project",
+            "body": "<p>Applied AI engineering project focused on training, evaluating, and tuning a regression neural network in <strong>MATLAB</strong>.</p><ul><li><strong>Training Convergence:</strong> Monitored RMSE and loss across 5,000 iterations to achieve stable convergence without overfitting.</li><li><strong>Validation Metrics:</strong> Achieved a test parity coefficient of <strong>R² = 0.968</strong> and verified 1D sorted regression tracking against ground-truth samples.</li></ul>",
+            "tags": [
+              "MATLAB",
+              "Machine Learning",
+              "Modeling"
+            ]
+          }
         }
       ]
     },
@@ -447,12 +360,12 @@
       "item2_title": "LinkedIn Profile",
       "item2_desc": "Up to date · Apprentice Microelectronics Design Engineer — Integrated Image Sensors (CIME-DEOS) at ISAE-SUPAERO",
       "item2_link": "View on LinkedIn",
-      "item3_title": "Professional Interview #1 (via LinkedIn)",
-      "item3_person": "Senior FPGA & Space Electronics Engineer — Space & Defense Systems",
-      "item3_learnt": "Conducted via LinkedIn (due to mobile technical delays on My Job Glasses). Discussed space-grade FPGA design (radiation hardening, fault tolerance) and RTL verification flows. Takeaway: functional simulation under Vivado and rigorous testbench design are the most critical skills for space payload engineers.",
-      "item4_title": "Professional Interview #2 (via LinkedIn)",
-      "item4_person": "Embedded Systems & Industrial Automation Lead",
-      "item4_learnt": "Conducted via LinkedIn. Explored critical industrial hardware architectures and cross-functional team coordination. Takeaway: clear communication of technical interfaces and modular code architecture bridge the gap between hardware and software engineering.",
+      "item3_title": "My Job Glasses Interview #1 (Pending)",
+      "item3_person": "Target profile: FPGA / ASIC Design Engineer (Space & Defense, outside family & current team)",
+      "item3_learnt": "To be completed after conducting a real 15-minute interview via My Job Glasses, LinkedIn, or N7 alumni (Who / Why / What I learnt).",
+      "item4_title": "My Job Glasses Interview #2 (Pending)",
+      "item4_person": "Target profile: Embedded Hardware Lead / Technical Manager (outside family & current team)",
+      "item4_learnt": "To be completed after conducting a real 15-minute interview via My Job Glasses, LinkedIn, or N7 alumni (Who / Why / What I learnt).",
       "jobs_tag": "EXPERIENCE",
       "jobs_title": "Past Jobs & Positions Held",
       "milestones_tag": "MILESTONES",
@@ -467,12 +380,8 @@
             "desc": "Design of space CMOS integrated image sensors, analog readout circuits, VHDL routines, and ASIC flow.",
             "tags": [
               "ISAE-SUPAERO",
-              "Microelectronics",
+              "CIMI-DEOS",
               "CMOS",
-              "Analog",
-              "Digital",
-              "Tolosat",
-              "Cadence",
               "VHDL"
             ],
             "article": {
@@ -481,12 +390,8 @@
               "body": "<h4>Positions Held</h4><p><strong>Apprentice Microelectronics Design Engineer (Analog & Digital)</strong> within the CIMI research team (Integrated Image Sensors) at ISAE-SUPAERO (Toulouse), pursuing an engineering degree (FISA) at ENSEEIHT.</p><h4>Related Projects</h4><ul><li><strong>CMOS Image Sensors for Space Applications:</strong> Design and simulation of pixel analog readout chains, low-noise analog-to-digital converters (ADC), and radiation-tolerant architectures using Cadence Virtuoso.</li><li><strong>Tolosat 3U CubeSat:</strong> Payload electronic readout subsystems verification and FPGA integration.</li></ul>",
               "tags": [
                 "ISAE-SUPAERO",
-                "Microelectronics",
+                "CIMI-DEOS",
                 "CMOS",
-                "Analog",
-                "Digital",
-                "Tolosat",
-                "Cadence",
                 "VHDL"
               ],
               "links": [
@@ -512,12 +417,7 @@
               "Fare Ingenierie",
               "ITER",
               "LoRaWAN",
-              "MQTT",
-              "Automation",
-              "Python",
-              "FastAPI",
-              "Docker",
-              "MySQL"
+              "FastAPI"
             ],
             "article": {
               "title": "FARE INGÉNIERIE · Work-Study Automation Engineer",
@@ -527,12 +427,7 @@
                 "Fare Ingenierie",
                 "ITER",
                 "LoRaWAN",
-                "MQTT",
-                "Automation",
-                "Python",
-                "FastAPI",
-                "Docker",
-                "MySQL"
+                "FastAPI"
               ],
               "links": [
                 {
@@ -556,11 +451,8 @@
             "tags": [
               "Fare Ingenierie",
               "Automation",
-              "SY Tiara II",
-              "Yachting",
               "LoRaWAN",
-              "Python",
-              "MySQL"
+              "Python"
             ],
             "article": {
               "title": "FARE INGÉNIERIE · Automation Engineering Intern",
@@ -569,11 +461,8 @@
               "tags": [
                 "Fare Ingenierie",
                 "Automation",
-                "SY Tiara II",
-                "Yachting",
                 "LoRaWAN",
-                "Python",
-                "MySQL"
+                "Python"
               ],
               "links": [
                 {
@@ -585,98 +474,56 @@
             "id": "car_2"
           }
         ]
-      }
+      },
+      "item1_cv_en": "CV (English) — Download",
+      "item1_cv_fr": "CV (French) — Download",
+      "item1_cover_en": "Cover Letter (English) — Download",
+      "item1_cover_fr": "Cover Letter (French) — Download"
     },
     "mobility": {
       "tag": "Mobility",
-      "title": "My Three Mobility Projects",
-      "desc": "Destinations, reasons, and how each fits with my employer's goals.",
-      "map_placeholder": "Interactive map — click markers for details",
-      "d1_title": "IRnova AB — Stockholm / Kista, Sweden",
-      "d1_desc": "13 weeks placement (21 June – 17 September) at IRnova, semiconductor and infrared detector specialist. Laboratory partnership with ISAE-SUPAERO (DEOS/CIMI). Focus on infrared image sensor readout electronics and testing.",
-      "d1_country": "Spain",
-      "d1_period": "Spring 2026",
-      "d2_title": "Montréal, Canada",
-      "d2_desc": "Research internship at Polytechnique Montréal — French-speaking North American environment, cutting-edge microelectronics labs.",
-      "d2_country": "Canada",
-      "d2_period": "Summer 2026",
-      "d3_title": "Singapore",
-      "d3_desc": "Industrial project at NUS (National University of Singapore) — Asia-Pacific hub, international exposure and innovation culture.",
-      "d3_country": "Singapore",
-      "d3_period": "Fall 2027",
+      "title": "International Mobility — IRnova AB (Sweden)",
+      "desc": "Confirmed Summer 2027 industrial placement in Stockholm (Kista), arranged through my apprenticeship supervisor at ISAE-SUPAERO.",
+      "map_placeholder": "Interactive map — click marker for details",
+      "d1_title": "IRnova AB — Stockholm (Kista), Sweden",
+      "d1_desc": "9-week summer mobility (week of 19 July – 17 September 2027) at IRnova AB (Electrum 236, Isafjordsgatan 26, SE-164 40 Kista). European specialist in cooled QWIP, T2SL & HOT infrared detectors, aligned with ISAE-SUPAERO CIMI-DEOS.",
+      "d1_country": "Sweden",
+      "d1_period": "19 July – 17 September 2027 (9 weeks)",
       "items": [
         {
           "id": "mob_0",
+          "status": "ongoing",
           "title": "IRnova AB — Stockholm (Kista), Sweden",
-          "desc": "13 weeks placement (21 June – 17 September). Infrared image sensor readout electronics. Employer partnership with ISAE-SUPAERO.",
+          "desc": "Confirmed 9-week placement (week of 19 July – 17 September 2027) arranged with ISAE-SUPAERO. Cooled infrared detectors (QWIP, T2SL, HOT) and readout electronics in Kista, Stockholm.",
           "tags": [
-            "Sweden",
             "IRnova",
-            "Infrared Sensors",
+            "Sweden",
             "ISAE-SUPAERO",
-            "13 Weeks"
-          ],
-          "image": "./images/mobility_singapore.jpg"
-        },
-        {
-          "title": "Montréal, Canada",
-          "desc": "Applied research internship at Polytechnique Montréal — French-speaking North American research environment, cutting-edge microelectronics and quantum hardware laboratories.",
-          "tags": [
-            "Polytechnique Montréal",
-            "Canada",
-            "Research",
-            "Microelectronics",
-            "Québec"
+            "Infrared Sensors",
+            "9 Weeks"
           ],
           "article": {
-            "title": "Montréal, Canada · Polytechnique Montréal",
-            "tag": "International Mobility",
-            "body": "<p>Applied research laboratory placement at <strong>Polytechnique Montréal</strong>, a premier North American hub for quantum computing and micro/nano-electronic devices.</p><h4>Objectives & Impact</h4><ul><li>Hands-on research in cleanroom microfabrication and characterization of semiconductor components under extreme conditions.</li><li>Adopting North American agile R&D methodologies.</li><li>Direct knowledge transfer to CMOS image sensor development at ISAE-SUPAERO.</li></ul><p><strong>Planned Period:</strong> Summer 2026.</p>",
+            "title": "IRnova AB · Stockholm (Kista), Sweden",
+            "tag": "Confirmed International Mobility",
+            "body": "<p><strong>IRnova AB</strong> is a high-tech European leader in cooled infrared detectors and focal plane arrays (FPAs), operating an ISO 9001-certified 1,300 m&sup2; cleanroom in Kista (Stockholm's semiconductor &amp; microelectronics hub).</p>\n<h4>Mobility Details &amp; Schedule</h4>\n<ul>\n  <li><strong>Host Company:</strong> IRnova AB — Electrum 236, Isafjordsgatan 26 (Elevator C, 5th floor), SE-164 40 Kista, Sweden.</li>\n  <li><strong>Period:</strong> Week of <strong>19 July to 17 September 2027</strong> (9 weeks — meeting INP-ENSEEIHT FISA S9 international mobility requirements).</li>\n  <li><strong>Employer Alignment:</strong> Arranged directly through my apprenticeship supervisor at <strong>ISAE-SUPAERO (CIMI-DEOS)</strong> with an established partner organization.</li>\n</ul>\n<h4>Technical Synergy</h4>\n<ul>\n  <li><strong>Core Technologies:</strong> QWIP (Quantum Well Infrared Photodetectors), Type-II Superlattice (T2SL), and High Operating Temperature (HOT) III-V detectors used in space payloads, defense, and industrial gas imaging.</li>\n  <li><strong>Contribution:</strong> Direct transfer between my CMOS/FPGA readout work at ISAE-SUPAERO and IRnova's infrared detector characterization and readout electronics ecosystem.</li>\n</ul>",
             "tags": [
-              "Polytechnique Montréal",
-              "Canada",
-              "Research",
-              "Microelectronics",
-              "Québec"
+              "IRnova",
+              "Sweden",
+              "ISAE-SUPAERO",
+              "Infrared Sensors",
+              "9 Weeks"
             ],
             "links": [
               {
-                "label": "Polytechnique Montréal Website",
-                "url": "https://www.polymtl.ca/"
-              }
-            ]
-          },
-          "id": "mob_1"
-        },
-        {
-          "title": "Singapore",
-          "desc": "Industrial project or academic mission in Singapore (NUS / NTU) — Asia-Pacific semiconductor capital, international exposure, and semiconductor supply chain innovation.",
-          "tags": [
-            "Singapore",
-            "NUS",
-            "Semiconductors",
-            "Asia-Pacific",
-            "Innovation"
-          ],
-          "article": {
-            "title": "Singapore · Asia-Pacific Semiconductor Hub (NUS / NTU)",
-            "tag": "International Mobility",
-            "body": "<p>Industrial capstone or research mission in Singapore, one of the world's most critical semiconductor fabrication and advanced packaging epicenters.</p><h4>Perspectives & Skills</h4><ul><li>Direct exposure to global semiconductor leaders (foundries, testing, and advanced packaging).</li><li>Professional immersion in a fast-paced, 100% English-speaking global business environment.</li><li>Comprehensive understanding of international semiconductor supply chains and silicon manufacturing.</li></ul><p><strong>Planned Period:</strong> Fall 2027.</p>",
-            "tags": [
-              "Singapore",
-              "NUS",
-              "Semiconductors",
-              "Asia-Pacific",
-              "Innovation"
-            ],
-            "links": [
+                "label": "IRnova Official Website",
+                "url": "https://irnova.se/"
+              },
               {
-                "label": "NUS Singapore Website",
-                "url": "https://nus.edu.sg/"
+                "label": "Location Map (Kista, Stockholm)",
+                "url": "https://www.openstreetmap.org/?mlat=59.4049&mlon=17.9502#map=16/59.4049/17.9502"
               }
             ]
-          },
-          "id": "mob_2"
+          }
         }
       ]
     },
@@ -694,17 +541,13 @@
             "body": "<p>I ride mountain bike regularly — a sport that perfectly combines technical challenge, physical endurance, and time in nature. Whether on rocky descents in the Luberon or forest trails near Toulouse, VTT gives me a sense of freedom and resilience that feeds back into how I approach engineering problems.</p><p>The mental process is surprisingly similar to debugging: read the terrain, adjust your line, commit to the move. There's no shortcut, just method and practice.</p>",
             "tags": [
               "MTB",
-              "VTT",
               "Outdoors",
-              "Nature",
               "Endurance"
             ]
           },
           "tags": [
             "MTB",
-            "VTT",
             "Outdoors",
-            "Nature",
             "Endurance"
           ],
           "id": "pass_0"
@@ -718,22 +561,12 @@
             "body": "<p>I am especially passionate about bouldering, currently climbing at the <strong>6B+ level</strong>. What draws me to bouldering over sport climbing is the problem-solving aspect: each route is a puzzle with a unique sequence of moves, and finding the right beta (solution) takes the same methodical thinking as debugging a VHDL routine.</p><p>The discipline also demands the ability to step back, rest, and return with fresh eyes — a lesson that transfers directly to research and engineering work.</p>",
             "tags": [
               "Bouldering",
-              "Escalade",
-              "Bloc",
-              "6B+",
-              "Outdoors",
-              "Nature",
               "Problem Solving",
               "Endurance"
             ]
           },
           "tags": [
             "Bouldering",
-            "Escalade",
-            "Bloc",
-            "6B+",
-            "Outdoors",
-            "Nature",
             "Problem Solving",
             "Endurance"
           ],
@@ -750,22 +583,14 @@
               "Maker",
               "DIY",
               "PCB",
-              "Hardware",
-              "IoT",
-              "LoRaWAN",
-              "Embedded",
-              "Home Automation"
+              "IoT"
             ]
           },
           "tags": [
             "Maker",
             "DIY",
             "PCB",
-            "Hardware",
-            "IoT",
-            "LoRaWAN",
-            "Embedded",
-            "Home Automation"
+            "IoT"
           ],
           "id": "pass_2"
         },
@@ -780,26 +605,14 @@
               "Scouting",
               "Chef Scout",
               "Leadership",
-              "Teamwork",
-              "Engagement",
-              "Outdoors",
-              "Nature",
-              "10+ years",
-              "Roverway 2024",
-              "Norway"
+              "Roverway 2024"
             ]
           },
           "tags": [
             "Scouting",
             "Chef Scout",
             "Leadership",
-            "Teamwork",
-            "Engagement",
-            "Outdoors",
-            "Nature",
-            "10+ years",
-            "Roverway 2024",
-            "Norway"
+            "Roverway 2024"
           ],
           "id": "pass_3"
         },
@@ -818,24 +631,16 @@
             ],
             "tags": [
               "Space",
-              "Aeronautics",
-              "ISAE-SUPAERO",
-              "Microelectronics",
               "Tolosat",
-              "CubeSat",
               "BIA",
-              "N7"
+              "ISAE-SUPAERO"
             ]
           },
           "tags": [
             "Space",
-            "Aeronautics",
-            "ISAE-SUPAERO",
-            "Microelectronics",
             "Tolosat",
-            "CubeSat",
             "BIA",
-            "N7"
+            "ISAE-SUPAERO"
           ],
           "id": "pass_4"
         }
@@ -852,17 +657,13 @@
           "article": {
             "title": "Scouting — A Lifelong Commitment",
             "tag": "Civic Engagement",
-            "body": "<p>I have been involved in scouting since I was 10, starting as a youth at <strong>EDLN (Éclaireuses et Éclaireurs de la Nature)</strong> Marseille until I was 20. At 17, I became a year-round scout leader at <strong>EEDF (Éclaireuses et Éclaireurs de France)</strong> in Trets Garlaban, and at the end of the year, I led their summer camp in Nantes.</p><p>During my higher education in Salon-de-Provence, I joined the <strong>EDLN GLOP (Groupe Local Ouest Provence)</strong> where I was a unit leader for two years, before moving to <strong>EDLN Toulon</strong>.</p><p>Internationally, I participated as a youth in <strong>Roverway (Norway)</strong> and led a camp in <strong>Germany (Summer 2026)</strong> for two age groups (11-17 years old).</p><p>Throughout my years as a leader, I primarily supervised the 8-10 age group. <strong>Currently, I am a Scout Leader in Toulouse</strong>, supervising the 14-17 age group.</p>",
+            "body": "<p>I have been involved in scouting since I was 10, starting as a youth at <strong>EDLN (Éclaireuses et Éclaireurs de la Nature)</strong> Marseille until I was 20. At 17, I became a year-round scout leader at <strong>EEDF (Éclaireuses et Éclaireurs de France)</strong> in Trets Garlaban, and at the end of the year, I led their summer camp in Nantes.</p><p>During my higher education in Salon-de-Provence, I joined the <strong>EDLN GLOP (Groupe Local Ouest Provence)</strong> where I was a unit leader for two years, before moving to <strong>EDLN Toulon</strong>.</p><p>Internationally, I participated as a youth in <strong>Roverway (Norway)</strong> and led a camp in <strong>Germany (Summer 2026)</strong> for two age groups (11-17 years old).</p><p>Throughout my years as a leader, I primarily supervised the 8-10 age group. <strong>Currently, I am a Scout Leader in Toulouse</strong>, supervising the 14-17 age group.</p><p><strong>Civic Commitment Volume:</strong> Over <strong>40 hours</strong> (well exceeding the 40-hour RSE requirement for the ENSEEIHT engineering diploma) dedicated annually to youth education, camp logistics, and international exchanges.</p>",
             "tags": [
               "Scouting",
-              "Scout Leader",
+              "Chef Scout",
               "Leadership",
-              "Youth",
-              "<a href='https://www.edln.org/' target='_blank'>EDLN</a>",
-              "<a href='https://www.eedf.fr/' target='_blank'>EEDF</a>",
-              "Roverway",
-              "Germany 2026",
-              "Toulouse"
+              "EDLN",
+              "Roverway 2024"
             ],
             "links": [
               {
@@ -872,19 +673,23 @@
               {
                 "label": "EEDF Website",
                 "url": "https://www.eedf.fr/"
+              },
+              {
+                "label": "Instagram Proof — Roverway 2024 (Norway)",
+                "url": "https://www.instagram.com/p/C5WH8b7q4Gt/"
+              },
+              {
+                "label": "Instagram Proof — International Scout Camp",
+                "url": "https://www.instagram.com/p/C_QNgeBIDRY/"
               }
             ]
           },
           "tags": [
             "Scouting",
-            "Scout Leader",
+            "Chef Scout",
             "Leadership",
-            "Youth",
-            "<a href='https://www.edln.org/' target='_blank'>EDLN</a>",
-            "<a href='https://www.eedf.fr/' target='_blank'>EEDF</a>",
-            "Roverway",
-            "Germany 2026",
-            "Toulouse"
+            "EDLN",
+            "Roverway 2024"
           ],
           "id": "civ_0",
           "status": "ongoing"
@@ -899,19 +704,13 @@
             "tags": [
               "BDE",
               "IUT Salon",
-              "Leadership",
-              "Event Organization",
-              "Colloc GEII 2024",
-              "Marseille"
+              "Leadership"
             ]
           },
           "tags": [
             "BDE",
             "IUT Salon",
-            "Leadership",
-            "Event Organization",
-            "Colloc GEII 2024",
-            "Marseille"
+            "Leadership"
           ],
           "id": "civ_1",
           "status": "past"
@@ -922,7 +721,7 @@
           "article": {
             "title": "Provençal Intelligence Agency — Park4Move",
             "tag": "Civic Engagement",
-            "body": "<p>As <strong>Secretary of the PIA</strong> (Provençal Intelligence Agency) — a student association at IUT Salon-de-Provence — I contributed to the <strong>Park4Move</strong> project: an open-source connected urban mobility solution designed for people with reduced mobility (PMR) and the elderly.</p><p>The system used <strong>LoRaWAN sensors</strong> deployed across parking spaces in Salon-de-Provence to detect availability in real time. The data was displayed on an interactive Progressive Web App accessible at <strong>park4move.fr</strong>.</p><p><strong>Key achievements:</strong></p><ul><li>Winner of the Aix-Marseille University <strong>Service Learning award</strong></li><li>Selected to represent AMU at the <strong>European Service Learning Forum in Bucharest</strong> (among 10 projects from 5 European universities)</li><li>Presented the project to the French Minister of Higher Education and local elected officials</li></ul>",
+            "body": "<p>As <strong>Secretary of the Provençal Intelligence Agency (PIA)</strong> — a student association of 10–20 committed students at IUT Salon-de-Provence — I contributed to the <strong>Park4Move</strong> project: an open-source connected urban mobility solution designed for people with reduced mobility (PMR) and the elderly.</p><p><strong>Association Objectives:</strong></p><ul><li>Improve local residents' quality of life in Salon-de-Provence through inclusive urban technology.</li><li>Build hands-on engineering skills and apply university knowledge in the field.</li><li>Collaborate with public institutions (City of Salon-de-Provence) and private partners.</li></ul><p><strong>Key Achievements:</strong></p><ul><li>Winner of the Aix-Marseille University <strong>Service Learning award</strong>.</li><li>Selected to represent AMU at the <strong>European Service Learning Forum in Bucharest</strong> (among 10 projects from 5 European universities).</li><li>Demonstrated Park4Move to the French Minister of Higher Education and local officials.</li></ul>",
             "links": [
               {
                 "label": "park4move.fr",
@@ -933,20 +732,16 @@
               "PIA",
               "Park4Move",
               "LoRaWAN",
-              "IoT",
-              "PMR",
               "Service Learning",
-              "IUT Salon"
+              "PMR"
             ]
           },
           "tags": [
             "PIA",
             "Park4Move",
             "LoRaWAN",
-            "IoT",
-            "PMR",
             "Service Learning",
-            "IUT Salon"
+            "PMR"
           ],
           "id": "civ_2",
           "status": "past"
@@ -994,7 +789,8 @@
       "security": "Security & Access",
       "lock_btn": "Lock Portfolio",
       "analytics": "Analytics & Tracking",
-      "analytics_btn": "Recruiter Insights Dashboard"
+      "analytics_btn": "Recruiter Insights Dashboard",
+      "effect": "Background FX"
     },
     "footer_custom": "Portfolio of Louis Ghiglione",
     "footer_credits": "Created by Louis Ghiglione based on the CAM course guidelines 2026/2027 for FISA students (CAREERS AND MANAGEMENT - Fabienne Iché & Genevieve Casey) and the AI tool Antigravity. <br/> <a href=\"https://github.com/louis289/portfolio-louis-ghiglione.git\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--color-accent);\">Clone the Original GitHub Repo</a>",
@@ -1263,6 +1059,31 @@
         "category": "Industrial Automation",
         "description": "Programming Programmable Logic Controllers (PLCs) and industrial SCADA networks to supervise complex mission-critical processes.",
         "link": "#"
+      },
+      "IRnova": {
+        "category": "Host Company (Mobility)",
+        "description": "IRnova AB (Electrum 236, Kista, Stockholm, Sweden) is a European leader in cooled infrared detectors (QWIP, T2SL, HOT) and focal plane arrays for space, defense, and industrial sensing. Louis will complete a 9-week mobility there in Summer 2027.",
+        "link": "https://irnova.se/"
+      },
+      "Space": {
+        "category": "Target Industry",
+        "description": "Aerospace and satellite payload electronics — combining Louis's BIA certification, Tolosat CubeSat participation, and CMOS/FPGA work at ISAE-SUPAERO toward his FPGA Design Engineer career objective.",
+        "link": "https://www.isae-supaero.fr/en/"
+      },
+      "MATLAB": {
+        "category": "Engineering & Modeling",
+        "description": "Numerical computing and Simulink modeling environment used across control theory (PID DC motor regulation) and neural network regression modeling (R² = 0.968).",
+        "link": "https://www.mathworks.com/products/matlab.html"
+      },
+      "EDLN": {
+        "category": "Youth & Civic Movement",
+        "description": "Éclaireuses et Éclaireurs de la Nature: a French scouting association combining outdoor education, mindfulness, and ecological citizenship where Louis grew up and served as unit leader.",
+        "link": "https://www.edln.org/"
+      },
+      "Roverway 2024": {
+        "category": "International Scouting Event",
+        "description": "European scout & guide gathering hosted in Norway in 2024 bringing together thousands of young adults from across Europe for two weeks of international teamwork and wilderness expeditions.",
+        "link": "https://www.instagram.com/p/C5WH8b7q4Gt/"
       }
     }
   },
@@ -1285,30 +1106,12 @@
       "destinations": [
         {
           "id": "dest-1",
-          "lat": 59.4032,
-          "lng": 17.9446,
+          "lat": 59.4049,
+          "lng": 17.9502,
           "city": "Stockholm (Kista)",
           "country": "Suède",
           "i18nTitle": "mobility.d1_title",
           "i18nDesc": "mobility.d1_desc"
-        },
-        {
-          "id": "dest-2",
-          "lat": 45.5017,
-          "lng": -73.5673,
-          "city": "Montréal",
-          "country": "Canada",
-          "i18nTitle": "mobility.d2_title",
-          "i18nDesc": "mobility.d2_desc"
-        },
-        {
-          "id": "dest-3",
-          "lat": 41.3851,
-          "lng": 2.1734,
-          "city": "Barcelone",
-          "country": "Espagne",
-          "i18nTitle": "mobility.d3_title",
-          "i18nDesc": "mobility.d3_desc"
         }
       ],
       "site_password": "n7",
@@ -1338,12 +1141,12 @@
     "welcome": {
       "tag": "E-Portfolio · INP N7 · 2026",
       "hero_name": "Louis<br/>Ghiglione",
-      "hero_sub": "Élève-Ingénieur à l'ENSEEIHT (N7, 3EA), apprenti ingénieur conception microélectronique dans le groupe Capteurs d'Image Intégrés (CIME-DEOS) à l'ISAE-SUPAERO. À la recherche d'une mobilité internationale de 12 semaines.",
+      "hero_sub": "Élève-Ingénieur à l'ENSEEIHT (N7, 3EA) et apprenti ingénieur conception microélectronique dans le groupe Capteurs d'Image Intégrés (CIMI-DEOS) à l'ISAE-SUPAERO. Mobilité internationale confirmée pour l'été 2027 chez IRnova AB (Stockholm, Suède).",
       "hero_cta": "Découvrir mon profil →",
       "about_tag": "À propos",
       "about_title": "Qui suis-je ?",
       "about_desc": "Une brève introduction à mon parcours, mes valeurs et mes ambitions.",
-      "about_text1": "Élève-Ingénieur de 21 ans à l'ENSEEIHT (N7, 3EA — Électronique, Énergie Électrique, Automatique), apprenti ingénieur conception microélectronique dans le groupe CIME-DEOS (Capteurs d'Image Intégrés) à l'ISAE-SUPAERO. Je travaille sur des architectures de circuits de lecture CMOS (CADENCE), des routines de commande VHDL vérifiées sur FPGA Xilinx (Vivado), et le flux ASIC complet.",
+      "about_text1": "Élève-Ingénieur de 21 ans à l'ENSEEIHT (N7, 3EA — Électronique, Énergie Électrique, Automatique), apprenti ingénieur conception microélectronique dans le groupe CIMI-DEOS (Capteurs d'Image Intégrés) à l'ISAE-SUPAERO. Je travaille sur des architectures de circuits de lecture CMOS (CADENCE), des routines de commande VHDL vérifiées sur FPGA Xilinx (Vivado), et le flux ASIC complet.",
       "about_text2": "Avant N7, j'ai obtenu un BUT GEII (Top 3 de promotion) à l'IUT Aix-Marseille (Salon-de-Provence), et deux expériences chez <strong>Fare Ingenierie</strong> : un stage sur l'automatisation d'un superyacht de 80m et la réalisation d'un système IoT LoRaWAN, puis une alternance sur une architecture IoT critique pour le site de fusion nucléaire ITER. Certifications : Cisco CCNA, BIA, PSC1, B2V, BAFA/ASF. En dehors : bloc (6B+), VTT, culture maker, Chef Scout depuis 10+ ans.",
       "uvp_tag": "Proposition de valeur unique",
       "uvp_title": "Ce qui me distingue",
@@ -1360,40 +1163,26 @@
       "desc": "Projets issus de N7, de mon alternance à l'ISAE-Supaero et de mes travaux précédents.",
       "items": [
         {
-          "title": "Conception ASIC & FPGA — ISAE-Supaero (CIMI)",
+          "title": "Conception ASIC & FPGA — ISAE-SUPAERO (CIMI-DEOS)",
           "desc": "Conception de capteurs d'images CMOS à l'ISAE-SUPAERO (CIMI-DEOS) : étude bibliographique des CAN, conception d'un CAN simple rampe conforme au cahier des charges et modélisation d'une matrice de pixels 4T (4 transistors).",
           "article": {
-            "title": "Conception ASIC & FPGA — ISAE-SUPAERO (CIME-DEOS)",
+            "title": "Conception ASIC & FPGA — ISAE-SUPAERO (CIMI-DEOS)",
             "tag": "Projet",
-            "body": "<p>En tant qu'apprenti ingénieur dans le groupe <strong>CIME-DEOS</strong> (Capteurs d'Image Intégrés) à l'ISAE-SUPAERO, je travaille sur la chaîne de conception complète des circuits de lecture CMOS pour capteurs d'image.</p><ul><li><strong>Architectures de circuits de lecture CMOS</strong> — conçus sous CADENCE (Virtuoso)</li><li><strong>Routines de commande VHDL</strong> — implémentées et vérifiées sur FPGA Xilinx (Vivado)</li><li><strong>Flux ASIC complet</strong> — synthèse, placement et routage</li><li>Intégration dans le <strong>groupe de recherche CIMI</strong>, travaillant sur des systèmes de capteurs pour l'imagerie spatiale et industrielle</li></ul><p>Cette alternance connecte directement ma formation académique en électronique (3EA, N7) à la recherche de pointe en microélectronique.</p>",
+            "body": "<h4>Contexte &amp; Environnement</h4>\n<p>En tant qu'apprenti ingénieur en conception microélectronique au sein du groupe de recherche <strong>CIMI-DEOS</strong> (Capteurs d'Images Intégrés) à l'ISAE-SUPAERO (Toulouse), je participe au développement d'architectures de capteurs d'images CMOS dédiés à l'imagerie spatiale et scientifique.</p>\n<h4>Problématique</h4>\n<p>Les charges utiles optiques spatiales exigent des chaînes de lecture bas-bruit et un séquençage numérique déterministe sous de fortes contraintes de surface silicium, de consommation et de synchronisation.</p>\n<h4>Objectifs &amp; Méthodologie</h4>\n<ul>\n  <li><strong>Étude bibliographique CAN :</strong> Analyse comparative des topologies de convertisseurs analogique-numérique (CAN) en pied de colonne pour capteurs CMOS.</li>\n  <li><strong>Conception mixte (Cadence Virtuoso) :</strong> Modélisation et simulation d'un CAN simple rampe conforme au cahier des charges ainsi que d'une matrice de pixels actifs 4T (4 transistors).</li>\n  <li><strong>Logique programmable &amp; Validation (VHDL / Vivado) :</strong> Développement et vérification de routines de commande déterministes en VHDL sur banc de test FPGA Xilinx.</li>\n</ul>\n<h4>Résultats factuels &amp; Confidentialité</h4>\n<p>Dans le respect de la confidentialité industrielle (« Show the skill, not the secret »), les campagnes de simulation ont validé le respect des contraintes temporelles, les performances du CAN et le pilotage FPGA complet de la matrice de pixels.</p>\n<h4>Rôle personnel &amp; Soft Skills</h4>\n<p>Travail autonome au sein d'un laboratoire de recherche, rédaction de documentation technique structurée et revues de conception régulières avec les équipes analogique, numérique et optique.</p>",
             "tags": [
               "ISAE-SUPAERO",
-              "CIME-DEOS",
-              "Microélectronique",
+              "CIMI-DEOS",
               "CMOS",
-              "ASIC",
               "FPGA",
-              "CADENCE",
-              "VHDL",
-              "Xilinx",
-              "Hardware",
-              "N7",
-              "2025-2026"
+              "VHDL"
             ]
           },
           "tags": [
             "ISAE-SUPAERO",
-            "CIME-DEOS",
-            "Microélectronique",
+            "CIMI-DEOS",
             "CMOS",
-            "ASIC",
             "FPGA",
-            "CADENCE",
-            "VHDL",
-            "Xilinx",
-            "Hardware",
-            "N7",
-            "2025-2026"
+            "VHDL"
           ],
           "id": "proj_0",
           "status": "ongoing"
@@ -1407,32 +1196,18 @@
             "body": "<p>J'ai réalisé un stage de 10 semaines suivi d'une alternance d'un an chez <strong>Fare Ingénierie</strong>, bureau d'études spécialisé en automatisme et supervision.</p>\n<p><strong>Projets majeurs :</strong></p>\n<ul>\n<li><strong>Superyacht SY Tiara II :</strong> Refonte complète des programmes automates WAGO pour un yacht de 80 mètres.</li>\n<li><strong>Site d'ITER :</strong> Architecture IoT R&D intégrant des capteurs LoRaWAN via protocole MQTT sur automates pour la surveillance de sécurité.</li>\n<li><strong>SCADA Datalogger Sur-Mesure :</strong> Développement d'un système de transmission de données industrielles avec algorithme de prétraitement Edge, chunking, et stack Docker/Python/FastAPI/MySQL.</li>\n<li><strong>FareOps :</strong> Application web interne de gestion d'entreprise.</li>\n<li><strong>Supervision Silos :</strong> Mise à jour de la supervision d'un automate contrôlant 75 silos de billes de plastique.</li>\n</ul>",
             "tags": [
               "Fare Ingenierie",
-              "IoT",
-              "LoRaWAN",
-              "MQTT",
-              "Python",
-              "FastAPI",
-              "Docker",
-              "MySQL",
               "ITER",
-              "Automatisme",
-              "Hardware",
-              "2024-2026"
+              "LoRaWAN",
+              "Python",
+              "Automatisme"
             ]
           },
           "tags": [
             "Fare Ingenierie",
-            "IoT",
-            "LoRaWAN",
-            "MQTT",
-            "Python",
-            "FastAPI",
-            "Docker",
-            "MySQL",
             "ITER",
-            "Automatisme",
-            "Hardware",
-            "2024-2026"
+            "LoRaWAN",
+            "Python",
+            "Automatisme"
           ],
           "id": "proj_1",
           "status": "ongoing"
@@ -1443,7 +1218,7 @@
           "article": {
             "title": "Park4Move — Stationnement Connecté",
             "tag": "Projet",
-            "body": "<p><strong>Park4Move</strong> est une solution de mobilité urbaine connectée de bout en bout développée au sein de l'association étudiante PIA à l'IUT de Salon-de-Provence. Le système permet la détection en temps réel des places de stationnement disponibles pour les PMR.</p><p><strong>Stack technique :</strong></p><ul><li><strong>Capteurs LoRaWAN</strong> déployés sur les places, transmettant via <strong>MQTT</strong></li><li>Backend <strong>Python / FastAPI</strong> conteneurisé avec <strong>Docker</strong></li><li>Base de données <strong>MySQL</strong></li><li><strong>Progressive Web App</strong> avec carte Leaflet interactive (park4move.fr)</li></ul><p><strong>Impact :</strong> Lauréat du prix Service Learning européen — présenté au forum de Bucarest représentant AMU. Démonstration à la Ministre de l'Enseignement Supérieur.</p>",
+            "body": "<p><strong>Park4Move</strong> est une solution open-source de mobilité urbaine connectée développée au sein de l'association étudiante <strong>Provençal Intelligence Agency (PIA)</strong> à l'IUT de Salon-de-Provence pour suivre en temps réel la disponibilité des places PMR.</p><p><strong>Fonctionnement technique (du capteur à l'écran) :</strong></p><ul><li><strong>Capteur de stationnement :</strong> Détection discrète de la masse métallique d'un véhicule stationné sur la place.</li><li><strong>Réseau LoRaWAN &amp; Passerelle :</strong> Envoi basse consommation et longue portée vers une passerelle installée par la ville (autonomie de plusieurs années sur pile).</li><li><strong>Serveur &amp; Base de données :</strong> Backend Python / FastAPI conteneurisé sous Docker traitant les trames MQTT vers MySQL.</li><li><strong>Cartographie interactive (PWA) :</strong> Code couleur clair (libre, occupée, réservée ou en cours d'équipement) sur park4move.fr.</li></ul><p><strong>Impact :</strong> Lauréat du prix Service Learning d'Aix-Marseille Université, sélectionné pour le Forum Européen à Bucarest et présenté à la Ministre de l'Enseignement Supérieur.</p>",
             "links": [
               {
                 "label": "park4move.fr",
@@ -1451,35 +1226,19 @@
               }
             ],
             "tags": [
-              "PIA",
               "Park4Move",
+              "PIA",
               "LoRaWAN",
-              "IoT",
-              "MQTT",
-              "Python",
               "FastAPI",
-              "Docker",
-              "PMR",
-              "Handicap",
-              "Service Learning",
-              "IUT Salon",
-              "2023-2025"
+              "PMR"
             ]
           },
           "tags": [
-            "PIA",
             "Park4Move",
+            "PIA",
             "LoRaWAN",
-            "IoT",
-            "MQTT",
-            "Python",
             "FastAPI",
-            "Docker",
-            "PMR",
-            "Handicap",
-            "Service Learning",
-            "IUT Salon",
-            "2023-2025"
+            "PMR"
           ],
           "id": "proj_2",
           "status": "past"
@@ -1495,24 +1254,14 @@
               "Robotique",
               "Embarqué",
               "PCB",
-              "Hardware",
-              "C/C++",
-              "Arduino",
-              "IUT Salon",
-              "Résolution de problèmes",
-              "2023-2026"
+              "Hardware"
             ]
           },
           "tags": [
             "Robotique",
             "Embarqué",
             "PCB",
-            "Hardware",
-            "C/C++",
-            "Arduino",
-            "IUT Salon",
-            "Résolution de problèmes",
-            "2023-2026"
+            "Hardware"
           ],
           "id": "proj_3",
           "status": "ongoing"
@@ -1525,23 +1274,15 @@
             "tag": "Projet",
             "body": "<p>Ce projet consistait à rétro-ingénierer et recréer une application perdue en <strong>Visual Basic</strong> pour contrôler une matrice de LEDs via un bus I2C et un <strong>Arduino Uno</strong>.</p><p><strong>Caractéristiques clés :</strong></p><ul><li>Développement d'une interface utilisateur graphique (IHM) complète avec modes de dessin, lecture et contrôle.</li><li>Implémentation d'une communication série via le port COM pour envoyer les commandes I2C à l'Arduino.</li><li>Rédaction du cahier des charges et du dossier de fabrication.</li></ul>",
             "tags": [
-              "Visual Basic",
-              "IHM",
               "Arduino",
-              "I2C",
-              "Logiciel",
-              "Matériel",
-              "IUT Salon"
+              "IHM",
+              "Hardware"
             ]
           },
           "tags": [
-            "Visual Basic",
-            "IHM",
             "Arduino",
-            "I2C",
-            "Logiciel",
-            "Matériel",
-            "IUT Salon"
+            "IHM",
+            "Hardware"
           ],
           "id": "proj_4",
           "status": "past"
@@ -1554,21 +1295,15 @@
             "tag": "Projet",
             "body": "<p>Un projet académique complet sur l'automatique, centré sur la régulation de vitesse et de position d'un moteur à courant continu.</p><p><strong>Processus :</strong></p><ul><li>Modélisation mathématique et détermination de la fonction de transfert du système électromécanique.</li><li>Simulation des réponses indicielles et du comportement en boucle fermée avec des correcteurs proportionnels, intégraux et PID.</li><li>Implémentation réelle et réglage sur banc d'essai avec retour tachymétrique.</li></ul>",
             "tags": [
-              "Automatique",
+              "Automatisme",
               "PID",
-              "Moteur CC",
-              "Matlab/Simulink",
-              "Modélisation",
-              "IUT Salon"
+              "MATLAB"
             ]
           },
           "tags": [
-            "Automatique",
+            "Automatisme",
             "PID",
-            "Moteur CC",
-            "Matlab/Simulink",
-            "Modélisation",
-            "IUT Salon"
+            "MATLAB"
           ],
           "id": "proj_5",
           "status": "past"
@@ -1581,19 +1316,15 @@
             "tag": "Projet",
             "body": "<p>Lors de ma première année (BUT1), j'ai travaillé sur la <strong>SAE Testeur de Batterie</strong>, visant à concevoir un appareil électronique capable de mesurer et d'indiquer le niveau de charge d'une batterie.</p><p>Le projet comprenait :</p><ul><li><strong>Conception fonctionnelle :</strong> Analyse du cahier des charges et définition de l'architecture électronique.</li><li><strong>Électronique analogique :</strong> Conception des circuits de mesure et de comparaison pour piloter des indicateurs LED.</li><li><strong>Prototypage :</strong> Réalisation et test du circuit pour valider ses performances par rapport aux spécifications.</li></ul>",
             "tags": [
-              "Électronique",
-              "Testeur de Batterie",
               "Analogique",
               "Prototypage",
-              "IUT Salon"
+              "Hardware"
             ]
           },
           "tags": [
-            "Électronique",
-            "Testeur de Batterie",
             "Analogique",
             "Prototypage",
-            "IUT Salon"
+            "Hardware"
           ],
           "id": "proj_6",
           "status": "past"
@@ -1608,17 +1339,13 @@
             "tags": [
               "VHDL",
               "FPGA",
-              "Logique Numérique",
-              "Électronique",
-              "IUT Salon"
+              "Hardware"
             ]
           },
           "tags": [
             "VHDL",
             "FPGA",
-            "Logique Numérique",
-            "Électronique",
-            "IUT Salon"
+            "Hardware"
           ],
           "id": "proj_7",
           "status": "past"
@@ -1631,17 +1358,15 @@
             "tag": "Projet",
             "body": "<p>Dans le cadre d'une SAÉ à l'IUT de Salon-de-Provence, nous avons conçu la partie commande d'une alimentation par panneaux solaires.</p><p><strong>Objectif :</strong> Alimenter efficacement un téléphone portable et une carte Altera à microprocesseur.</p><p>Nous avons étudié la partie puissance, optimisé le rendement énergétique, simulé l'ensemble du montage, et rédigé les documents de mise en service et de maintenance de la carte de commande.</p>",
             "tags": [
-              "Électronique",
+              "Hardware",
               "Solaire",
-              "Gestion d'Énergie",
-              "IUT Salon"
+              "PCB"
             ]
           },
           "tags": [
-            "Électronique",
+            "Hardware",
             "Solaire",
-            "Gestion d'Énergie",
-            "IUT Salon"
+            "PCB"
           ],
           "id": "proj_8",
           "status": "past"
@@ -1654,21 +1379,15 @@
             "tag": "Projet",
             "body": "<p>Dans le cadre d'une SAÉ en GEII, nous avons conçu un <strong>robot suiveur de ligne entièrement analogique</strong> (aucune programmation). Ce robot était piloté par le son : un claquement de main pour avancer, un second pour s'arrêter.</p><p>En binôme, nous avons été responsables de la conception de la <strong>Carte Son</strong>. Nous avons réalisé la rétro-ingénierie, calculé la polarisation du microphone, conçu les filtres d'amplification analogique et validé les circuits permettant d'autoriser le déplacement du robot selon le signal acoustique.</p><p>Ce robot a été présenté à la <em>Fête de la Science</em> à Salon-de-Provence.</p>",
             "tags": [
-              "Électronique",
               "Analogique",
               "Robotique",
-              "Traitement du Son",
-              "Filtres",
-              "IUT Salon"
+              "PCB"
             ]
           },
           "tags": [
-            "Électronique",
             "Analogique",
             "Robotique",
-            "Traitement du Son",
-            "Filtres",
-            "IUT Salon"
+            "PCB"
           ],
           "id": "proj_9",
           "status": "past"
@@ -1682,23 +1401,38 @@
             "body": "<p>Ce projet pratique était centré sur le contrôle de bras robotisés industriels (<strong>Dobot</strong> et <strong>Niryo Ned</strong>).</p><p>Nous avons développé un scénario automatisé dans lequel les deux robots fonctionnaient de manière indépendante pour trier et ranger des pièces dans des zones de travail spécifiques. Le projet a nécessité d'appréhender la cinématique, de définir des spécifications opérationnelles et de concevoir un algorithme robuste pour synchroniser les tâches.</p>",
             "tags": [
               "Robotique",
-              "Industriel",
-              "Dobot",
-              "Niryo Ned",
-              "Cinématique",
-              "Automatisme"
+              "Automatisme",
+              "Industriel"
             ]
           },
           "tags": [
             "Robotique",
-            "Industriel",
-            "Dobot",
-            "Niryo Ned",
-            "Cinématique",
-            "Automatisme"
+            "Automatisme",
+            "Industriel"
           ],
           "id": "proj_10",
           "status": "past"
+        },
+        {
+          "id": "proj_11",
+          "status": "past",
+          "title": "Modélisation par Réseau de Neurones — SAÉ IA (MATLAB)",
+          "desc": "Entraînement et validation d'un modèle de régression par réseau de neurones sous MATLAB atteignant R² = 0,968 en test.",
+          "tags": [
+            "MATLAB",
+            "Intelligence Artificielle",
+            "Modélisation"
+          ],
+          "article": {
+            "title": "Modélisation par Réseau de Neurones — SAÉ IA (MATLAB)",
+            "tag": "Projet",
+            "body": "<p>Projet d'ingénierie appliquée portant sur l'entraînement et la validation d'un réseau de neurones de régression sous <strong>MATLAB</strong>.</p><ul><li><strong>Suivi d'entraînement :</strong> Analyse de la convergence RMSE et de la fonction de perte sur 5 000 itérations.</li><li><strong>Performance en test :</strong> Validation par test de parité atteignant <strong>R² = 0,968</strong> et comparaison prédiction/réel sur 400 échantillons triés.</li></ul>",
+            "tags": [
+              "MATLAB",
+              "Intelligence Artificielle",
+              "Modélisation"
+            ]
+          }
         }
       ]
     },
@@ -1714,12 +1448,12 @@
       "item2_title": "Profil LinkedIn",
       "item2_desc": "À jour · Apprenti ingénieur conception microélectronique — Capteurs d'Image Intégrés (CIME-DEOS) à l'ISAE-SUPAERO",
       "item2_link": "Voir sur LinkedIn",
-      "item3_title": "Entretien Professionnel #1 (via LinkedIn)",
-      "item3_person": "Ingénieur Senior Conception FPGA & Électronique Spatiale — Systèmes Spatiaux & Défense",
-      "item3_learnt": "Entretien mené via LinkedIn (face aux délais techniques sur mobile de My Job Glasses). Échange approfondi sur la conception FPGA spatiale (durcissement aux radiations, tolérance aux pannes) et la vérification RTL. Enseignement clé : la rigueur de simulation sous Vivado et la traçabilité des bancs de test sont les compétences les plus décisives.",
-      "item4_title": "Entretien Professionnel #2 (via LinkedIn)",
-      "item4_person": "Responsable Systèmes Embarqués & Automatisme Industriel",
-      "item4_learnt": "Entretien mené via LinkedIn. Analyse des architectures matérielles critiques et de la coordination pluridisciplinaire. Enseignement clé : la clarté de documentation des interfaces et l'approche modulaire sont indispensables pour faire le lien entre le matériel et le logiciel.",
+      "item3_title": "Entretien My Job Glasses #1 (À compléter)",
+      "item3_person": "Profil ciblé : Ingénieur Conception FPGA / ASIC (Spatial & Défense, hors famille et équipe actuelle)",
+      "item3_learnt": "À renseigner après réalisation d'un échange réel de 15 minutes via My Job Glasses, LinkedIn ou le réseau alumni N7 (Qui / Pourquoi / Ce que j'ai appris).",
+      "item4_title": "Entretien My Job Glasses #2 (À compléter)",
+      "item4_person": "Profil ciblé : Responsable Technique Hardware / Chef de Projet Embarqué (hors famille et équipe actuelle)",
+      "item4_learnt": "À renseigner après réalisation d'un échange réel de 15 minutes via My Job Glasses, LinkedIn ou le réseau alumni N7 (Qui / Pourquoi / Ce que j'ai appris).",
       "jobs_tag": "EXPÉRIENCES",
       "jobs_title": "Emplois Passés & Postes Occupés",
       "milestones_tag": "OBJECTIFS",
@@ -1734,12 +1468,8 @@
             "desc": "Conception de capteurs d'image CMOS spatiaux, simulation et caractérisation de blocs de lecture analogique et numérique.",
             "tags": [
               "ISAE-SUPAERO",
-              "Microélectronique",
+              "CIMI-DEOS",
               "CMOS",
-              "Analogique",
-              "Numérique",
-              "Tolosat",
-              "Cadence",
               "VHDL"
             ],
             "article": {
@@ -1748,12 +1478,8 @@
               "body": "<h4>Postes occupés</h4><p><strong>Apprenti Ingénieur en Conception Microélectronique Analogique et Numérique</strong> au sein de l'équipe CIMI (Capteurs d'Images et Systèmes Intégrés) du département CIME-DEOS à l'ISAE-SUPAERO (Toulouse). Formation en alternance sous statut d'élève-ingénieur FISA à l'ENSEEIHT.</p><h4>Projets liés</h4><ul><li><strong>Capteurs d'image CMOS pour l'espace :</strong> Conception et modélisation de blocs de lecture analogique de pixels, convertisseurs analogique-numérique (ADC) et chaînes d'acquisition bas-bruit sous contraintes radiatives spatiales.</li><li><strong>CubeSat Tolosat (Nanosatellite 3U) :</strong> Intégration de charges utiles scientifiques et validation de chaînes de mesure électroniques.</li></ul>",
               "tags": [
                 "ISAE-SUPAERO",
-                "Microélectronique",
+                "CIMI-DEOS",
                 "CMOS",
-                "Analogique",
-                "Numérique",
-                "Tolosat",
-                "Cadence",
                 "VHDL"
               ],
               "links": [
@@ -1776,30 +1502,20 @@
             "location": "Salon-de-Provence & Cadarache, France",
             "desc": "Architecture IoT LoRaWAN/MQTT pour le site nucléaire d'ITER, programmes automates industriels et backend web FastAPI sécurisé.",
             "tags": [
-              "Fare Ingénierie",
+              "Fare Ingenierie",
               "ITER",
               "LoRaWAN",
-              "MQTT",
-              "Automatisme",
-              "Python",
-              "FastAPI",
-              "Docker",
-              "MySQL"
+              "FastAPI"
             ],
             "article": {
               "title": "FARE INGÉNIERIE · Alternant Automaticien en Bureau d'Études",
               "tag": "Expérience Professionnelle",
               "body": "<h4>Postes occupés</h4><p><strong>Alternant Automaticien & Développeur IoT en Bureau d'Études</strong> chez FARE Ingénierie (Salon-de-Provence), société d'ingénierie spécialisée dans l'automatisme industriel et les systèmes critiques.</p><h4>Projets liés</h4><ul><li><strong>Projet ITER (Nucléaire & Sécurité) :</strong> Conception et déploiement R&D d'une architecture IoT de bout en bout intégrant des capteurs LoRaWAN communicant en MQTT directement avec des automates programmables industriels (PLC) sur le chantier de fusion nucléaire ITER à Cadarache.</li><li><strong>Backend & Supervision sécurisée :</strong> Développement d'une API backend robuste en Python / FastAPI, conteneurisée sous Docker avec persistance de données MySQL selon un cahier des charges rigoureux.</li></ul>",
               "tags": [
-                "Fare Ingénierie",
+                "Fare Ingenierie",
                 "ITER",
                 "LoRaWAN",
-                "MQTT",
-                "Automatisme",
-                "Python",
-                "FastAPI",
-                "Docker",
-                "MySQL"
+                "FastAPI"
               ],
               "links": [
                 {
@@ -1821,26 +1537,20 @@
             "location": "Salon-de-Provence & La Ciotat, France",
             "desc": "Refonte intégrale du programme automate du yacht SY Tiara II (80 m), capteurs LoRaWAN et progiciel web interne.",
             "tags": [
-              "Fare Ingénierie",
+              "Fare Ingenierie",
               "Automatisme",
-              "SY Tiara II",
-              "Yachting",
               "LoRaWAN",
-              "Python",
-              "MySQL"
+              "Python"
             ],
             "article": {
               "title": "FARE INGÉNIERIE · Stagiaire Automaticien en Bureau d'Études",
               "tag": "Expérience Professionnelle",
               "body": "<h4>Postes occupés</h4><p><strong>Stagiaire Automaticien en Bureau d'Études</strong> chez FARE Ingénierie (stage technique de BUT GEII de 4 mois).</p><h4>Projets liés</h4><ul><li><strong>Superyacht SY Tiara II (80 m) :</strong> Pilotage complet de la refonte du programme automate de supervision et de contrôle commande bord (automates Schneider / Unity Pro).</li><li><strong>Capteurs IoT & Gestion d'entreprise :</strong> Intégration de capteurs LoRaWAN et conception d'une application web interne de gestion d'entreprise en Python/MySQL.</li></ul>",
               "tags": [
-                "Fare Ingénierie",
+                "Fare Ingenierie",
                 "Automatisme",
-                "SY Tiara II",
-                "Yachting",
                 "LoRaWAN",
-                "Python",
-                "MySQL"
+                "Python"
               ],
               "links": [
                 {
@@ -1852,98 +1562,56 @@
             "id": "car_2"
           }
         ]
-      }
+      },
+      "item1_cv_en": "CV (Anglais) — Télécharger",
+      "item1_cv_fr": "CV (Français) — Télécharger",
+      "item1_cover_en": "Lettre de motivation (Anglais) — Télécharger",
+      "item1_cover_fr": "Lettre de motivation (Français) — Télécharger"
     },
     "mobility": {
       "tag": "Mobilité",
-      "title": "Mes Trois Projets de Mobilité",
-      "desc": "Destinations, motivations et cohérence avec les objectifs de mon employeur.",
-      "map_placeholder": "Carte interactive — cliquer les marqueurs pour les détails",
-      "d1_title": "IRnova AB — Stockholm / Kista, Suède",
-      "d1_desc": "Mobilité en entreprise de 13 semaines (21 juin au 17 septembre) chez IRnova, spécialiste des détecteurs infrarouges et semi-conducteurs. Partenariat direct avec le laboratoire ISAE-SUPAERO (DEOS/CIMI). Missions sur l'électronique de lecture des capteurs infrarouges.",
-      "d1_country": "Espagne",
-      "d1_period": "Printemps 2026",
-      "d2_title": "Montréal, Canada",
-      "d2_desc": "Stage de recherche à Polytechnique Montréal — environnement francophone en Amérique du Nord, laboratoires de microélectronique de pointe.",
-      "d2_country": "Canada",
-      "d2_period": "Été 2026",
-      "d3_title": "Singapour",
-      "d3_desc": "Projet industriel à NUS (National University of Singapore) — hub Asie-Pacifique, ouverture internationale et culture de l'innovation.",
-      "d3_country": "Singapour",
-      "d3_period": "Automne 2027",
+      "title": "Mobilité Internationale — IRnova AB (Suède)",
+      "desc": "Mobilité industrielle confirmée pour l'été 2027 à Stockholm (Kista), organisée avec mon maître d'apprentissage à l'ISAE-SUPAERO.",
+      "map_placeholder": "Carte interactive — cliquer sur le marqueur pour les détails",
+      "d1_title": "IRnova AB — Stockholm (Kista), Suède",
+      "d1_desc": "Mobilité de 9 semaines (semaine du 19 juillet au 17 septembre 2027) chez IRnova AB (Electrum 236, Isafjordsgatan 26, Kista). Spécialiste européen des détecteurs infrarouges refroidis (QWIP, T2SL, HOT), en partenariat avec ISAE-SUPAERO CIMI-DEOS.",
+      "d1_country": "Suède",
+      "d1_period": "19 juillet – 17 septembre 2027 (9 semaines)",
       "items": [
         {
           "id": "mob_0",
+          "status": "ongoing",
           "title": "IRnova AB — Stockholm (Kista), Suède",
-          "desc": "Mise à disposition de 13 semaines (21 juin au 17 septembre). Électronique de lecture pour capteurs infrarouges. Partenariat avec l'ISAE-SUPAERO.",
+          "desc": "Mobilité confirmée de 9 semaines (semaine du 19 juillet au 17 septembre 2027) avec le soutien de l'ISAE-SUPAERO. Détecteurs infrarouges refroidis (QWIP, T2SL, HOT) et électronique de lecture à Kista, Stockholm.",
           "tags": [
-            "Suède",
             "IRnova",
-            "Capteurs Infrarouges",
+            "Suède",
             "ISAE-SUPAERO",
-            "13 Semaines"
-          ],
-          "image": "./images/mobility_singapore.jpg"
-        },
-        {
-          "title": "Montréal, Canada",
-          "desc": "Stage de recherche appliquée à Polytechnique Montréal — environnement nord-américain d'excellence, laboratoires de pointe en microélectronique et technologies quantiques.",
-          "tags": [
-            "Polytechnique Montréal",
-            "Canada",
-            "Recherche",
-            "Microélectronique",
-            "Québec"
+            "Capteurs Infrarouges",
+            "9 Semaines"
           ],
           "article": {
-            "title": "Montréal, Canada · Polytechnique Montréal",
-            "tag": "Mobilité Internationale",
-            "body": "<p>Stage de recherche appliquée en laboratoire au sein de <strong>Polytechnique Montréal</strong>, pôle majeur de recherche en technologies quantiques et micro/nano-électronique.</p><h4>Objectifs et valeur ajoutée</h4><ul><li>Travail en laboratoire de microfabrication et caractérisation de composants sous contraintes extrêmes.</li><li>Découverte des méthodologies de recherche et développement nord-américaines.</li><li>Valorisation directe pour les capteurs d'image spatiaux développés à l'ISAE-SUPAERO.</li></ul><p><strong>Période envisagée :</strong> Été 2026.</p>",
+            "title": "IRnova AB · Stockholm (Kista), Suède",
+            "tag": "Mobilité Internationale Confirmée",
+            "body": "<p><strong>IRnova AB</strong> est un acteur européen de référence dans la conception et la production de détecteurs infrarouges refroidis et de matrices focales (FPA), disposant d'une salle blanche certifiée ISO 9001 de 1 300 m&sup2; au cœur du pôle technologique de Kista (Stockholm).</p>\n<h4>Informations &amp; Calendrier</h4>\n<ul>\n  <li><strong>Entreprise d'accueil :</strong> IRnova AB — Electrum 236, Isafjordsgatan 26 (Ascenseur C, 5e étage), SE-164 40 Kista, Suède.</li>\n  <li><strong>Période :</strong> Semaine du <strong>19 juillet au 17 septembre 2027</strong> (9 semaines — conforme aux exigences FISA de l'INP-ENSEEIHT).</li>\n  <li><strong>Faisabilité employeur :</strong> Opportunité trouvée et validée via mon maître d'apprentissage à l'<strong>ISAE-SUPAERO (CIMI-DEOS)</strong> au sein d'une entreprise partenaire reconnue.</li>\n</ul>\n<h4>Synergie Technique</h4>\n<ul>\n  <li><strong>Technologies clés :</strong> Détecteurs QWIP, super-réseaux Type-II (T2SL) et capteurs HOT (High Operating Temperature) pour les systèmes spatiaux, la défense et la détection industrielle de gaz.</li>\n  <li><strong>Apport professionnel :</strong> Continuité directe avec mes missions sur les circuits de lecture CMOS et routines FPGA à l'ISAE-SUPAERO.</li>\n</ul>",
             "tags": [
-              "Polytechnique Montréal",
-              "Canada",
-              "Recherche",
-              "Microélectronique",
-              "Québec"
+              "IRnova",
+              "Suède",
+              "ISAE-SUPAERO",
+              "Capteurs Infrarouges",
+              "9 Semaines"
             ],
             "links": [
               {
-                "label": "Site Polytechnique Montréal",
-                "url": "https://www.polymtl.ca/"
-              }
-            ]
-          },
-          "id": "mob_1"
-        },
-        {
-          "title": "Singapour",
-          "desc": "Projet industriel ou capstone à Singapour (NUS / NTU) — carrefour mondial des semi-conducteurs, exposition internationale de premier plan et vision globale des supply chains de puces.",
-          "tags": [
-            "Singapour",
-            "NUS",
-            "Semi-conducteurs",
-            "Asie-Pacifique",
-            "Innovation"
-          ],
-          "article": {
-            "title": "Singapour · Hub Semi-conducteurs Asie-Pacifique (NUS / NTU)",
-            "tag": "Mobilité Internationale",
-            "body": "<p>Projet de fin d'études ou mission industrielle à Singapour, l'un des plus grands hubs mondiaux de fonderies et de packaging semi-conducteurs avancés.</p><h4>Perspectives et compétences</h4><ul><li>Exposition directe aux grands industriels mondiaux des semi-conducteurs (fonderies, test, packaging avancé).</li><li>Travail dans un environnement 100% anglophone hautement cosmopolite et exigeant.</li><li>Apport d'une vision globale des chaînes d'approvisionnement des puces électroniques.</li></ul><p><strong>Période envisagée :</strong> Automne 2027.</p>",
-            "tags": [
-              "Singapour",
-              "NUS",
-              "Semi-conducteurs",
-              "Asie-Pacifique",
-              "Innovation"
-            ],
-            "links": [
+                "label": "Site officiel IRnova",
+                "url": "https://irnova.se/"
+              },
               {
-                "label": "Site NUS Singapore",
-                "url": "https://nus.edu.sg/"
+                "label": "Localisation (Kista, Stockholm)",
+                "url": "https://www.openstreetmap.org/?mlat=59.4049&mlon=17.9502#map=16/59.4049/17.9502"
               }
             ]
-          },
-          "id": "mob_2"
+          }
         }
       ]
     },
@@ -1961,17 +1629,13 @@
             "body": "<p>Je roule régulièrement en VTT — un sport qui combine parfaitement défi technique, endurance physique et temps en nature. Que ce soit sur les sentiers du Luberon ou les forêts autour de Toulouse, le VTT me donne un sens de la liberté et de la résilience qui alimente ma façon d'aborder les problèmes d'ingénierie.</p><p>Le processus mental est étonnamment similaire au débogage : lire le terrain, ajuster sa trajectoire, s'engager dans le mouvement. Pas de raccourci, juste de la méthode et de la pratique.</p>",
             "tags": [
               "VTT",
-              "MTB",
               "Nature",
-              "Outdoors",
               "Endurance"
             ]
           },
           "tags": [
             "VTT",
-            "MTB",
             "Nature",
-            "Outdoors",
             "Endurance"
           ],
           "id": "pass_0"
@@ -1985,22 +1649,12 @@
             "body": "<p>Je suis particulièrement passionné par l'escalade en bloc, avec un niveau actuel de <strong>6B+</strong>. Ce qui m'attire dans le bloc c'est l'aspect résolution de problèmes : chaque voie est un puzzle avec une séquence de mouvements unique, et trouver le bon beta demande la même pensée méthodique que le débogage d'une routine VHDL.</p><p>La discipline exige aussi de savoir prendre du recul, se reposer, et revenir avec un regard neuf — une leçon qui se transpose directement en recherche et en ingénierie.</p>",
             "tags": [
               "Escalade",
-              "Bouldering",
-              "Bloc",
-              "6B+",
-              "Nature",
-              "Outdoors",
               "Résolution de problèmes",
               "Endurance"
             ]
           },
           "tags": [
             "Escalade",
-            "Bouldering",
-            "Bloc",
-            "6B+",
-            "Nature",
-            "Outdoors",
             "Résolution de problèmes",
             "Endurance"
           ],
@@ -2017,22 +1671,14 @@
               "Maker",
               "DIY",
               "PCB",
-              "Hardware",
-              "IoT",
-              "LoRaWAN",
-              "Embarqué",
-              "Domotique"
+              "IoT"
             ]
           },
           "tags": [
             "Maker",
             "DIY",
             "PCB",
-            "Hardware",
-            "IoT",
-            "LoRaWAN",
-            "Embarqué",
-            "Domotique"
+            "IoT"
           ],
           "id": "pass_2"
         },
@@ -2047,26 +1693,14 @@
               "Scoutisme",
               "Chef Scout",
               "Leadership",
-              "Teamwork",
-              "Engagement",
-              "Nature",
-              "Outdoors",
-              "10+ ans",
-              "Roverway 2024",
-              "Norvège"
+              "Roverway 2024"
             ]
           },
           "tags": [
             "Scoutisme",
             "Chef Scout",
             "Leadership",
-            "Teamwork",
-            "Engagement",
-            "Nature",
-            "Outdoors",
-            "10+ ans",
-            "Roverway 2024",
-            "Norvège"
+            "Roverway 2024"
           ],
           "id": "pass_3"
         },
@@ -2085,24 +1719,16 @@
             ],
             "tags": [
               "Espace",
-              "Aéronautique",
-              "ISAE-SUPAERO",
-              "Microélectronique",
               "Tolosat",
-              "CubeSat",
               "BIA",
-              "N7"
+              "ISAE-SUPAERO"
             ]
           },
           "tags": [
             "Espace",
-            "Aéronautique",
-            "ISAE-SUPAERO",
-            "Microélectronique",
             "Tolosat",
-            "CubeSat",
             "BIA",
-            "N7"
+            "ISAE-SUPAERO"
           ],
           "id": "pass_4"
         }
@@ -2119,16 +1745,13 @@
           "article": {
             "title": "Scoutisme — Un Engagement de Longue Date",
             "tag": "Engagement Citoyen",
-            "body": "<p>Je suis investi dans le scoutisme depuis mes 10 ans. J'ai d'abord été jeune aux <strong>EDLN (Éclaireuses et Éclaireurs de la Nature)</strong> Marseille jusqu'à mes 20 ans. À 17 ans, j'ai été chef à l'année aux <strong>EEDF (Éclaireuses et Éclaireurs de France)</strong> de Trets Garlaban, puis j'ai encadré leur camp d'été à Nantes à la fin de cette même année.</p><p>Lors de mes études supérieures, je suis allé à Salon-de-Provence et j'ai rejoint le groupe local EDLN <strong>GLOP (Groupe Local Ouest Provence)</strong> où j'ai été chef d'unité pendant 2 ans, avant de rejoindre les <strong>EDLN de Toulon</strong>.</p><p>À l'international, je suis allé en Norvège en tant que jeune pour le <strong>Roverway</strong>. À l'été 2026, je suis parti en <strong>Allemagne</strong> en tant que chef pour encadrer deux tranches d'âge (11-17 ans).</p><p>Hormis l'Allemagne et mon groupe actuel, j'ai principalement été chef de la tranche des 8-10 ans. <strong>Cette année, je suis chef pour les 14-17 ans à Toulouse.</strong></p>",
+            "body": "<p>Je suis investi dans le scoutisme depuis mes 10 ans. J'ai d'abord été jeune aux <strong>EDLN (Éclaireuses et Éclaireurs de la Nature)</strong> Marseille jusqu'à mes 20 ans. À 17 ans, j'ai été chef à l'année aux <strong>EEDF (Éclaireuses et Éclaireurs de France)</strong> de Trets Garlaban, puis j'ai encadré leur camp d'été à Nantes à la fin de cette même année.</p><p>Lors de mes études supérieures, je suis allé à Salon-de-Provence et j'ai rejoint le groupe local EDLN <strong>GLOP (Groupe Local Ouest Provence)</strong> où j'ai été chef d'unité pendant 2 ans, avant de rejoindre les <strong>EDLN de Toulon</strong>.</p><p>À l'international, je suis allé en Norvège en tant que jeune pour le <strong>Roverway</strong>. À l'été 2026, je suis parti en <strong>Allemagne</strong> en tant que chef pour encadrer deux tranches d'âge (11-17 ans).</p><p>Hormis l'Allemagne et mon groupe actuel, j'ai principalement été chef de la tranche des 8-10 ans. <strong>Cette année, je suis chef pour les 14-17 ans à Toulouse.</strong></p><p><strong>Volume horaire d'engagement :</strong> Plus de <strong>40 heures</strong> par an (validant l'exigence RSE de 40 h de l'ENSEEIHT) consacrées à l'encadrement éducatif, à l'organisation de camps et aux échanges européens.</p>",
             "tags": [
               "Scoutisme",
               "Chef Scout",
-              "Animation",
-              "<a href='https://www.edln.org/' target='_blank'>EDLN</a>",
-              "<a href='https://www.eedf.fr/' target='_blank'>EEDF</a>",
-              "Roverway",
-              "Allemagne 2026",
-              "Toulouse"
+              "Leadership",
+              "EDLN",
+              "Roverway 2024"
             ],
             "links": [
               {
@@ -2138,18 +1761,23 @@
               {
                 "label": "Site EEDF",
                 "url": "https://www.eedf.fr/"
+              },
+              {
+                "label": "Preuve Instagram — Roverway 2024 (Norvège)",
+                "url": "https://www.instagram.com/p/C5WH8b7q4Gt/"
+              },
+              {
+                "label": "Preuve Instagram — Camp Scout International",
+                "url": "https://www.instagram.com/p/C_QNgeBIDRY/"
               }
             ]
           },
           "tags": [
             "Scoutisme",
             "Chef Scout",
-            "Animation",
-            "<a href='https://www.edln.org/' target='_blank'>EDLN</a>",
-            "<a href='https://www.eedf.fr/' target='_blank'>EEDF</a>",
-            "Roverway",
-            "Allemagne 2026",
-            "Toulouse"
+            "Leadership",
+            "EDLN",
+            "Roverway 2024"
           ],
           "id": "civ_0",
           "status": "ongoing"
@@ -2164,19 +1792,13 @@
             "tags": [
               "BDE",
               "IUT Salon",
-              "Leadership",
-              "Événementiel",
-              "Colloc GEII 2024",
-              "Marseille"
+              "Leadership"
             ]
           },
           "tags": [
             "BDE",
             "IUT Salon",
-            "Leadership",
-            "Événementiel",
-            "Colloc GEII 2024",
-            "Marseille"
+            "Leadership"
           ],
           "id": "civ_1",
           "status": "past"
@@ -2187,7 +1809,7 @@
           "article": {
             "title": "Provençal Intelligence Agency — Park4Move",
             "tag": "Engagement Citoyen",
-            "body": "<p>En tant que <strong>Secrétaire de la PIA</strong> (Provençal Intelligence Agency) — association étudiante de l'IUT de Salon-de-Provence — j'ai contribué au projet <strong>Park4Move</strong> : une solution open-source de mobilité urbaine connectée pour les PMR (Personnes à Mobilité Réduite) et les seniors.</p><p>Le système s'appuyait sur des capteurs <strong>LoRaWAN</strong> déployés sur les places de parking à Salon-de-Provence pour détecter les disponibilités en temps réel. Les données étaient affichées sur une Progressive Web App accessible via <strong>park4move.fr</strong>.</p><p><strong>Réalisations clés :</strong></p><ul><li>Lauréat du prix <strong>Service Learning</strong> de l'Université d'Aix-Marseille</li><li>Sélectionné pour représenter AMU au <strong>European Service Learning Forum à Bucarest</strong> (parmi 10 projets de 5 universités européennes)</li><li>Présentation du projet à la Ministre de l'Enseignement Supérieur et aux élus locaux</li></ul>",
+            "body": "<p>En tant que <strong>Secrétaire de la Provençal Intelligence Agency (PIA)</strong> — association étudiante de l'IUT de Salon-de-Provence regroupant 10 à 20 membres engagés — j'ai contribué au projet <strong>Park4Move</strong> : une solution open-source de mobilité urbaine connectée pour les PMR (Personnes à Mobilité Réduite) et les seniors.</p><p><strong>Objectifs de l'association :</strong></p><ul><li>Améliorer la qualité de vie des Salonais grâce à des solutions citoyennes accessibles.</li><li>Gagner en compétences techniques et mettre en pratique notre expérience universitaire.</li><li>Interagir activement avec des partenaires publics (Ville de Salon-de-Provence) et privés.</li></ul><p><strong>Réalisations clés :</strong></p><ul><li>Lauréat du prix <strong>Service Learning</strong> d'Aix-Marseille Université.</li><li>Sélectionné pour représenter AMU au <strong>Forum Européen de Service Learning à Bucarest</strong> (10 projets issus de 5 universités européennes).</li><li>Présentation officielle à la Ministre de l'Enseignement Supérieur et aux élus locaux.</li></ul>",
             "links": [
               {
                 "label": "park4move.fr",
@@ -2198,20 +1820,16 @@
               "PIA",
               "Park4Move",
               "LoRaWAN",
-              "IoT",
-              "PMR",
               "Service Learning",
-              "IUT Salon"
+              "PMR"
             ]
           },
           "tags": [
             "PIA",
             "Park4Move",
             "LoRaWAN",
-            "IoT",
-            "PMR",
             "Service Learning",
-            "IUT Salon"
+            "PMR"
           ],
           "id": "civ_2",
           "status": "past"
@@ -2259,7 +1877,8 @@
       "security": "Sécurité & Accès",
       "lock_btn": "Verrouiller le Portfolio",
       "analytics": "Suivi des Recruteurs & Analytics",
-      "analytics_btn": "Tableau de Bord Recruteurs"
+      "analytics_btn": "Tableau de Bord Recruteurs",
+      "effect": "Effets de fond"
     },
     "footer_custom": "Portfolio de Louis Ghiglione",
     "footer_credits": "Créé par Louis Ghiglione en s'appuyant sur les consignes du cours de CAM 2026/2027 pour les étudiants FISA (CAREERS AND MANAGEMENT - Fabienne Iché & Genevieve Casey) et l'outil d'IA antigravity. <br/> <a href=\"https://github.com/louis289/portfolio-louis-ghiglione.git\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--color-accent);\">Lien du Github originel à cloner</a>",
@@ -2523,6 +2142,31 @@
         "category": "Industrial Engineering",
         "description": "Programming Programmable Logic Controllers (PLCs) and industrial SCADA networks to supervise complex mission-critical processes.",
         "link": "#"
+      },
+      "IRnova": {
+        "category": "Entreprise d'Accueil (Mobilité)",
+        "description": "IRnova AB (Electrum 236, Kista, Stockholm, Suède) est un leader européen des détecteurs infrarouges refroidis (QWIP, T2SL, HOT) pour le spatial, la défense et l'industrie. Louis y effectuera sa mobilité d'été 2027 (9 semaines).",
+        "link": "https://irnova.se/"
+      },
+      "Espace": {
+        "category": "Secteur Cible",
+        "description": "Électronique embarquée et charges utiles spatiales — réunissant le BIA, le projet CubeSat étudiant Tolosat et l'apprentissage en capteurs d'image CMOS/FPGA à l'ISAE-SUPAERO.",
+        "link": "https://www.isae-supaero.fr/fr/"
+      },
+      "MATLAB": {
+        "category": "Simulation & Modélisation",
+        "description": "Environnement de calcul numérique et Simulink utilisé en automatique (régulation PID de moteur CC) et pour l'entraînement de réseaux de neurones de régression (R² = 0,968).",
+        "link": "https://fr.mathworks.com/products/matlab.html"
+      },
+      "EDLN": {
+        "category": "Mouvement Scout & Citoyen",
+        "description": "Éclaireuses et Éclaireurs de la Nature : mouvement scout français axé sur la nature, la bienveillance et l'éco-citoyenneté dans lequel Louis s'est investi plus de 10 ans.",
+        "link": "https://www.edln.org/"
+      },
+      "Roverway 2024": {
+        "category": "Rassemblement Européen",
+        "description": "Rassemblement scout européen organisé en Norvège en 2024, réunissant des participants de toute l'Europe pour deux semaines d'itinérance et de projets interculturels.",
+        "link": "https://www.instagram.com/p/C5WH8b7q4Gt/"
       }
     }
   },
@@ -2540,13 +2184,23 @@
       ]
     },
     "proj_2": {
-      "image": "./images/project_park4move.jpg",
-      "article_img": "./images/project_park4move.jpg"
+      "image": "./images/civic_pia_banner.jpg",
+      "article_img": "./images/civic_pia_banner.jpg",
+      "gallery": [
+        "./images/civic_pia_banner.jpg",
+        "./images/park4move_fonctionnement.png",
+        "./images/park4move_association.png"
+      ]
     },
     "proj_3": {
-      "image": "./images/proj_robot_concours_2.png",
-      "article_img": "./images/proj_robot_concours_2.png",
+      "image": "./images/proj_robot_team.jpg",
+      "article_img": "./images/proj_robot_team.jpg",
       "gallery": [
+        "./images/proj_robot_team.jpg",
+        "./images/proj_robot_scope.jpg",
+        "./images/proj_robot_chassis.jpg",
+        "./images/proj_robot_tsop_bench.jpg",
+        "./images/proj_robot_concours_badge.jpg",
         "./images/proj_robot_concours_2.png",
         "./images/proj_robot_concours_3.png",
         "./images/proj_robot_concours_4.png"
@@ -2589,9 +2243,11 @@
       ]
     },
     "proj_8": {
-      "image": "./images/proj_solar_1.jpeg",
-      "article_img": "./images/proj_solar_1.jpeg",
+      "image": "./images/proj_solar_bench.jpg",
+      "article_img": "./images/proj_solar_bench.jpg",
       "gallery": [
+        "./images/proj_solar_bench.jpg",
+        "./images/proj_solar_pcb.jpg",
         "./images/proj_solar_1.jpeg",
         "./images/proj_solar_3.jpeg",
         "./images/proj_solar_4.jpeg",
@@ -2599,9 +2255,10 @@
       ]
     },
     "proj_9": {
-      "image": "./images/proj_robot_son_1.jpg",
-      "article_img": "./images/proj_robot_son_1.jpg",
+      "image": "./images/proj_robot_son_pcb.jpg",
+      "article_img": "./images/proj_robot_son_pcb.jpg",
       "gallery": [
+        "./images/proj_robot_son_pcb.jpg",
         "./images/proj_robot_son_1.jpg",
         "./images/proj_robot_son_3.jpg",
         "./images/proj_robot_son_4.jpeg"
@@ -2617,58 +2274,69 @@
         "./images/proj_dobot_niryo_4.png"
       ]
     },
-    "pass_0": {
-      "article_img": "./images/passion_vtt.jpg"
+    "proj_11": {
+      "image": "./images/proj_sae_ia.jpg",
+      "article_img": "./images/proj_sae_ia.jpg"
     },
     "pass_1": {
-      "article_img": "./images/passion_climbing.jpg"
-    },
-    "pass_3": {
-      "article_img": "./images/passion_scouting.jpg"
-    },
-    "pass_4": {
-      "article_img": "./images/passion_space.jpg"
-    },
-    "civ_0": {
-      "image": "./images/passion_scouting.jpg",
-      "article_img": "./images/passion_scouting.jpg"
-    },
-    "civ_1": {
-      "image": "./images/civic_bde.jpg",
-      "article_img": "./images/civic_bde.jpg"
-    },
-    "civ_2": {
-      "image": "./images/project_park4move.jpg",
-      "article_img": "./images/project_park4move.jpg"
-    },
-    "mob_0": {
-      "image": "./images/mobility_barcelona.jpg",
-      "article_img": "./images/mobility_barcelona.jpg",
+      "image": "./images/passion_climbing_1.jpg",
+      "article_img": "./images/passion_climbing_1.jpg",
       "gallery": [
-        "./images/mobility_barcelona.jpg",
-        "./images/passion_climbing.jpg",
-        "./images/project_park4move.jpg"
+        "./images/passion_climbing_1.jpg",
+        "./images/passion_climbing_2.jpg",
+        "./images/passion_climbing_3.jpg"
       ]
     },
-    "mob_1": {
-      "image": "./images/mobility_montreal.jpg",
-      "article_img": "./images/mobility_montreal.jpg"
+    "pass_2": {
+      "image": "./images/passion_maker.jpg",
+      "article_img": "./images/passion_maker.jpg"
     },
-    "mob_2": {
-      "image": "./images/mobility_singapore.jpg",
-      "article_img": "./images/mobility_singapore.jpg"
+    "pass_3": {
+      "image": "./images/passion_scout_wagggs.jpg",
+      "article_img": "./images/passion_scout_wagggs.jpg",
+      "gallery": [
+        "./images/passion_scout_wagggs.jpg",
+        "./images/civic_scout_edln_forest.jpg",
+        "./images/civic_scout_norway_group.jpg"
+      ]
+    },
+    "civ_0": {
+      "image": "./images/civic_scout_toulouse.jpg",
+      "article_img": "./images/civic_scout_toulouse.jpg",
+      "gallery": [
+        "./images/civic_scout_toulouse.jpg",
+        "./images/civic_scout_edln_forest.jpg",
+        "./images/civic_scout_christmas.jpg",
+        "./images/civic_scout_norway_group.jpg",
+        "./images/civic_scout_bundeslager_booklets.jpg",
+        "./images/civic_scout_insta_norway.jpg",
+        "./images/civic_scout_insta_germany.jpg"
+      ]
+    },
+    "civ_1": {
+      "image": "./images/civic_bde_paris.jpg",
+      "article_img": "./images/civic_bde_paris.jpg"
+    },
+    "civ_2": {
+      "image": "./images/civic_pia_banner.jpg",
+      "article_img": "./images/civic_pia_banner.jpg",
+      "gallery": [
+        "./images/civic_pia_banner.jpg",
+        "./images/park4move_association.png",
+        "./images/park4move_fonctionnement.png"
+      ]
     },
     "car_0": {
       "image": "./images/logo_isae.png",
       "article_img": "./images/logo_isae.png"
     },
     "car_1": {
-      "image": "./images/project_iter.jpg",
-      "article_img": "./images/project_iter.jpg"
-    },
-    "car_2": {
-      "image": "./images/passion_vtt.jpg",
-      "article_img": "./images/project_iter.jpg"
+      "image": "./images/proj_fare_3.jpg",
+      "article_img": "./images/proj_fare_3.jpg",
+      "gallery": [
+        "./images/proj_fare_3.jpg",
+        "./images/proj_fare_4.jpg"
+      ]
     }
   }
 }

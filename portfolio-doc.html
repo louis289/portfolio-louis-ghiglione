@@ -52,7 +52,8 @@
       const lang = urlParams.get('lang') || 'en';
       
       const res = await fetch('./data/translations.json');
-      const data = (await res.json())[lang];
+      const fullJson = await res.json();
+      const data = fullJson[lang];
       
       const root = document.getElementById('doc-root');
       let html = '';
@@ -100,12 +101,14 @@
         if (!sectionData || !sectionData.items) return '';
         let sHtml = `<div class="page"><h2>${num}. ${title}</h2>`;
         sectionData.items.forEach(item => {
+          const mediaItem = fullJson.media && item.id ? fullJson.media[item.id] : null;
+          const imgSrc = (item.article && item.article.img) || item.image || (mediaItem && (mediaItem.article_img || mediaItem.image));
           sHtml += `
             <div class="content-block">
-              <h3>${item.title || item.name || ''}</h3>
+              <h3>${item.title || item.role || item.name || ''}</h3>
               <p class="tags">Tags: ${(item.tags || []).join(', ')}</p>
               <p><strong>Summary:</strong> ${item.desc || item.role || ''}</p>
-              ${item.article && item.article.img ? `<img src="${item.article.img}" style="max-width: 100%; height: auto; max-height: 300px; margin: 1rem 0; border-radius: 8px;" />` : ''}
+              ${imgSrc ? `<img src="${imgSrc}" style="max-width: 100%; height: auto; max-height: 300px; margin: 1rem 0; border-radius: 8px;" />` : ''}
               ${item.article ? `<div class="article-body">${item.article.body}</div>` : ''}
             </div>
           `;

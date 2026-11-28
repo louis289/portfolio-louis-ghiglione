@@ -21,16 +21,18 @@ Ce document rassemble l'ensemble des exigences officielles du cours **Careers & 
 
 | Élément | Statut actuel | Action requise |
 |---|---|---|
-| **Site E-Portfolio en ligne** | ✅ Déployé sur GitHub Pages (HTTPS, Responsive, Bilingue) | Prêt pour évaluation |
+| **Site E-Portfolio en ligne** | ✅ Déployé sur GitHub Pages (HTTPS, Responsive, Bilingue) | Prêt pour relecture et push final |
 | **Offre d'emploi ciblée** | ✅ Intégrée : *Ingénieur conception FPGA — THALES (F/H)* | Liée en PDF dans l'onglet Career |
 | **Protection par mot de passe** | ✅ Mots de passe configurés (`TtHhygQB`, `N7cam2026/l`, `n7`) | Masqué aux visiteurs |
 | **Dashboard Analytics privé** | ✅ Déployé sur `analytics.html` avec accès admin restreint | Protégé par clé secrète |
-| **CV en Anglais** | ✅ Présent dans `assets/CV_Louis_Ghiglione_EN.pdf` | Adapter aux mots-clés Thales |
-| **CV en Français** | ⚠️ Copie temporaire dans `assets/CV_Louis_Ghiglione_FR.pdf` | Remplacer par la version finale FR |
-| **Lettre de motivation (FR & EN)** | ⏳ En attente de rédaction pour l'offre Thales | À rédiger selon la méthode STAR |
-| **2 Interviews My Job Glasses** | ⏳ À consigner (fiches de synthèse prévues ci-dessous) | Remplir les fiches *qui / pourquoi / enseignements* |
-| **Vidéo Elevator Pitch** | ⏳ En attente de ton texte initial et de l'enregistrement | 3 min (±30s) en anglais, Now-Past-Future |
-| **Projet Séance 4 (Thierry Bosch)** | ⏳ À formuler avec la structure académique rigoureuse | Mettre en avant le projet ISAE-SUPAERO ASIC/FPGA |
+| **CV en Anglais** | ✅ Présent dans `assets/CV_Louis_Ghiglione_EN.pdf` | Adapter l'accroche/mots-clés à l'offre Thales |
+| **CV en Français** | ⚠️ Copie temporaire en anglais dans `assets/CV_Louis_Ghiglione_FR.pdf` | Remplacer par la vraie version FR adaptée à l'offre Thales |
+| **Lettre de motivation (FR & EN)** | ✅ Rédigées (`LETTRE_DE_MOTIVATION_THALES.md`) et liées en PDF dans `career.html` | Relire avant dépôt Moodle |
+| **2 Interviews My Job Glasses** | ⏳ À réaliser (2 pros réels hors famille, maître d'apprentissage et équipe) | Renseigner *Qui / Pourquoi / Ce que j'ai appris* dans `career` |
+| **Vidéo Elevator Pitch** | ⏳ Trame prête dans `ELEVATOR_PITCH_SCRIPT.md` | Enregistrer 3 min (±30s) en anglais sans lire, puis intégrer lien YouTube |
+| **Projet Séance 4 (Thierry Bosch)** | ✅ Mis à jour sur `proj_0` (ISAE-SUPAERO CIMI-DEOS) | Structure Contexte / Problématique / Méthode / Résultats / Soft skills |
+| **Mobilité Internationale** | ✅ Mise à jour sur IRnova AB (Stockholm, Suède, Été 2027 — 9 sem.) | Note : le cours mentionne 3 idées de mobilité ; vérifier si la prof souhaite 2 plans B en plus |
+| **Photos personnelles** | ✅ Intégrées dans `images/` (Escalade, Maker, Scoutisme + preuves Insta, PIA, Robotique, Solaire, SAÉ IA) | Ajouter 1 vraie photo VTT et 1 photo Espace/Tolosat si dispo |
 
 ---
 

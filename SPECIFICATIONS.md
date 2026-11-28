@@ -144,17 +144,17 @@ PortfolioINP/
 - [x] Serveur local configuré (`python3 -m http.server 3000`)
 
 ### Contenu intégré dans le site
-- [x] Welcome : bio complète N7 / ISAE-SUPAERO + UVP
-- [x] Projects : 11 projets documentés avec tags, photos et modales
-- [x] Mobility : 3 destinations concrètes (Barcelone, Montréal, Singapour) avec carte Leaflet
-- [x] Passions : 5 centres d'intérêt personnels (VTT, Escalade/Bloc, Maker, Scoutisme, Espace)
-- [x] Civic : 3 engagements associatifs détaillés (Chef scout, BDE, PIA/Park4Move)
+- [x] Welcome : bio complète N7 / ISAE-SUPAERO (CIMI-DEOS) + UVP
+- [x] Projects : 12 projets documentés avec tags allégés, vraies photos et modales (`proj_0` structuré méthode Séance 4 Thierry Bosch)
+- [x] Mobility : Mobilité confirmée Été 2027 (9 semaines, 19 juil. – 17 sept. 2027) chez IRnova AB (Stockholm/Kista, Suède) avec carte Leaflet
+- [x] Passions : 5 centres d'intérêt personnels avec vraies photos (Escalade, Maker/DIY, Scoutisme)
+- [x] Civic : 3 engagements associatifs détaillés (Chef scout +40h RSE + preuves Insta, BDE Paris, PIA/Park4Move)
+- [x] Career : Offre Thales Alenia Space FPGA + liens PDF CV (FR/EN) et Lettres de Motivation (FR/EN)
 - [x] Contact : Carte 3D interactive, export vCard (.vcf) et coordonnées à jour
 
 ### Actions restantes à réaliser par Louis (CAM S5)
-- [ ] Career : Choisir l'offre d'emploi ciblée réelle et insérer le lien
-- [ ] Career : Rédiger la lettre de motivation adaptée (FR & EN)
-- [ ] Career : Mettre à jour le fichier `CV_Louis_Ghiglione_FR.pdf` avec la version finale
-- [ ] Career : Réaliser les 2 interviews My Job Glasses et rédiger le bilan (qui, pourquoi, enseignements)
-- [ ] Pitch vidéo : Enregistrer la vidéo de 3 min (+/- 30s) en anglais (Now-Past-Future) et intégrer le lien YouTube
+- [ ] Career : Remplacer `assets/CV_Louis_Ghiglione_FR.pdf` par la vraie version française du CV (actuellement copie EN) et adapter les 2 CV à l'offre Thales FPGA
+- [ ] Career : Réaliser les 2 interviews réelles (My Job Glasses, LinkedIn ou alumni — hors famille directe, maître d'apprentissage et équipe) et renseigner le bilan (qui, pourquoi, enseignements)
+- [ ] Pitch vidéo : S'entraîner avec `ELEVATOR_PITCH_SCRIPT.md`, enregistrer la vidéo de 3 min (+/- 30s) en anglais (sans lire!) et intégrer le lien YouTube
+- [ ] Passions : Optionnel — ajouter 1 vraie photo VTT et 1 photo Espace/Tolosat/BIA (les images IA ont été retirées)
 - [ ] Avant le 3 décembre 18h00 : Tester tous les liens depuis un autre appareil et déposer sur Moodle
