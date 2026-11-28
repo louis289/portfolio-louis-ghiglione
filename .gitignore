@@ -19,3 +19,7 @@ npm-debug.log*
 *.zip
 WhatsApp Image 2026-09-25 at 15.37.43.jpeg
 Ingénieur conception FPGA*.pdf
+
+# Reference sources (private)
+sources sup/
+imagesimport/

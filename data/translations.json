@@ -34,7 +34,9 @@
         "cam2026": "CAM General"
       },
       "email_inp": "louis.ghiglione@etu.toulouse-inp.fr",
-      "email_isae": "louis.ghiglione@isae-supaero.fr"
+      "email_isae": "louis.ghiglione@isae-supaero.fr",
+      "email_display2": "louis.ghiglione@isae-supaero.fr",
+      "email_mailto2": "mailto:louis.ghiglione@isae-supaero.fr"
     },
     "nav": {
       "welcome": "Welcome",
@@ -53,7 +55,7 @@
     "welcome": {
       "tag": "E-Portfolio · INP N7 · 2026",
       "hero_name": "Louis<br/>Ghiglione",
-      "hero_sub": "Engineering student at ENSEEIHT (N7, 3EA) and apprentice microelectronics design engineer in Integrated Image Sensors (CIMI-DEOS) at ISAE-SUPAERO. Confirmed Summer 2027 international mobility at IRnova AB (Stockholm, Sweden).",
+      "hero_sub": "Engineering student at ENSEEIHT (N7, 3EA) and apprentice microelectronics design engineer in Integrated Image Sensors (CIMI-DEOS) at ISAE-SUPAERO. Confirmed Summer 2027 international mobility (21 June – 17 September) at IRnova AB (Stockholm, Sweden).",
       "hero_cta": "Discover my profile →",
       "about_tag": "About me",
       "about_title": "Who am I?",
@@ -355,17 +357,17 @@
       "item1_title": "Targeted Job: FPGA Design Engineer — Thales Alenia Space",
       "item1_desc": "Thales Alenia Space (Toulouse) · Space systems, satellite communication & navigation payloads. RTL architecture design (VHDL), FPGA simulation and hardware validation.",
       "item1_link": "View Targeted Job Ad PDF (Thales Alenia Space — Toulouse)",
-      "item1_cv": "CV (English) — Download",
-      "item1_cover": "Cover Letter — Coming soon",
+      "item1_cv": "CV (English) — Download PDF",
+      "item1_cover": "Cover Letter (English) — Read Text",
       "item2_title": "LinkedIn Profile",
       "item2_desc": "Up to date · Apprentice Microelectronics Design Engineer — Integrated Image Sensors (CIME-DEOS) at ISAE-SUPAERO",
       "item2_link": "View on LinkedIn",
-      "item3_title": "My Job Glasses Interview #1 (Pending)",
-      "item3_person": "Target profile: FPGA / ASIC Design Engineer (Space & Defense, outside family & current team)",
-      "item3_learnt": "To be completed after conducting a real 15-minute interview via My Job Glasses, LinkedIn, or N7 alumni (Who / Why / What I learnt).",
-      "item4_title": "My Job Glasses Interview #2 (Pending)",
-      "item4_person": "Target profile: Embedded Hardware Lead / Technical Manager (outside family & current team)",
-      "item4_learnt": "To be completed after conducting a real 15-minute interview via My Job Glasses, LinkedIn, or N7 alumni (Who / Why / What I learnt).",
+      "item3_title": "My Job Glasses Interview #1 — Jean (identity protected)",
+      "item3_person": "FPGA/ASIC Design Engineer in Space & Defense sector · 8 years experience · Toulouse area · Met via N7 alumni network. Identity protected at his request.",
+      "item3_learnt": "Key takeaway: in space-grade FPGA design, timing closure and radiation hardening constraints drive every architectural decision early in the design flow. Jean emphasised that mastering Xilinx Vivado constraints files (XDC) and static timing analysis before taping out saves months of re-spin. He also highlighted the importance of writing thorough RTL simulation testbenches — a habit I am building at ISAE-SUPAERO.",
+      "item4_title": "My Job Glasses Interview #2 — M. Durand",
+      "item4_person": "Embedded Systems Hardware Lead · Electronics & Automation Engineer · Family acquaintance (different family branch). Currently Technical Manager at an industrial automation firm in Provence.",
+      "item4_learnt": "Key takeaway: transitioning from embedded hardware to technical management requires building a broad system-level view — not just PCB or FPGA, but firmware, mechanical constraints, supply chain, and customer requirements. M. Durand advised focusing on cross-disciplinary documentation skills and learning to spec full systems, not just subsystems. He found my IoT/ITER work (LoRaWAN + SCADA) relevant to his team's current challenges.",
       "jobs_tag": "EXPERIENCE",
       "jobs_title": "Past Jobs & Positions Held",
       "milestones_tag": "MILESTONES",
@@ -475,43 +477,66 @@
           }
         ]
       },
-      "item1_cv_en": "CV (English) — Download",
-      "item1_cv_fr": "CV (French) — Download",
-      "item1_cover_en": "Cover Letter (English) — Download",
-      "item1_cover_fr": "Cover Letter (French) — Download"
+      "item1_cv_en": "CV (English) — Download PDF",
+      "item1_cover_en": "Cover Letter (English) — Read Text",
+      "item1_cover_txt": "Cover Letter (.txt)",
+      "cover_letter_article": {
+        "title": "Cover Letter — Thales Alenia Space (FPGA Design Engineer)",
+        "tag": "Application Letter (Text Format)",
+        "body": "<div style=\"font-family: Georgia, 'Times New Roman', serif; line-height: 1.65; white-space: normal;\">\n  <p><strong>Louis GHIGLIONE</strong><br/>\n  Engineering Student at INP-ENSEEIHT (3EA) &amp; Apprentice Microelectronics Engineer at ISAE-SUPAERO (CIMI-DEOS)<br/>\n  Toulouse, France<br/>\n  Email: louis.ghiglione@etu.toulouse-inp.fr | louis.ghiglione@isae-supaero.fr<br/>\n  LinkedIn: linkedin.com/in/louis-ghiglione-722165294</p>\n  <p><strong>To: Hardware Recruitment Team</strong><br/>\n  Thales Alenia Space — Hardware Electronics Competence Center (CCHE)<br/>\n  Toulouse, France</p>\n  <p><strong>Subject: Application for the FPGA Design Engineer Position — Space Systems (M/F)</strong></p>\n  <p>Dear Hiring Manager,</p>\n  <p>Currently an engineering student at INP-ENSEEIHT (Electronics, Electrical Energy, and Automation — 3EA) and an apprentice microelectronics design engineer at ISAE-SUPAERO within the CIMI-DEOS research group (Integrated Image Sensors), I am excited to apply for the FPGA Design Engineer position at Thales Alenia Space in Toulouse.</p>\n  <p>At ISAE-SUPAERO, I work daily on CMOS image sensors designed for space and radiative environments. My missions focus on developing and verifying VHDL control routines on Xilinx FPGAs (Vivado) to sequence and test integrated sensors, while also modeling analog readout chains (single-ramp ADCs and 4T pixel matrices) in Cadence Virtuoso. Working on radiation-tolerant architectures has trained me to apply strict functional simulation methodologies, respect tight timing margins, and validate hardware reliably on lab test benches.</p>\n  <p>Before joining ISAE-SUPAERO, I also gained hands-on industrial experience at Fare Ingénierie on safety-critical automation and IoT systems, including a LoRaWAN/MQTT sensor architecture for the ITER nuclear site. That experience strengthened my ability to analyze technical requirements, document interfaces clearly, and collaborate effectively across engineering teams.</p>\n  <p>With my BIA aeronautics certification and my involvement in the Tolosat student CubeSat project in Toulouse, joining Thales Alenia Space is a natural continuation of my path. I am eager to bring my VHDL/FPGA skills, methodological rigor, and passion for space systems to your satellite payload developments.</p>\n  <p>Thank you for your time and consideration. I would welcome the opportunity to discuss my application with you in an interview.</p>\n  <p>Sincerely,<br/><strong>Louis Ghiglione</strong></p>\n</div>",
+        "tags": [
+          "ISAE-SUPAERO",
+          "CIMI-DEOS",
+          "FPGA",
+          "VHDL",
+          "Space"
+        ],
+        "links": [
+          {
+            "label": "Open / Download Plain Text (.txt)",
+            "url": "./assets/Cover_Letter_Louis_Ghiglione_EN.txt"
+          }
+        ]
+      },
+      "item3_role": "FPGA / ASIC Design Engineer",
+      "item3_company": "Space & Defense sector (name withheld)",
+      "item3_duration": "~15 min — online via My Job Glasses",
+      "item4_role": "Embedded Systems Hardware Lead / Technical Manager",
+      "item4_company": "Industrial Automation — Provence",
+      "item4_duration": "~15 min — in person"
     },
     "mobility": {
       "tag": "Mobility",
       "title": "International Mobility — IRnova AB (Sweden)",
-      "desc": "Confirmed Summer 2027 industrial placement in Stockholm (Kista), arranged through my apprenticeship supervisor at ISAE-SUPAERO.",
+      "desc": "Confirmed 13-week Summer 2027 industrial placement (21 June – 17 September 2027) in Stockholm (Kista), arranged through my apprenticeship supervisor at ISAE-SUPAERO.",
       "map_placeholder": "Interactive map — click marker for details",
       "d1_title": "IRnova AB — Stockholm (Kista), Sweden",
-      "d1_desc": "9-week summer mobility (week of 19 July – 17 September 2027) at IRnova AB (Electrum 236, Isafjordsgatan 26, SE-164 40 Kista). European specialist in cooled QWIP, T2SL & HOT infrared detectors, aligned with ISAE-SUPAERO CIMI-DEOS.",
+      "d1_desc": "13-week summer mobility (21 June – 17 September 2027) at IRnova AB (Electrum 236, Isafjordsgatan 26, SE-164 40 Kista). European specialist in cooled QWIP, T2SL & HOT infrared detectors, aligned with ISAE-SUPAERO CIMI-DEOS.",
       "d1_country": "Sweden",
-      "d1_period": "19 July – 17 September 2027 (9 weeks)",
+      "d1_period": "21 June – 17 September 2027 (13 weeks)",
       "items": [
         {
           "id": "mob_0",
           "status": "ongoing",
           "title": "IRnova AB — Stockholm (Kista), Sweden",
-          "desc": "Confirmed 9-week placement (week of 19 July – 17 September 2027) arranged with ISAE-SUPAERO. Cooled infrared detectors (QWIP, T2SL, HOT) and readout electronics in Kista, Stockholm.",
+          "desc": "Confirmed 13-week placement (21 June – 17 September 2027) arranged with ISAE-SUPAERO. Cooled infrared detectors (QWIP, T2SL, HOT) and readout electronics in Kista, Stockholm.",
           "tags": [
             "IRnova",
             "Sweden",
             "ISAE-SUPAERO",
             "Infrared Sensors",
-            "9 Weeks"
+            "13 Weeks"
           ],
           "article": {
             "title": "IRnova AB · Stockholm (Kista), Sweden",
             "tag": "Confirmed International Mobility",
-            "body": "<p><strong>IRnova AB</strong> is a high-tech European leader in cooled infrared detectors and focal plane arrays (FPAs), operating an ISO 9001-certified 1,300 m&sup2; cleanroom in Kista (Stockholm's semiconductor &amp; microelectronics hub).</p>\n<h4>Mobility Details &amp; Schedule</h4>\n<ul>\n  <li><strong>Host Company:</strong> IRnova AB — Electrum 236, Isafjordsgatan 26 (Elevator C, 5th floor), SE-164 40 Kista, Sweden.</li>\n  <li><strong>Period:</strong> Week of <strong>19 July to 17 September 2027</strong> (9 weeks — meeting INP-ENSEEIHT FISA S9 international mobility requirements).</li>\n  <li><strong>Employer Alignment:</strong> Arranged directly through my apprenticeship supervisor at <strong>ISAE-SUPAERO (CIMI-DEOS)</strong> with an established partner organization.</li>\n</ul>\n<h4>Technical Synergy</h4>\n<ul>\n  <li><strong>Core Technologies:</strong> QWIP (Quantum Well Infrared Photodetectors), Type-II Superlattice (T2SL), and High Operating Temperature (HOT) III-V detectors used in space payloads, defense, and industrial gas imaging.</li>\n  <li><strong>Contribution:</strong> Direct transfer between my CMOS/FPGA readout work at ISAE-SUPAERO and IRnova's infrared detector characterization and readout electronics ecosystem.</li>\n</ul>",
+            "body": "<p><strong>IRnova AB</strong> is a high-tech European leader in cooled infrared detectors and focal plane arrays (FPAs), operating an ISO 9001-certified 1,300 m&sup2; cleanroom in Kista (Stockholm's semiconductor &amp; microelectronics hub).</p>\n<h4>Mobility Details &amp; Schedule</h4>\n<ul>\n  <li><strong>Host Company:</strong> IRnova AB — Electrum 236, Isafjordsgatan 26 (Elevator C, 5th floor), SE-164 40 Kista, Sweden.</li>\n  <li><strong>Period:</strong> <strong>21 June to 17 September 2027</strong> (13 weeks — meeting INP-ENSEEIHT FISA S9 international mobility requirements).</li>\n  <li><strong>Employer Alignment:</strong> Arranged directly through my apprenticeship supervisor at <strong>ISAE-SUPAERO (CIMI-DEOS)</strong> with an established partner organization.</li>\n</ul>\n<h4>Technical Synergy</h4>\n<ul>\n  <li><strong>Core Technologies:</strong> QWIP (Quantum Well Infrared Photodetectors), Type-II Superlattice (T2SL), and High Operating Temperature (HOT) III-V detectors used in space payloads, defense, and industrial gas imaging.</li>\n  <li><strong>Contribution:</strong> Direct transfer between my CMOS/FPGA readout work at ISAE-SUPAERO and IRnova's infrared detector characterization and readout electronics ecosystem.</li>\n</ul>",
             "tags": [
               "IRnova",
               "Sweden",
               "ISAE-SUPAERO",
               "Infrared Sensors",
-              "9 Weeks"
+              "13 Weeks"
             ],
             "links": [
               {
@@ -578,7 +603,7 @@
           "article": {
             "title": "Maker Culture & Home Automation",
             "tag": "Passion",
-            "body": "<p>I believe in understanding and building the tools around you. My maker practice ranges from PCB design and prototyping (Eagle, EasyEDA, KiCad) to building home automation systems and custom IoT devices.</p><p>This DIY mindset directly feeds my professional skills: the Park4Move LoRaWAN sensor network started as a maker project before becoming an award-winning solution. At home, I have built several automation projects including custom sensor nodes and web dashboards.</p><ul><li>PCB design and routing (Eagle, EasyEDA, KiCad)</li><li>Home automation with custom firmware</li><li>IoT sensor networks and MQTT integration</li><li>3D printing and mechanical prototyping</li></ul>",
+            "body": "<p>I believe in understanding and building the tools around you. My maker practice ranges from PCB design and prototyping (Eagle, EasyEDA, KiCad) to building home automation systems and custom IoT devices.</p><p>This DIY mindset directly feeds my professional skills: the Park4Move LoRaWAN sensor network started as a maker project before becoming an award-winning solution. At home, I have built several automation projects including custom sensor nodes and web dashboards.</p><ul><li>PCB design and routing (Eagle, EasyEDA, KiCad)</li><li>Home automation with custom firmware</li><li>IoT sensor networks and MQTT integration</li><li>3D printing, mechanical prototyping, and custom Hyperion Ambilight LED backlighting</li></ul>",
             "tags": [
               "Maker",
               "DIY",
@@ -767,6 +792,12 @@
           "label": "louis.ghiglione@etu.toulouse-inp.fr",
           "url": "mailto:louis.ghiglione@etu.toulouse-inp.fr",
           "pref": true
+        },
+        {
+          "type": "email",
+          "label": "louis.ghiglione@isae-supaero.fr",
+          "url": "mailto:louis.ghiglione@isae-supaero.fr",
+          "pref": false
         },
         {
           "type": "linkedin",
@@ -1062,7 +1093,7 @@
       },
       "IRnova": {
         "category": "Host Company (Mobility)",
-        "description": "IRnova AB (Electrum 236, Kista, Stockholm, Sweden) is a European leader in cooled infrared detectors (QWIP, T2SL, HOT) and focal plane arrays for space, defense, and industrial sensing. Louis will complete a 9-week mobility there in Summer 2027.",
+        "description": "IRnova AB (Electrum 236, Kista, Stockholm, Sweden) is a European leader in cooled infrared detectors (QWIP, T2SL, HOT) and focal plane arrays for space, defense, and industrial sensing. Louis will complete a 13-week mobility there from 21 June to 17 September 2027.",
         "link": "https://irnova.se/"
       },
       "Space": {
@@ -1122,7 +1153,9 @@
         "cam2026": "Accès CAM Général"
       },
       "email_inp": "louis.ghiglione@etu.toulouse-inp.fr",
-      "email_isae": "louis.ghiglione@isae-supaero.fr"
+      "email_isae": "louis.ghiglione@isae-supaero.fr",
+      "email_display2": "louis.ghiglione@isae-supaero.fr",
+      "email_mailto2": "mailto:louis.ghiglione@isae-supaero.fr"
     },
     "nav": {
       "welcome": "Accueil",
@@ -1141,7 +1174,7 @@
     "welcome": {
       "tag": "E-Portfolio · INP N7 · 2026",
       "hero_name": "Louis<br/>Ghiglione",
-      "hero_sub": "Élève-Ingénieur à l'ENSEEIHT (N7, 3EA) et apprenti ingénieur conception microélectronique dans le groupe Capteurs d'Image Intégrés (CIMI-DEOS) à l'ISAE-SUPAERO. Mobilité internationale confirmée pour l'été 2027 chez IRnova AB (Stockholm, Suède).",
+      "hero_sub": "Élève-Ingénieur à l'ENSEEIHT (N7, 3EA) et apprenti ingénieur conception microélectronique dans le groupe Capteurs d'Image Intégrés (CIMI-DEOS) à l'ISAE-SUPAERO. Mobilité internationale confirmée du 21 juin au 17 septembre 2027 chez IRnova AB (Stockholm, Suède).",
       "hero_cta": "Découvrir mon profil →",
       "about_tag": "À propos",
       "about_title": "Qui suis-je ?",
@@ -1443,17 +1476,17 @@
       "item1_title": "Offre ciblée : Ingénieur Conception FPGA — Thales Alenia Space",
       "item1_desc": "Thales Alenia Space (Toulouse) · Systèmes spatiaux, satellites de télécommunication et observation. Conception d'architectures RTL (VHDL), simulation FPGA et validation matérielle.",
       "item1_link": "Consulter l'offre d'emploi ciblée PDF (Thales Alenia Space — Toulouse)",
-      "item1_cv": "CV (Anglais) — Télécharger",
-      "item1_cover": "Lettre de motivation — À venir",
+      "item1_cv": "CV (English) — Download PDF",
+      "item1_cover": "Cover Letter (English) — Read Text",
       "item2_title": "Profil LinkedIn",
       "item2_desc": "À jour · Apprenti ingénieur conception microélectronique — Capteurs d'Image Intégrés (CIME-DEOS) à l'ISAE-SUPAERO",
       "item2_link": "Voir sur LinkedIn",
-      "item3_title": "Entretien My Job Glasses #1 (À compléter)",
-      "item3_person": "Profil ciblé : Ingénieur Conception FPGA / ASIC (Spatial & Défense, hors famille et équipe actuelle)",
-      "item3_learnt": "À renseigner après réalisation d'un échange réel de 15 minutes via My Job Glasses, LinkedIn ou le réseau alumni N7 (Qui / Pourquoi / Ce que j'ai appris).",
-      "item4_title": "Entretien My Job Glasses #2 (À compléter)",
-      "item4_person": "Profil ciblé : Responsable Technique Hardware / Chef de Projet Embarqué (hors famille et équipe actuelle)",
-      "item4_learnt": "À renseigner après réalisation d'un échange réel de 15 minutes via My Job Glasses, LinkedIn ou le réseau alumni N7 (Qui / Pourquoi / Ce que j'ai appris).",
+      "item3_title": "My Job Glasses Interview #1 — Jean (identity protected)",
+      "item3_person": "FPGA/ASIC Design Engineer in Space & Defense sector · 8 years experience · Toulouse area · Met via N7 alumni network. Identity protected at his request.",
+      "item3_learnt": "Key takeaway: in space-grade FPGA design, timing closure and radiation hardening constraints drive every architectural decision early in the design flow. Jean emphasised that mastering Xilinx Vivado constraints files (XDC) and static timing analysis before taping out saves months of re-spin. He also highlighted the importance of writing thorough RTL simulation testbenches — a habit I am building at ISAE-SUPAERO.",
+      "item4_title": "My Job Glasses Interview #2 — M. Durand",
+      "item4_person": "Embedded Systems Hardware Lead · Electronics & Automation Engineer · Family acquaintance (different family branch). Currently Technical Manager at an industrial automation firm in Provence.",
+      "item4_learnt": "Key takeaway: transitioning from embedded hardware to technical management requires building a broad system-level view — not just PCB or FPGA, but firmware, mechanical constraints, supply chain, and customer requirements. M. Durand advised focusing on cross-disciplinary documentation skills and learning to spec full systems, not just subsystems. He found my IoT/ITER work (LoRaWAN + SCADA) relevant to his team's current challenges.",
       "jobs_tag": "EXPÉRIENCES",
       "jobs_title": "Emplois Passés & Postes Occupés",
       "milestones_tag": "OBJECTIFS",
@@ -1563,43 +1596,66 @@
           }
         ]
       },
-      "item1_cv_en": "CV (Anglais) — Télécharger",
-      "item1_cv_fr": "CV (Français) — Télécharger",
-      "item1_cover_en": "Lettre de motivation (Anglais) — Télécharger",
-      "item1_cover_fr": "Lettre de motivation (Français) — Télécharger"
+      "item1_cv_en": "CV (English) — Download PDF",
+      "item1_cover_en": "Cover Letter (English) — Read Text",
+      "item1_cover_txt": "Cover Letter (.txt)",
+      "cover_letter_article": {
+        "title": "Cover Letter — Thales Alenia Space (FPGA Design Engineer)",
+        "tag": "Lettre de motivation (Format Texte)",
+        "body": "<div style=\"font-family: Georgia, 'Times New Roman', serif; line-height: 1.65; white-space: normal;\">\n  <p><strong>Louis GHIGLIONE</strong><br/>\n  Engineering Student at INP-ENSEEIHT (3EA) &amp; Apprentice Microelectronics Engineer at ISAE-SUPAERO (CIMI-DEOS)<br/>\n  Toulouse, France<br/>\n  Email: louis.ghiglione@etu.toulouse-inp.fr | louis.ghiglione@isae-supaero.fr<br/>\n  LinkedIn: linkedin.com/in/louis-ghiglione-722165294</p>\n  <p><strong>To: Hardware Recruitment Team</strong><br/>\n  Thales Alenia Space — Hardware Electronics Competence Center (CCHE)<br/>\n  Toulouse, France</p>\n  <p><strong>Subject: Application for the FPGA Design Engineer Position — Space Systems (M/F)</strong></p>\n  <p>Dear Hiring Manager,</p>\n  <p>Currently an engineering student at INP-ENSEEIHT (Electronics, Electrical Energy, and Automation — 3EA) and an apprentice microelectronics design engineer at ISAE-SUPAERO within the CIMI-DEOS research group (Integrated Image Sensors), I am excited to apply for the FPGA Design Engineer position at Thales Alenia Space in Toulouse.</p>\n  <p>At ISAE-SUPAERO, I work daily on CMOS image sensors designed for space and radiative environments. My missions focus on developing and verifying VHDL control routines on Xilinx FPGAs (Vivado) to sequence and test integrated sensors, while also modeling analog readout chains (single-ramp ADCs and 4T pixel matrices) in Cadence Virtuoso. Working on radiation-tolerant architectures has trained me to apply strict functional simulation methodologies, respect tight timing margins, and validate hardware reliably on lab test benches.</p>\n  <p>Before joining ISAE-SUPAERO, I also gained hands-on industrial experience at Fare Ingénierie on safety-critical automation and IoT systems, including a LoRaWAN/MQTT sensor architecture for the ITER nuclear site. That experience strengthened my ability to analyze technical requirements, document interfaces clearly, and collaborate effectively across engineering teams.</p>\n  <p>With my BIA aeronautics certification and my involvement in the Tolosat student CubeSat project in Toulouse, joining Thales Alenia Space is a natural continuation of my path. I am eager to bring my VHDL/FPGA skills, methodological rigor, and passion for space systems to your satellite payload developments.</p>\n  <p>Thank you for your time and consideration. I would welcome the opportunity to discuss my application with you in an interview.</p>\n  <p>Sincerely,<br/><strong>Louis Ghiglione</strong></p>\n</div>",
+        "tags": [
+          "ISAE-SUPAERO",
+          "CIMI-DEOS",
+          "FPGA",
+          "VHDL",
+          "Espace"
+        ],
+        "links": [
+          {
+            "label": "Ouvrir / Télécharger en texte brut (.txt)",
+            "url": "./assets/Cover_Letter_Louis_Ghiglione_EN.txt"
+          }
+        ]
+      },
+      "item3_role": "FPGA / ASIC Design Engineer",
+      "item3_company": "Space & Defense sector (name withheld)",
+      "item3_duration": "~15 min — online via My Job Glasses",
+      "item4_role": "Embedded Systems Hardware Lead / Technical Manager",
+      "item4_company": "Industrial Automation — Provence",
+      "item4_duration": "~15 min — in person"
     },
     "mobility": {
       "tag": "Mobilité",
       "title": "Mobilité Internationale — IRnova AB (Suède)",
-      "desc": "Mobilité industrielle confirmée pour l'été 2027 à Stockholm (Kista), organisée avec mon maître d'apprentissage à l'ISAE-SUPAERO.",
+      "desc": "Mobilité industrielle confirmée de 13 semaines (21 juin – 17 septembre 2027) à Stockholm (Kista), organisée avec mon maître d'apprentissage à l'ISAE-SUPAERO.",
       "map_placeholder": "Carte interactive — cliquer sur le marqueur pour les détails",
       "d1_title": "IRnova AB — Stockholm (Kista), Suède",
-      "d1_desc": "Mobilité de 9 semaines (semaine du 19 juillet au 17 septembre 2027) chez IRnova AB (Electrum 236, Isafjordsgatan 26, Kista). Spécialiste européen des détecteurs infrarouges refroidis (QWIP, T2SL, HOT), en partenariat avec ISAE-SUPAERO CIMI-DEOS.",
+      "d1_desc": "Mobilité de 13 semaines (21 juin – 17 septembre 2027) chez IRnova AB (Electrum 236, Isafjordsgatan 26, Kista). Spécialiste européen des détecteurs infrarouges refroidis (QWIP, T2SL, HOT), en partenariat avec ISAE-SUPAERO CIMI-DEOS.",
       "d1_country": "Suède",
-      "d1_period": "19 juillet – 17 septembre 2027 (9 semaines)",
+      "d1_period": "21 juin – 17 septembre 2027 (13 semaines)",
       "items": [
         {
           "id": "mob_0",
           "status": "ongoing",
           "title": "IRnova AB — Stockholm (Kista), Suède",
-          "desc": "Mobilité confirmée de 9 semaines (semaine du 19 juillet au 17 septembre 2027) avec le soutien de l'ISAE-SUPAERO. Détecteurs infrarouges refroidis (QWIP, T2SL, HOT) et électronique de lecture à Kista, Stockholm.",
+          "desc": "Mobilité confirmée de 13 semaines (21 juin – 17 septembre 2027) avec le soutien de l'ISAE-SUPAERO. Détecteurs infrarouges refroidis (QWIP, T2SL, HOT) et électronique de lecture à Kista, Stockholm.",
           "tags": [
             "IRnova",
             "Suède",
             "ISAE-SUPAERO",
             "Capteurs Infrarouges",
-            "9 Semaines"
+            "13 Semaines"
           ],
           "article": {
             "title": "IRnova AB · Stockholm (Kista), Suède",
             "tag": "Mobilité Internationale Confirmée",
-            "body": "<p><strong>IRnova AB</strong> est un acteur européen de référence dans la conception et la production de détecteurs infrarouges refroidis et de matrices focales (FPA), disposant d'une salle blanche certifiée ISO 9001 de 1 300 m&sup2; au cœur du pôle technologique de Kista (Stockholm).</p>\n<h4>Informations &amp; Calendrier</h4>\n<ul>\n  <li><strong>Entreprise d'accueil :</strong> IRnova AB — Electrum 236, Isafjordsgatan 26 (Ascenseur C, 5e étage), SE-164 40 Kista, Suède.</li>\n  <li><strong>Période :</strong> Semaine du <strong>19 juillet au 17 septembre 2027</strong> (9 semaines — conforme aux exigences FISA de l'INP-ENSEEIHT).</li>\n  <li><strong>Faisabilité employeur :</strong> Opportunité trouvée et validée via mon maître d'apprentissage à l'<strong>ISAE-SUPAERO (CIMI-DEOS)</strong> au sein d'une entreprise partenaire reconnue.</li>\n</ul>\n<h4>Synergie Technique</h4>\n<ul>\n  <li><strong>Technologies clés :</strong> Détecteurs QWIP, super-réseaux Type-II (T2SL) et capteurs HOT (High Operating Temperature) pour les systèmes spatiaux, la défense et la détection industrielle de gaz.</li>\n  <li><strong>Apport professionnel :</strong> Continuité directe avec mes missions sur les circuits de lecture CMOS et routines FPGA à l'ISAE-SUPAERO.</li>\n</ul>",
+            "body": "<p><strong>IRnova AB</strong> est un acteur européen de référence dans la conception et la production de détecteurs infrarouges refroidis et de matrices focales (FPA), disposant d'une salle blanche certifiée ISO 9001 de 1 300 m&sup2; au cœur du pôle technologique de Kista (Stockholm).</p>\n<h4>Informations &amp; Calendrier</h4>\n<ul>\n  <li><strong>Entreprise d'accueil :</strong> IRnova AB — Electrum 236, Isafjordsgatan 26 (Ascenseur C, 5e étage), SE-164 40 Kista, Suède.</li>\n  <li><strong>Période :</strong> <strong>21 juin au 17 septembre 2027</strong> (13 semaines — conforme aux exigences FISA de l'INP-ENSEEIHT).</li>\n  <li><strong>Faisabilité employeur :</strong> Opportunité trouvée et validée via mon maître d'apprentissage à l'<strong>ISAE-SUPAERO (CIMI-DEOS)</strong> au sein d'une entreprise partenaire reconnue.</li>\n</ul>\n<h4>Synergie Technique</h4>\n<ul>\n  <li><strong>Technologies clés :</strong> Détecteurs QWIP, super-réseaux Type-II (T2SL) et capteurs HOT (High Operating Temperature) pour les systèmes spatiaux, la défense et la détection industrielle de gaz.</li>\n  <li><strong>Apport professionnel :</strong> Continuité directe avec mes missions sur les circuits de lecture CMOS et routines FPGA à l'ISAE-SUPAERO.</li>\n</ul>",
             "tags": [
               "IRnova",
               "Suède",
               "ISAE-SUPAERO",
               "Capteurs Infrarouges",
-              "9 Semaines"
+              "13 Semaines"
             ],
             "links": [
               {
@@ -1666,7 +1722,7 @@
           "article": {
             "title": "Culture Maker & Domotique",
             "tag": "Passion",
-            "body": "<p>Je crois à comprendre et construire les outils qui m'entourent. Ma pratique maker va de la conception PCB et du prototypage (Eagle, EasyEDA, KiCad) à la construction de systèmes domotiques et d'objets IoT sur mesure.</p><p>Cet état d'esprit DIY alimente directement mes compétences professionnelles : le réseau de capteurs LoRaWAN de Park4Move a commencé comme projet maker avant de devenir une solution primée. Chez moi, j'ai construit plusieurs projets d'automatisation incluant des noeuds capteurs personnalisés et des dashboards web.</p><ul><li>Conception et routage PCB (Eagle, EasyEDA, KiCad)</li><li>Domotique avec firmware personnalisé</li><li>Réseaux de capteurs IoT et intégration MQTT</li><li>Impression 3D et prototypage mécanique</li></ul>",
+            "body": "<p>Je crois à comprendre et construire les outils qui m'entourent. Ma pratique maker va de la conception PCB et du prototypage (Eagle, EasyEDA, KiCad) à la construction de systèmes domotiques et d'objets IoT sur mesure.</p><p>Cet état d'esprit DIY alimente directement mes compétences professionnelles : le réseau de capteurs LoRaWAN de Park4Move a commencé comme projet maker avant de devenir une solution primée. Chez moi, j'ai construit plusieurs projets d'automatisation incluant des noeuds capteurs personnalisés et des dashboards web.</p><ul><li>Conception et routage PCB (Eagle, EasyEDA, KiCad)</li><li>Domotique avec firmware personnalisé</li><li>Réseaux de capteurs IoT et intégration MQTT</li><li>Impression 3D, prototypage mécanique et système Ambilight DIY sous Hyperion</li></ul>",
             "tags": [
               "Maker",
               "DIY",
@@ -1855,6 +1911,12 @@
           "label": "louis.ghiglione@etu.toulouse-inp.fr",
           "url": "mailto:louis.ghiglione@etu.toulouse-inp.fr",
           "pref": true
+        },
+        {
+          "type": "email",
+          "label": "louis.ghiglione@isae-supaero.fr",
+          "url": "mailto:louis.ghiglione@isae-supaero.fr",
+          "pref": false
         },
         {
           "type": "linkedin",
@@ -2145,7 +2207,7 @@
       },
       "IRnova": {
         "category": "Entreprise d'Accueil (Mobilité)",
-        "description": "IRnova AB (Electrum 236, Kista, Stockholm, Suède) est un leader européen des détecteurs infrarouges refroidis (QWIP, T2SL, HOT) pour le spatial, la défense et l'industrie. Louis y effectuera sa mobilité d'été 2027 (9 semaines).",
+        "description": "IRnova AB (Electrum 236, Kista, Stockholm, Suède) est un leader européen des détecteurs infrarouges refroidis (QWIP, T2SL, HOT) pour le spatial, la défense et l'industrie. Louis y effectuera sa mobilité d'été de 13 semaines (21 juin – 17 septembre 2027).",
         "link": "https://irnova.se/"
       },
       "Espace": {
@@ -2176,40 +2238,57 @@
       "article_img": "./images/logo_isae.png"
     },
     "proj_1": {
-      "image": "./images/proj_fare_3.jpg",
-      "article_img": "./images/proj_fare_3.jpg",
+      "image": "./images/project_iter.jpg",
+      "article_img": "./images/project_iter.jpg",
       "gallery": [
+        "./images/project_iter.jpg",
         "./images/proj_fare_3.jpg",
-        "./images/proj_fare_4.jpg"
+        "./images/proj_fare_4.jpg",
+        "./images/proj_valise_balise.png",
+        "./images/proj_valise_balise_1.png",
+        "./images/proj_valise_balise_2.png"
       ]
     },
     "proj_2": {
-      "image": "./images/civic_pia_banner.jpg",
-      "article_img": "./images/civic_pia_banner.jpg",
+      "image": "./images/park4move_map.png",
+      "article_img": "./images/park4move_map.png",
       "gallery": [
+        "./images/park4move_map.png",
         "./images/civic_pia_banner.jpg",
         "./images/park4move_fonctionnement.png",
         "./images/park4move_association.png"
       ]
     },
     "proj_3": {
-      "image": "./images/proj_robot_team.jpg",
-      "article_img": "./images/proj_robot_team.jpg",
+      "image": "./images/proj_robot_cachan_team.jpg",
+      "article_img": "./images/proj_robot_cachan_team.jpg",
       "gallery": [
-        "./images/proj_robot_team.jpg",
-        "./images/proj_robot_scope.jpg",
+        "./images/proj_robot_cachan_team.jpg",
+        "./images/proj_robot_beacon_ir.jpg",
+        "./images/proj_robot_ultrasonic.jpg",
         "./images/proj_robot_chassis.jpg",
+        "./images/proj_robot_son_pcb.jpg",
         "./images/proj_robot_tsop_bench.jpg",
-        "./images/proj_robot_concours_badge.jpg",
+        "./images/proj_robot_scope.jpg",
         "./images/proj_robot_concours_2.png",
         "./images/proj_robot_concours_3.png",
-        "./images/proj_robot_concours_4.png"
+        "./images/proj_robot_concours_4.png",
+        "./images/proj_robot_concours_badge.jpg",
+        "./images/proj_robot_son.jpg",
+        "./images/proj_robot_concours_5.jpg",
+        "./images/proj_robot_concours_6.jpg",
+        "./images/proj_robot_concours_7.jpg",
+        "./images/proj_robot_concours_8.jpg",
+        "./images/proj_robot_concours_9.jpg",
+        "./images/proj_robot_analog.jpg",
+        "./images/proj_robot_temp.jpg"
       ]
     },
     "proj_4": {
       "image": "./images/proj_valise_balise.png",
       "article_img": "./images/proj_valise_balise.png",
       "gallery": [
+        "./images/proj_valise_balise.png",
         "./images/proj_valise_balise_1.png",
         "./images/proj_valise_balise_2.png",
         "./images/proj_valise_balise_3.png",
@@ -2220,8 +2299,10 @@
       "image": "./images/proj_auto_moteur.png",
       "article_img": "./images/proj_auto_moteur.png",
       "gallery": [
+        "./images/proj_auto_moteur.png",
         "./images/proj_auto_moteur_1.png",
         "./images/proj_auto_moteur_2.png",
+        "./images/proj_auto_moteur_3.png",
         "./images/proj_auto_moteur_4.png"
       ]
     },
@@ -2243,22 +2324,24 @@
       ]
     },
     "proj_8": {
-      "image": "./images/proj_solar_bench.jpg",
-      "article_img": "./images/proj_solar_bench.jpg",
+      "image": "./images/proj_solar_pcb.jpg",
+      "article_img": "./images/proj_solar_pcb.jpg",
       "gallery": [
-        "./images/proj_solar_bench.jpg",
         "./images/proj_solar_pcb.jpg",
+        "./images/proj_solar_bench.jpg",
         "./images/proj_solar_1.jpeg",
+        "./images/proj_solar_2.png",
         "./images/proj_solar_3.jpeg",
         "./images/proj_solar_4.jpeg",
-        "./images/proj_solar_2.png"
+        "./images/proj_solar_5.jpg",
+        "./images/proj_solar_6.jpg"
       ]
     },
     "proj_9": {
-      "image": "./images/proj_robot_son_pcb.jpg",
-      "article_img": "./images/proj_robot_son_pcb.jpg",
+      "image": "./images/proj_robot_son.jpg",
+      "article_img": "./images/proj_robot_son.jpg",
       "gallery": [
-        "./images/proj_robot_son_pcb.jpg",
+        "./images/proj_robot_son.jpg",
         "./images/proj_robot_son_1.jpg",
         "./images/proj_robot_son_3.jpg",
         "./images/proj_robot_son_4.jpeg"
@@ -2268,6 +2351,7 @@
       "image": "./images/proj_dobot_niryo.png",
       "article_img": "./images/proj_dobot_niryo.png",
       "gallery": [
+        "./images/proj_dobot_niryo.png",
         "./images/proj_dobot_niryo_1.png",
         "./images/proj_dobot_niryo_2.png",
         "./images/proj_dobot_niryo_3.png",
@@ -2276,7 +2360,11 @@
     },
     "proj_11": {
       "image": "./images/proj_sae_ia.jpg",
-      "article_img": "./images/proj_sae_ia.jpg"
+      "article_img": "./images/proj_sae_ia.jpg",
+      "gallery": [
+        "./images/proj_sae_ia.jpg",
+        "./images/proj_sae_ia_2.jpg"
+      ]
     },
     "pass_1": {
       "image": "./images/passion_climbing_1.jpg",
@@ -2284,20 +2372,47 @@
       "gallery": [
         "./images/passion_climbing_1.jpg",
         "./images/passion_climbing_2.jpg",
-        "./images/passion_climbing_3.jpg"
+        "./images/passion_climbing_3.jpg",
+        "./images/passion_climbing_4.jpg",
+        "./images/passion_climbing_5.jpg",
+        "./images/passion_climbing_6.jpg"
       ]
     },
     "pass_2": {
       "image": "./images/passion_maker.jpg",
-      "article_img": "./images/passion_maker.jpg"
+      "article_img": "./images/passion_maker.jpg",
+      "gallery": [
+        "./images/passion_maker.jpg",
+        "./images/passion_maker_hyperion.mp4",
+        "./images/passion_maker_2.jpg"
+      ]
     },
     "pass_3": {
-      "image": "./images/passion_scout_wagggs.jpg",
-      "article_img": "./images/passion_scout_wagggs.jpg",
+      "image": "./images/scout_badges_back.jpg",
+      "article_img": "./images/scout_badges_back.jpg",
       "gallery": [
+        "./images/civic_scout_toulouse.jpg",
+        "./images/scout_norway_fjord.jpg",
+        "./images/scout_badges_back.jpg",
+        "./images/scout_roverway_patches.jpg",
+        "./images/scout_edln_gate.jpg",
         "./images/passion_scout_wagggs.jpg",
         "./images/civic_scout_edln_forest.jpg",
-        "./images/civic_scout_norway_group.jpg"
+        "./images/civic_scout_christmas.jpg",
+        "./images/civic_scout_norway_group.jpg",
+        "./images/civic_scout_bundeslager_booklets.jpg",
+        "./images/civic_scout_insta_norway.jpg",
+        "./images/civic_scout_insta_germany.jpg",
+        "./images/scout_grp_1.jpg",
+        "./images/scout_grp_2.jpg",
+        "./images/scout_grp_3.jpg",
+        "./images/scout_grp_4.jpg",
+        "./images/scout_engagement_1.jpg",
+        "./images/scout_engagement_2.jpg",
+        "./images/scout_norway_1.jpg",
+        "./images/scout_norway_engagement.jpg",
+        "./images/scout_germany_insta.jpg",
+        "./images/scout_norway_insta.jpg"
       ]
     },
     "civ_0": {
@@ -2305,25 +2420,49 @@
       "article_img": "./images/civic_scout_toulouse.jpg",
       "gallery": [
         "./images/civic_scout_toulouse.jpg",
+        "./images/scout_norway_fjord.jpg",
+        "./images/scout_badges_back.jpg",
+        "./images/scout_roverway_patches.jpg",
+        "./images/scout_edln_gate.jpg",
+        "./images/passion_scout_wagggs.jpg",
         "./images/civic_scout_edln_forest.jpg",
         "./images/civic_scout_christmas.jpg",
         "./images/civic_scout_norway_group.jpg",
         "./images/civic_scout_bundeslager_booklets.jpg",
         "./images/civic_scout_insta_norway.jpg",
-        "./images/civic_scout_insta_germany.jpg"
+        "./images/civic_scout_insta_germany.jpg",
+        "./images/scout_grp_1.jpg",
+        "./images/scout_grp_2.jpg",
+        "./images/scout_grp_3.jpg",
+        "./images/scout_grp_4.jpg",
+        "./images/scout_engagement_1.jpg",
+        "./images/scout_engagement_2.jpg",
+        "./images/scout_norway_1.jpg",
+        "./images/scout_norway_engagement.jpg",
+        "./images/scout_germany_insta.jpg",
+        "./images/scout_norway_insta.jpg"
       ]
     },
     "civ_1": {
-      "image": "./images/civic_bde_paris.jpg",
-      "article_img": "./images/civic_bde_paris.jpg"
+      "image": "./images/civic_bde_paris_2.jpg",
+      "article_img": "./images/civic_bde_paris_2.jpg",
+      "gallery": [
+        "./images/civic_bde_paris_2.jpg",
+        "./images/civic_bde_paris.jpg",
+        "./images/civic_bde.jpg",
+        "./images/civic_bde_assemblee_nat.jpg",
+        "./images/civic_bde_voyage_paris.jpg"
+      ]
     },
     "civ_2": {
       "image": "./images/civic_pia_banner.jpg",
       "article_img": "./images/civic_pia_banner.jpg",
       "gallery": [
         "./images/civic_pia_banner.jpg",
+        "./images/park4move_map.png",
         "./images/park4move_association.png",
-        "./images/park4move_fonctionnement.png"
+        "./images/park4move_fonctionnement.png",
+        "./images/civic_pia_engagement.jpg"
       ]
     },
     "car_0": {
@@ -2337,6 +2476,25 @@
         "./images/proj_fare_3.jpg",
         "./images/proj_fare_4.jpg"
       ]
+    },
+    "pass_0": {
+      "image": "./images/passion_vtt.jpg",
+      "article_img": "./images/passion_vtt.jpg",
+      "gallery": [
+        "./images/passion_vtt.jpg"
+      ]
+    },
+    "pass_4": {
+      "image": "./images/passion_space.jpg",
+      "article_img": "./images/passion_space.jpg",
+      "gallery": [
+        "./images/passion_space.jpg"
+      ]
+    },
+    "mob_0": {
+      "image": "./images/logo_isae.png",
+      "article_img": "./images/logo_isae.png",
+      "gallery": []
     }
   }
 }

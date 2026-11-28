@@ -146,10 +146,10 @@ PortfolioINP/
 ### Contenu intégré dans le site
 - [x] Welcome : bio complète N7 / ISAE-SUPAERO (CIMI-DEOS) + UVP
 - [x] Projects : 12 projets documentés avec tags allégés, vraies photos et modales (`proj_0` structuré méthode Séance 4 Thierry Bosch)
-- [x] Mobility : Mobilité confirmée Été 2027 (9 semaines, 19 juil. – 17 sept. 2027) chez IRnova AB (Stockholm/Kista, Suède) avec carte Leaflet
-- [x] Passions : 5 centres d'intérêt personnels avec vraies photos (Escalade, Maker/DIY, Scoutisme)
-- [x] Civic : 3 engagements associatifs détaillés (Chef scout +40h RSE + preuves Insta, BDE Paris, PIA/Park4Move)
-- [x] Career : Offre Thales Alenia Space FPGA + liens PDF CV (FR/EN) et Lettres de Motivation (FR/EN)
+- [x] Mobility : Mobilité confirmée Été 2027 (13 semaines, 21 juin – 17 septembre 2027) chez IRnova AB (Stockholm/Kista, Suède) avec carte Leaflet
+- [x] Passions : 5 centres d'intérêt personnels avec vraies photos + vidéo Hyperion DIY (Escalade, Maker/DIY, Scoutisme)
+- [x] Civic : 3 engagements associatifs détaillés (Chef scout +40h RSE + galerie complète + preuves Insta, BDE Paris, PIA/Park4Move)
+- [x] Career : Offre Thales Alenia Space FPGA + CV (EN) et Lettre de motivation format texte classique (EN)
 - [x] Contact : Carte 3D interactive, export vCard (.vcf) et coordonnées à jour
 
 ### Actions restantes à réaliser par Louis (CAM S5)

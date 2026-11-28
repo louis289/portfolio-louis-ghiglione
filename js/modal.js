@@ -66,7 +66,9 @@ export function openModal(articleKey, translations) {
   // Resolve nested key like "passions.p1_article" or "projects_item_0"
   let article = null;
   let itemObj = null;
-  if (articleKey.includes('_item_')) {
+  if (articleKey === 'career_cover_letter') {
+    article = t?.career?.cover_letter_article;
+  } else if (articleKey.includes('_item_')) {
     const parts = articleKey.split('_item_');
     const sec = parts[0];
     const idx = parseInt(parts[1], 10);
@@ -111,10 +113,30 @@ export function openModal(articleKey, translations) {
     container.style.display = 'block';
     track.innerHTML = '';
     imgs.forEach(src => {
-      const img = document.createElement('img');
-      img.src = src;
-      img.className = 'modal-img-slide';
-      track.appendChild(img);
+      if (/\.mp4($|\?)/i.test(src)) {
+        const video = document.createElement('video');
+        video.src = src;
+        video.className = 'modal-img-slide';
+        video.muted = true;
+        video.defaultMuted = true;
+        video.volume = 0;
+        video.loop = true;
+        video.playsInline = true;
+        video.controls = true;
+        video.autoplay = true;
+        video.addEventListener('volumechange', () => {
+          if (!video.muted || video.volume > 0) {
+            video.muted = true;
+            video.volume = 0;
+          }
+        });
+        track.appendChild(video);
+      } else {
+        const img = document.createElement('img');
+        img.src = src;
+        img.className = 'modal-img-slide';
+        track.appendChild(img);
+      }
     });
     
     let currentIndex = 0;

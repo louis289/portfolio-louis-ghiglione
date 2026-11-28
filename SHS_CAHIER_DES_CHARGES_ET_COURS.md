@@ -27,11 +27,11 @@ Ce document rassemble l'ensemble des exigences officielles du cours **Careers & 
 | **Dashboard Analytics privé** | ✅ Déployé sur `analytics.html` avec accès admin restreint | Protégé par clé secrète |
 | **CV en Anglais** | ✅ Présent dans `assets/CV_Louis_Ghiglione_EN.pdf` | Adapter l'accroche/mots-clés à l'offre Thales |
 | **CV en Français** | ⚠️ Copie temporaire en anglais dans `assets/CV_Louis_Ghiglione_FR.pdf` | Remplacer par la vraie version FR adaptée à l'offre Thales |
-| **Lettre de motivation (FR & EN)** | ✅ Rédigées (`LETTRE_DE_MOTIVATION_THALES.md`) et liées en PDF dans `career.html` | Relire avant dépôt Moodle |
+| **Lettre de motivation (EN)** | ✅ Rédigée format texte classique (`LETTRE_DE_MOTIVATION_THALES.md` + `.txt` + modale `career.html`) | Centrée ISAE-SUPAERO (capteurs spatiaux & radiatifs) + brève mention Fare |
 | **2 Interviews My Job Glasses** | ⏳ À réaliser (2 pros réels hors famille, maître d'apprentissage et équipe) | Renseigner *Qui / Pourquoi / Ce que j'ai appris* dans `career` |
-| **Vidéo Elevator Pitch** | ⏳ Trame prête dans `ELEVATOR_PITCH_SCRIPT.md` | Enregistrer 3 min (±30s) en anglais sans lire, puis intégrer lien YouTube |
+| **Vidéo Elevator Pitch** | ⏳ Script en anglais simple prêt dans `ELEVATOR_PITCH_SCRIPT.md` | Enregistrer 3 min (±30s) en anglais sans lire, puis intégrer lien YouTube |
 | **Projet Séance 4 (Thierry Bosch)** | ✅ Mis à jour sur `proj_0` (ISAE-SUPAERO CIMI-DEOS) | Structure Contexte / Problématique / Méthode / Résultats / Soft skills |
-| **Mobilité Internationale** | ✅ Mise à jour sur IRnova AB (Stockholm, Suède, Été 2027 — 9 sem.) | Note : le cours mentionne 3 idées de mobilité ; vérifier si la prof souhaite 2 plans B en plus |
+| **Mobilité Internationale** | ✅ Mise à jour sur IRnova AB (Stockholm, Suède, 21 juin – 17 sept. 2027 — 13 sem.) | Note : le cours mentionne 3 idées de mobilité ; vérifier si la prof souhaite 2 plans B en plus |
 | **Photos personnelles** | ✅ Intégrées dans `images/` (Escalade, Maker, Scoutisme + preuves Insta, PIA, Robotique, Solaire, SAÉ IA) | Ajouter 1 vraie photo VTT et 1 photo Espace/Tolosat si dispo |
 
 ---
