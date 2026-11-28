@@ -6,8 +6,28 @@
 import { getAllSessions, generateInterviewReport, simulateRecruiterSession, notifyWebhook } from './analytics.js';
 
 const WEBHOOK_STORAGE_KEY = 'portfolio_analytics_webhook';
+const ADMIN_PASSCODES = ['louis289', 'TtHhygQB', 'n7admin'];
 
 document.addEventListener('DOMContentLoaded', () => {
+  // Secret admin gate — prevents external visitors/students from viewing recruiter analytics
+  const params = new URLSearchParams(window.location.search);
+  const keyParam = params.get('admin') || params.get('key');
+  
+  if (keyParam && ADMIN_PASSCODES.includes(keyParam)) {
+    sessionStorage.setItem('portfolio_admin_auth', 'granted');
+  }
+
+  if (sessionStorage.getItem('portfolio_admin_auth') !== 'granted') {
+    const inputKey = prompt("Tableau de Bord Privé Louis Ghiglione\nVeuillez saisir votre clé administrateur (ex: louis289) :");
+    if (inputKey && ADMIN_PASSCODES.includes(inputKey.trim())) {
+      sessionStorage.setItem('portfolio_admin_auth', 'granted');
+    } else {
+      alert("Accès non autorisé.");
+      window.location.href = './index.html';
+      return;
+    }
+  }
+
   renderMetrics();
   populateSessionSelect();
   renderSessionsList('all');
