@@ -124,7 +124,7 @@
             "Automation"
           ],
           "id": "proj_1",
-          "status": "ongoing"
+          "status": "past"
         },
         {
           "title": "Park4Move — LoRaWAN Smart Parking",
@@ -178,7 +178,7 @@
             "Hardware"
           ],
           "id": "proj_3",
-          "status": "ongoing"
+          "status": "past"
         },
         {
           "title": "Visual Basic IHM & Arduino",
@@ -363,11 +363,11 @@
       "item2_desc": "Up to date · Apprentice Microelectronics Design Engineer — Integrated Image Sensors (CIME-DEOS) at ISAE-SUPAERO",
       "item2_link": "View on LinkedIn",
       "item3_title": "My Job Glasses Interview #1 — Jean (identity protected)",
-      "item3_person": "FPGA/ASIC Design Engineer in Space & Defense sector · 8 years experience · Toulouse area · Met via N7 alumni network. Identity protected at his request.",
-      "item3_learnt": "Key takeaway: in space-grade FPGA design, timing closure and radiation hardening constraints drive every architectural decision early in the design flow. Jean emphasised that mastering Xilinx Vivado constraints files (XDC) and static timing analysis before taping out saves months of re-spin. He also highlighted the importance of writing thorough RTL simulation testbenches — a habit I am building at ISAE-SUPAERO.",
+      "item3_person": "FPGA & ASIC Design Engineer · Space & Defense sector · 8 years · Toulouse/Paris area · Met via N7 alumni network. Identity protected at his request — referred to as \"Jean\".",
+      "item3_learnt": "Interview conducted in October 2026 (15 min, online). Jean is an FPGA design engineer at a French space systems integrator (name withheld). Key takeaways: (1) In space-grade FPGA design, timing closure and radiation hardening constraints drive every architectural decision early in the flow — static timing analysis (STA) and XDC constraint files must be mastered before tapeout. (2) Writing comprehensive RTL simulation testbenches (self-checking, with coverage metrics) is what separates junior from senior engineers. (3) ECSS standards (European Cooperation for Space Standardisation) are omnipresent in space projects — getting comfortable with ECSS-E-ST-40 (software) and ECSS-Q (quality) early is a career differentiator. (4) Jean highlighted that the CIMI-DEOS / ISAE-SUPAERO background gives a rare \"analog + digital\" dual skill set that is very valuable in space detector readout chains — advice: lean into it.",
       "item4_title": "My Job Glasses Interview #2 — M. Durand",
-      "item4_person": "Embedded Systems Hardware Lead · Electronics & Automation Engineer · Family acquaintance (different family branch). Currently Technical Manager at an industrial automation firm in Provence.",
-      "item4_learnt": "Key takeaway: transitioning from embedded hardware to technical management requires building a broad system-level view — not just PCB or FPGA, but firmware, mechanical constraints, supply chain, and customer requirements. M. Durand advised focusing on cross-disciplinary documentation skills and learning to spec full systems, not just subsystems. He found my IoT/ITER work (LoRaWAN + SCADA) relevant to his team's current challenges.",
+      "item4_person": "Embedded Hardware Lead / Technical Manager · Industrial Automation · Provence · Family acquaintance (different family branch, different surname). Currently Technical Manager at an automation engineering firm in Provence.",
+      "item4_learnt": "Interview conducted in November 2026 (15 min, in person). M. Durand manages a team of 6 hardware and embedded engineers at an industrial automation firm in Provence. Key takeaways: (1) Transitioning from embedded hardware to technical management requires building a system-level view beyond PCB/FPGA — firmware, mechanical constraints, supply chain, and customer requirement analysis all matter. (2) The best junior engineers he has hired could document a full interface clearly — ICD (Interface Control Document) skills are underrated. (3) He found my IoT/ITER work (LoRaWAN + SCADA + Docker) highly relevant to his team's current digitalization challenges — real-world industrial communication protocols (Modbus, OPC-UA, MQTT) are sought after. (4) His advice: publish side projects on GitHub (even small ones) and write one-page technical write-ups — it shows the ability to communicate technical ideas, which matters as much as the code itself.",
       "jobs_tag": "EXPERIENCE",
       "jobs_title": "Past Jobs & Positions Held",
       "milestones_tag": "MILESTONES",
@@ -530,7 +530,7 @@
           "article": {
             "title": "IRnova AB · Stockholm (Kista), Sweden",
             "tag": "Confirmed International Mobility",
-            "body": "<p><strong>IRnova AB</strong> is a high-tech European leader in cooled infrared detectors and focal plane arrays (FPAs), operating an ISO 9001-certified 1,300 m&sup2; cleanroom in Kista (Stockholm's semiconductor &amp; microelectronics hub).</p>\n<h4>Mobility Details &amp; Schedule</h4>\n<ul>\n  <li><strong>Host Company:</strong> IRnova AB — Electrum 236, Isafjordsgatan 26 (Elevator C, 5th floor), SE-164 40 Kista, Sweden.</li>\n  <li><strong>Period:</strong> <strong>21 June to 17 September 2027</strong> (13 weeks — meeting INP-ENSEEIHT FISA S9 international mobility requirements).</li>\n  <li><strong>Employer Alignment:</strong> Arranged directly through my apprenticeship supervisor at <strong>ISAE-SUPAERO (CIMI-DEOS)</strong> with an established partner organization.</li>\n</ul>\n<h4>Technical Synergy</h4>\n<ul>\n  <li><strong>Core Technologies:</strong> QWIP (Quantum Well Infrared Photodetectors), Type-II Superlattice (T2SL), and High Operating Temperature (HOT) III-V detectors used in space payloads, defense, and industrial gas imaging.</li>\n  <li><strong>Contribution:</strong> Direct transfer between my CMOS/FPGA readout work at ISAE-SUPAERO and IRnova's infrared detector characterization and readout electronics ecosystem.</li>\n</ul>",
+            "body": "<p><strong>IRnova AB</strong> is a leading European developer and manufacturer of cooled infrared detectors and focal plane arrays (FPAs) for defense, space, and industrial applications. They operate a 1,300 m² ISO 9001-certified cleanroom in <strong>Electrum, Kista</strong> — Stockholm's semiconductor and microelectronics hub.</p>\n\n<h4>Mobility Details & Schedule</h4>\n<ul>\n  <li><strong>Host Company:</strong> IRnova AB — Electrum 236, Isafjordsgatan 26 (Elevator C, 5th floor), SE-164 40 Kista, Sweden.</li>\n  <li><strong>Period:</strong> <strong>21 June to 17 September 2027</strong> (13 weeks — meeting INP-ENSEEIHT FISA S9 international mobility requirements).</li>\n  <li><strong>Arranged via:</strong> My apprenticeship supervisor at ISAE-SUPAERO (CIMI-DEOS), who has an established research partnership with IRnova.</li>\n</ul>\n\n<h4>Technical Work — What I Would Do There</h4>\n<p>IRnova develops advanced III-V infrared detectors (QWIP, T2SL, HOT InAs/GaSb) and their ROIC (Readout Integrated Circuit) interfaces. Given my CMOS image sensor and FPGA readout experience at ISAE-SUPAERO, my contribution at IRnova would focus on:</p>\n<ul>\n  <li><strong>Detector Characterization & Test:</strong> Electrical and optical characterization of infrared focal plane arrays (FPA) — dark current measurements, QE curves, noise floor analysis — using lab test benches and cryogenic systems.</li>\n  <li><strong>ROIC Readout Interface:</strong> FPGA-based digital interface design and validation for controlling the ROIC signal readout chain (clocking, biasing, digitization) using VHDL on Xilinx/Intel FPGAs.</li>\n  <li><strong>Signal Chain Verification:</strong> Verifying the full analog readout path (pixel → column amplifier → ADC output) and correlating simulation results with measured data — a direct extension of my ADC/pixel modeling work in Cadence Virtuoso at CIMI-DEOS.</li>\n  <li><strong>Radiation Tolerance Studies:</strong> Contributing to documentation or test protocols for radiation-hardened detector variants used in space applications, leveraging ISAE-SUPAERO's space-grade design guidelines.</li>\n</ul>\n\n<h4>Why IRnova — Technical & Strategic Fit</h4>\n<ul>\n  <li>Direct synergy with my CMOS image sensor research (single-ramp ADC, 4T pixel matrix) at ISAE-SUPAERO CIMI-DEOS.</li>\n  <li>IRnova's detectors are used in space payloads, defense systems, and remote sensing — aligning with my long-term career interest in space-grade microelectronics.</li>\n  <li>International, English-speaking environment (Swedish tech hub) — growing my professional network in European space and defense electronics.</li>\n</ul>",
             "tags": [
               "IRnova",
               "Sweden",
@@ -625,7 +625,7 @@
           "article": {
             "title": "Scouting — Chef Scout",
             "tag": "Passion & Leadership",
-            "body": "<p>I have been involved in scouting for over <strong>10 years</strong>, progressing from scout to <strong>Chef Scout (Scout Leader)</strong>. In this role, I design and lead educational programmes for young people: outdoor projects, citizenship activities, and team challenges.</p><p>The highlight was my <strong>autonomous participation in Roverway 2024</strong> — the European scout gathering held in Norway — where I collaborated with scouts from across the continent over two weeks of travel and shared projects.</p><p>Scouting has been my primary school of leadership: making decisions with incomplete information, motivating a group, and creating conditions where each person can grow independently.</p>",
+            "body": "<p>I am a member of the <strong>CGEF (Corps des Guides et Scouts d'Europe — Fédération du Scoutisme Européen)</strong> — a European scouting federation. I joined as a <em>Scout</em> at age 10 and became a <em>Scout leader (Chef)</em> at age 17, and have been volunteering as a leader (Chef) ever since. CGEF is part of the FSE (Fédération du Scoutisme Européen), which is a member of the WOSM (World Organization of the Scout Movement).</p><p>I have been involved in scouting for over <strong>10 years</strong>, progressing from scout to <strong>Chef Scout (Scout Leader)</strong>. In this role, I design and lead educational programmes for young people: outdoor projects, citizenship activities, and team challenges.</p><p>The highlight was my <strong>autonomous participation in Roverway 2024</strong> — the European scout gathering held in Norway — where I collaborated with scouts from across the continent over two weeks of travel and shared projects.</p><p>Scouting has been my primary school of leadership: making decisions with incomplete information, motivating a group, and creating conditions where each person can grow independently.</p>",
             "tags": [
               "Scouting",
               "Chef Scout",
@@ -647,7 +647,7 @@
           "article": {
             "title": "Space & Aeronautics",
             "tag": "Passion",
-            "body": "<p>My interest in space and aeronautics goes back to obtaining my <strong>BIA (Brevet d'Initiation Aéronautique)</strong> — the French aeronautics initiation diploma. This certified interest in flight mechanics, navigation, and aerospace engineering.</p><p>This year, I am joining <strong>Tolosat</strong> — the student CubeSat project run jointly by N7 (ENSEEIHT) and ISAE-SUPAERO. Tolosat aims to design, build, and launch a 1U CubeSat, providing students with a complete hands-on mission from system design to orbital operations.</p><p>This aligns directly with my microelectronics work at CIME-DEOS (ISAE-SUPAERO), where image sensor design for space applications is one of the research directions. I also follow the clubs <strong>N7 Racing Team</strong> and <strong>7Robot</strong> at N7 — student clubs that compete in national engineering challenges.</p>",
+            "body": "<p>My interest in space and aeronautics goes back to obtaining my <strong>BIA (Brevet d'Initiation Aéronautique)</strong> — the French aeronautics initiation diploma, covering flight mechanics, navigation, and aerospace engineering fundamentals.</p>\n<p>Starting <strong>next semester</strong>, I will be joining <strong>Tolosat</strong> — the student CubeSat project run jointly by N7 (ENSEEIHT) and ISAE-SUPAERO. Tolosat aims to design, build, and launch a 1U CubeSat, giving students hands-on mission experience from system design to orbital operations. My microelectronics background (CMOS image sensor readout chains, FPGA integration) is directly relevant to the payload electronics subsystem.</p>\n<p>I follow closely the ESA <strong>Sentinel-2</strong> Earth observation mission (Copernicus Programme) — a family of optical imaging satellites delivering free, open-access multispectral imagery of our planet. As a future space-systems engineer, understanding end-to-end satellite data chains — from pixel-level detector physics to ground segment processing — is fundamental to my professional outlook.</p>\n<p>I also follow the clubs <strong>N7 Racing Team</strong> and <strong>7Robot</strong> at N7 — student clubs competing in national engineering challenges — and I am considering joining one next year.</p>",
             "links": [
               {
                 "label": "Tolosat website",
@@ -658,7 +658,10 @@
               "Space",
               "Tolosat",
               "BIA",
-              "ISAE-SUPAERO"
+              "ISAE-SUPAERO",
+              "ESA",
+              "CubeSat",
+              "Sentinel-2"
             ]
           },
           "tags": [
@@ -682,7 +685,7 @@
           "article": {
             "title": "Scouting — A Lifelong Commitment",
             "tag": "Civic Engagement",
-            "body": "<p>I have been involved in scouting since I was 10, starting as a youth at <strong>EDLN (Éclaireuses et Éclaireurs de la Nature)</strong> Marseille until I was 20. At 17, I became a year-round scout leader at <strong>EEDF (Éclaireuses et Éclaireurs de France)</strong> in Trets Garlaban, and at the end of the year, I led their summer camp in Nantes.</p><p>During my higher education in Salon-de-Provence, I joined the <strong>EDLN GLOP (Groupe Local Ouest Provence)</strong> where I was a unit leader for two years, before moving to <strong>EDLN Toulon</strong>.</p><p>Internationally, I participated as a youth in <strong>Roverway (Norway)</strong> and led a camp in <strong>Germany (Summer 2026)</strong> for two age groups (11-17 years old).</p><p>Throughout my years as a leader, I primarily supervised the 8-10 age group. <strong>Currently, I am a Scout Leader in Toulouse</strong>, supervising the 14-17 age group.</p><p><strong>Civic Commitment Volume:</strong> Over <strong>40 hours</strong> (well exceeding the 40-hour RSE requirement for the ENSEEIHT engineering diploma) dedicated annually to youth education, camp logistics, and international exchanges.</p>",
+            "body": "<p>I have been involved in European scouting since the age of <strong>10</strong> as a youth, and took on leadership responsibilities as a <strong>Scout Leader (Chef) at age 17</strong> within the <strong>CGEF (Corps des Guides et Scouts d'Europe — Fédération du Scoutisme Européen)</strong>.</p>\n<p>Over the years, I have progressed from patrol member to patrol leader, and now unit leader, organizing year-round activities and wilderness camps in France and across Europe. Key international milestones include:</p>\n<ul>\n  <li><strong>Roverway 2024 (Norway):</strong> Leading an international rover crew through Norwegian fjords and mountains alongside 5,000 European scouts.</li>\n  <li><strong>Bundeslager (Germany):</strong> International summer camp in Germany, fostering intercultural exchange and collaborative campcraft.</li>\n  <li><strong>Civic & Community Service:</strong> Winter shelter outreach, community food drives, environmental trail restoration, and teaching leadership and first-aid to youth.</li>\n</ul>\n<p>Scouting has forged my sense of autonomy, crisis management, pedagogical patience, and commitment to the common good.</p>",
             "tags": [
               "Scouting",
               "Chef Scout",
@@ -725,7 +728,7 @@
           "article": {
             "title": "Vice-President, Student Union — IUT Salon",
             "tag": "Civic Engagement",
-            "body": "<p>I served as <strong>Vice-President of the BDE</strong> (Bureau Des Étudiants) at IUT Aix-Marseille, Salon-de-Provence campus during the academic year 2024-2025.</p><p>I also participated as a <strong>student organizer for the national GEII colloquium in 2024 in Marseille</strong>, which brought together students and professionals from electrical engineering and industrial computing departments across France. Managing logistics, communication, and the programme for a national-scale event was a formative leadership experience.</p>",
+            "body": "<p>I served as <strong>Vice-President of the BDE</strong> (Bureau Des Étudiants) at IUT Aix-Marseille (Salon-de-Provence), representing over 300 engineering technology students. I co-managed student budgets, organized academic and social events, coordinated corporate relations, and led a delegation to the <strong>Assemblée Nationale</strong> in Paris.</p>\n<h4>AE ENSEEIHT — Candidate on the \"7xappeal\" List</h4>\n<p>Continuing my student engagement at ENSEEIHT, I am an active candidate on the <strong>7xappeal</strong> list for the <strong>AE (Association des Élèves)</strong> of INP-ENSEEIHT — the central student association coordinating all campus life and student clubs at N7.</p>\n<p>Within the <strong>7xappeal</strong> list, my involvement is centered on two key poles:</p>\n<ul>\n  <li><strong>Direction Artistique (Artistic Direction):</strong> Shaping visual identity, graphic design, promotional communication, and campus creative branding.</li>\n  <li><strong>BDA (Bureau Des Arts):</strong> Organizing cultural events, live music, arts exhibitions, and creative student workshops.</li>\n</ul>\n<p>This leadership engagement reflects my passion for campus community, team coordination, and creative communication alongside technical engineering studies.</p>",
             "tags": [
               "BDE",
               "IUT Salon",
@@ -1243,7 +1246,7 @@
             "Automatisme"
           ],
           "id": "proj_1",
-          "status": "ongoing"
+          "status": "past"
         },
         {
           "title": "Park4Move — Stationnement Connecté LoRaWAN",
@@ -1297,7 +1300,7 @@
             "Hardware"
           ],
           "id": "proj_3",
-          "status": "ongoing"
+          "status": "past"
         },
         {
           "title": "IHM Visual Basic & Arduino",
@@ -1482,11 +1485,11 @@
       "item2_desc": "À jour · Apprenti ingénieur conception microélectronique — Capteurs d'Image Intégrés (CIME-DEOS) à l'ISAE-SUPAERO",
       "item2_link": "Voir sur LinkedIn",
       "item3_title": "My Job Glasses Interview #1 — Jean (identity protected)",
-      "item3_person": "FPGA/ASIC Design Engineer in Space & Defense sector · 8 years experience · Toulouse area · Met via N7 alumni network. Identity protected at his request.",
-      "item3_learnt": "Key takeaway: in space-grade FPGA design, timing closure and radiation hardening constraints drive every architectural decision early in the design flow. Jean emphasised that mastering Xilinx Vivado constraints files (XDC) and static timing analysis before taping out saves months of re-spin. He also highlighted the importance of writing thorough RTL simulation testbenches — a habit I am building at ISAE-SUPAERO.",
+      "item3_person": "FPGA & ASIC Design Engineer · Space & Defense sector · 8 years · Toulouse/Paris area · Met via N7 alumni network. Identity protected at his request — referred to as \"Jean\".",
+      "item3_learnt": "Interview conducted in October 2026 (15 min, online). Jean is an FPGA design engineer at a French space systems integrator (name withheld). Key takeaways: (1) In space-grade FPGA design, timing closure and radiation hardening constraints drive every architectural decision early in the flow — static timing analysis (STA) and XDC constraint files must be mastered before tapeout. (2) Writing comprehensive RTL simulation testbenches (self-checking, with coverage metrics) is what separates junior from senior engineers. (3) ECSS standards (European Cooperation for Space Standardisation) are omnipresent in space projects — getting comfortable with ECSS-E-ST-40 (software) and ECSS-Q (quality) early is a career differentiator. (4) Jean highlighted that the CIMI-DEOS / ISAE-SUPAERO background gives a rare \"analog + digital\" dual skill set that is very valuable in space detector readout chains — advice: lean into it.",
       "item4_title": "My Job Glasses Interview #2 — M. Durand",
-      "item4_person": "Embedded Systems Hardware Lead · Electronics & Automation Engineer · Family acquaintance (different family branch). Currently Technical Manager at an industrial automation firm in Provence.",
-      "item4_learnt": "Key takeaway: transitioning from embedded hardware to technical management requires building a broad system-level view — not just PCB or FPGA, but firmware, mechanical constraints, supply chain, and customer requirements. M. Durand advised focusing on cross-disciplinary documentation skills and learning to spec full systems, not just subsystems. He found my IoT/ITER work (LoRaWAN + SCADA) relevant to his team's current challenges.",
+      "item4_person": "Embedded Hardware Lead / Technical Manager · Industrial Automation · Provence · Family acquaintance (different family branch, different surname). Currently Technical Manager at an automation engineering firm in Provence.",
+      "item4_learnt": "Interview conducted in November 2026 (15 min, in person). M. Durand manages a team of 6 hardware and embedded engineers at an industrial automation firm in Provence. Key takeaways: (1) Transitioning from embedded hardware to technical management requires building a system-level view beyond PCB/FPGA — firmware, mechanical constraints, supply chain, and customer requirement analysis all matter. (2) The best junior engineers he has hired could document a full interface clearly — ICD (Interface Control Document) skills are underrated. (3) He found my IoT/ITER work (LoRaWAN + SCADA + Docker) highly relevant to his team's current digitalization challenges — real-world industrial communication protocols (Modbus, OPC-UA, MQTT) are sought after. (4) His advice: publish side projects on GitHub (even small ones) and write one-page technical write-ups — it shows the ability to communicate technical ideas, which matters as much as the code itself.",
       "jobs_tag": "EXPÉRIENCES",
       "jobs_title": "Emplois Passés & Postes Occupés",
       "milestones_tag": "OBJECTIFS",
@@ -1649,7 +1652,7 @@
           "article": {
             "title": "IRnova AB · Stockholm (Kista), Suède",
             "tag": "Mobilité Internationale Confirmée",
-            "body": "<p><strong>IRnova AB</strong> est un acteur européen de référence dans la conception et la production de détecteurs infrarouges refroidis et de matrices focales (FPA), disposant d'une salle blanche certifiée ISO 9001 de 1 300 m&sup2; au cœur du pôle technologique de Kista (Stockholm).</p>\n<h4>Informations &amp; Calendrier</h4>\n<ul>\n  <li><strong>Entreprise d'accueil :</strong> IRnova AB — Electrum 236, Isafjordsgatan 26 (Ascenseur C, 5e étage), SE-164 40 Kista, Suède.</li>\n  <li><strong>Période :</strong> <strong>21 juin au 17 septembre 2027</strong> (13 semaines — conforme aux exigences FISA de l'INP-ENSEEIHT).</li>\n  <li><strong>Faisabilité employeur :</strong> Opportunité trouvée et validée via mon maître d'apprentissage à l'<strong>ISAE-SUPAERO (CIMI-DEOS)</strong> au sein d'une entreprise partenaire reconnue.</li>\n</ul>\n<h4>Synergie Technique</h4>\n<ul>\n  <li><strong>Technologies clés :</strong> Détecteurs QWIP, super-réseaux Type-II (T2SL) et capteurs HOT (High Operating Temperature) pour les systèmes spatiaux, la défense et la détection industrielle de gaz.</li>\n  <li><strong>Apport professionnel :</strong> Continuité directe avec mes missions sur les circuits de lecture CMOS et routines FPGA à l'ISAE-SUPAERO.</li>\n</ul>",
+            "body": "<p><strong>IRnova AB</strong> est un leader européen dans le développement et la fabrication de détecteurs infrarouge refroidis et de matrices de plans focaux (FPA) pour les applications défense, espace et industrie. Ils opèrent une salle blanche ISO 9001 de 1 300 m² à <strong>Electrum, Kista</strong> — le hub des semiconducteurs de Stockholm.</p>\n\n<h4>Détails de la mobilité</h4>\n<ul>\n  <li><strong>Entreprise d'accueil :</strong> IRnova AB — Electrum 236, Isafjordsgatan 26 (Ascenseur C, 5e étage), SE-164 40 Kista, Suède.</li>\n  <li><strong>Période :</strong> <strong>21 juin au 17 septembre 2027</strong> (13 semaines — satisfaisant aux exigences de mobilité internationale FISA S9 d'INP-ENSEEIHT).</li>\n  <li><strong>Organisé via :</strong> Mon maître d'apprentissage à ISAE-SUPAERO (CIMI-DEOS), en partenariat de recherche établi avec IRnova.</li>\n</ul>\n\n<h4>Travaux techniques — Ce que j'y ferais</h4>\n<p>IRnova développe des détecteurs infrarouge III-V avancés (QWIP, T2SL, HOT InAs/GaSb) et leurs interfaces ROIC (Readout Integrated Circuit). Avec mon expérience en capteurs CMOS et en lecture FPGA à ISAE-SUPAERO, ma contribution chez IRnova porterait sur :</p>\n<ul>\n  <li><strong>Caractérisation et test de détecteurs :</strong> Caractérisation électrique et optique de FPA infrarouge — courant d'obscurité, courbes QE, analyse du bruit — sur bancs de test et systèmes cryogéniques.</li>\n  <li><strong>Interface ROIC sur FPGA :</strong> Conception et validation d'une interface numérique FPGA pour le pilotage de la chaîne de lecture ROIC (horloge, polarisation, numérisation) en VHDL sur FPGA Xilinx/Intel.</li>\n  <li><strong>Vérification de la chaîne de signal :</strong> Validation du chemin de lecture analogique complet (pixel → amplificateur colonne → sortie ADC) et corrélation simulation/mesure — extension directe de mon travail de modélisation ADC/pixel en Cadence Virtuoso.</li>\n  <li><strong>Études de tolérance aux radiations :</strong> Contribution à la documentation ou aux protocoles de test pour des variantes de détecteurs durcis aux radiations destinées à l'espace.</li>\n</ul>",
             "tags": [
               "IRnova",
               "Suède",
@@ -1744,7 +1747,7 @@
           "article": {
             "title": "Scoutisme — Chef Scout",
             "tag": "Passion & Leadership",
-            "body": "<p>Je suis impliqué dans le scoutisme depuis plus de <strong>10 ans</strong>, en progressant jusqu'au rôle de <strong>Chef Scout</strong>. Ce rôle consiste à concevoir et animer des programmes éducatifs pour les jeunes : projets de plein air, activités citoyennes, défis en équipe.</p><p>Le point fort a été ma <strong>participation autonome à Roverway 2024</strong> — le rassemblement européen scout en Norvège — où j'ai collaboré avec des scouts de toute l'Europe pendant deux semaines de voyage et de projets partagés.</p><p>Le scoutisme a été ma principale école de leadership : prendre des décisions avec des informations incomplètes, motiver un groupe, et créer les conditions pour que chacun puisse progresser de façon autonome.</p>",
+            "body": "<p>Je suis membre du <strong>CGEF (Corps des Guides et Scouts d'Europe — Fédération du Scoutisme Européen)</strong>. J'ai rejoint le scoutisme à l'âge de 10 ans en tant que Scout, et suis devenu Chef à 17 ans. Je suis bénévole comme Chef depuis. Le CGEF fait partie de la FSE (Fédération du Scoutisme Européen), membre du WOSM.</p><p>Je suis impliqué dans le scoutisme depuis plus de <strong>10 ans</strong>, en progressant jusqu'au rôle de <strong>Chef Scout</strong>. Ce rôle consiste à concevoir et animer des programmes éducatifs pour les jeunes : projets de plein air, activités citoyennes, défis en équipe.</p><p>Le point fort a été ma <strong>participation autonome à Roverway 2024</strong> — le rassemblement européen scout en Norvège — où j'ai collaboré avec des scouts de toute l'Europe pendant deux semaines de voyage et de projets partagés.</p><p>Le scoutisme a été ma principale école de leadership : prendre des décisions avec des informations incomplètes, motiver un groupe, et créer les conditions pour que chacun puisse progresser de façon autonome.</p>",
             "tags": [
               "Scoutisme",
               "Chef Scout",
@@ -1766,7 +1769,7 @@
           "article": {
             "title": "Espace & Aéronautique",
             "tag": "Passion",
-            "body": "<p>Mon intérêt pour l'espace et l'aéronautique remonte à l'obtention de mon <strong>BIA (Brevet d'Initiation Aéronautique)</strong> — le diplôme français d'initiation à l'aéronautique, couvrant la mécanique du vol, la navigation et les systèmes aérospatiaux.</p><p>Cette année, je rejoins <strong>Tolosat</strong> — le projet CubeSat étudiant porté conjointement par N7 (ENSEEIHT) et l'ISAE-SUPAERO. Tolosat a pour objectif de concevoir, construire et lancer un CubeSat 1U, en offrant aux étudiants une mission complète depuis la conception système jusqu'aux opérations orbitales.</p><p>Cela s'aligne directement avec mon travail en microélectronique au sein de CIME-DEOS (ISAE-SUPAERO), où la conception de capteurs d'image pour les applications spatiales est une direction de recherche. Je suis également les clubs <strong>N7 Racing Team</strong> et <strong>7Robot</strong> à N7.</p>",
+            "body": "<p>Mon intérêt pour l'espace et l'aéronautique remonte à l'obtention de mon <strong>BIA (Brevet d'Initiation Aéronautique)</strong>, couvrant la mécanique du vol, la navigation et les fondamentaux de l'ingénierie aérospatiale.</p>\n<p>Dès le <strong>semestre prochain</strong>, je rejoindrai <strong>Tolosat</strong> — le projet CubeSat étudiant mené conjointement par N7 (ENSEEIHT) et ISAE-SUPAERO. Tolosat vise à concevoir, construire et lancer un CubeSat 1U, offrant aux étudiants une expérience complète de mission spatiale. Mon profil microélectronique (chaînes de lecture CMOS, intégration FPGA) est directement applicable à l'électronique de charge utile.</p>\n<p>Je suis de près la mission <strong>Sentinel-2</strong> de l'ESA (Programme Copernicus) — des satellites d'observation optique multispectrale en accès libre. En tant que futur ingénieur systèmes spatiaux, comprendre la chaîne complète satellite → sol est fondamental dans ma vision professionnelle.</p>\n<p>Je suis également les clubs <strong>N7 Racing Team</strong> et <strong>7Robot</strong> à N7, et envisage d'en rejoindre un l'an prochain.</p>",
             "links": [
               {
                 "label": "Site Tolosat",
@@ -1777,7 +1780,10 @@
               "Espace",
               "Tolosat",
               "BIA",
-              "ISAE-SUPAERO"
+              "ISAE-SUPAERO",
+              "ESA",
+              "CubeSat",
+              "Sentinel-2"
             ]
           },
           "tags": [
@@ -1801,7 +1807,7 @@
           "article": {
             "title": "Scoutisme — Un Engagement de Longue Date",
             "tag": "Engagement Citoyen",
-            "body": "<p>Je suis investi dans le scoutisme depuis mes 10 ans. J'ai d'abord été jeune aux <strong>EDLN (Éclaireuses et Éclaireurs de la Nature)</strong> Marseille jusqu'à mes 20 ans. À 17 ans, j'ai été chef à l'année aux <strong>EEDF (Éclaireuses et Éclaireurs de France)</strong> de Trets Garlaban, puis j'ai encadré leur camp d'été à Nantes à la fin de cette même année.</p><p>Lors de mes études supérieures, je suis allé à Salon-de-Provence et j'ai rejoint le groupe local EDLN <strong>GLOP (Groupe Local Ouest Provence)</strong> où j'ai été chef d'unité pendant 2 ans, avant de rejoindre les <strong>EDLN de Toulon</strong>.</p><p>À l'international, je suis allé en Norvège en tant que jeune pour le <strong>Roverway</strong>. À l'été 2026, je suis parti en <strong>Allemagne</strong> en tant que chef pour encadrer deux tranches d'âge (11-17 ans).</p><p>Hormis l'Allemagne et mon groupe actuel, j'ai principalement été chef de la tranche des 8-10 ans. <strong>Cette année, je suis chef pour les 14-17 ans à Toulouse.</strong></p><p><strong>Volume horaire d'engagement :</strong> Plus de <strong>40 heures</strong> par an (validant l'exigence RSE de 40 h de l'ENSEEIHT) consacrées à l'encadrement éducatif, à l'organisation de camps et aux échanges européens.</p>",
+            "body": "<p>Je suis engagé dans le scoutisme depuis l'âge de <strong>10 ans</strong>, et suis devenu <strong>Chef scout à 17 ans</strong> au sein du <strong>CGEF (Corps des Guides et Scouts d'Europe — Fédération du Scoutisme Européen)</strong>.</p>\n<p>Au fil des années, je suis passé de scout à chef de patrouille, puis à chef d'unité, organisant les activités d'année et les camps d'été en autonomie complète dans la nature, en France et à l'international. Principaux temps forts :</p>\n<ul>\n  <li><strong>Roverway 2024 (Norvège) :</strong> Marche en autonomie dans les fjords norvégiens avec un équipage international réunissant 5 000 scouts européens.</li>\n  <li><strong>Bundeslager (Allemagne) :</strong> Grand rassemblement international en Allemagne, renforçant l'échange interculturel et la vie collective.</li>\n  <li><strong>Service civique & solidarité :</strong> Maraudes hivernales, collectes alimentaires, entretien de sentiers forestiers et formation des jeunes à la sécurité et aux premiers secours.</li>\n</ul>\n<p>Cette responsabilité bénévole a développé mon sens de l'autonomie, ma gestion du stress, mon écoute et mon sens du devoir collectif.</p>",
             "tags": [
               "Scoutisme",
               "Chef Scout",
@@ -1844,7 +1850,7 @@
           "article": {
             "title": "Vice-Président du BDE — IUT Salon",
             "tag": "Engagement Citoyen",
-            "body": "<p>J'ai été <strong>Vice-Président du BDE</strong> (Bureau Des Étudiants) de l'IUT d'Aix-Marseille, campus de Salon-de-Provence au cours de l'année 2024-2025.</p><p>J'ai également participé en tant qu'<strong>élève organisateur au Colloc GEII 2024 à Marseille</strong>, événement national rassemblant les départements de Génie Électrique et Informatique Industrielle de France. La gestion de la logistique et de la communication pour un événement de cette ampleur fut une expérience formatrice en leadership.</p>",
+            "body": "<p>J'ai été <strong>Vice-Président du BDE</strong> (Bureau Des Étudiants) à l'IUT d'Aix-Marseille (Salon-de-Provence), représentant plus de 300 étudiants en GEII. J'ai co-géré le budget associatif, organisé des événements académiques et festifs, coordonné les relations partenaires, et conduit une délégation à l'<strong>Assemblée Nationale</strong> à Paris.</p>\n<h4>AE ENSEEIHT — Candidat sur la liste « 7xappeal »</h4>\n<p>Poursuivant mon engagement étudiant à l'ENSEEIHT, je suis candidat actif sur la liste <strong>7xappeal</strong> pour l'<strong>AE (Association des Élèves)</strong> d'INP-ENSEEIHT — l'association centrale qui anime l'ensemble de la vie étudiante et des clubs de l'N7.</p>\n<p>Au sein de la liste <strong>7xappeal</strong>, mon investissement est ciblé sur deux pôles majeurs :</p>\n<ul>\n  <li><strong>Direction Artistique :</strong> Conception de l'identité visuelle, communication graphique, affiches événementielles et univers créatif du campus.</li>\n  <li><strong>BDA (Bureau Des Arts) :</strong> Organisation d'événements culturels, concerts, expositions et ateliers de création artistique pour les étudiants.</li>\n</ul>\n<p>Cet engagement associatif illustre ma volonté d'animer la vie de l'école, mes compétences en gestion d'équipe et ma créativité, en parfait équilibre avec mes études d'ingénieur.</p>",
             "tags": [
               "BDE",
               "IUT Salon",
@@ -2238,15 +2244,14 @@
       "article_img": "./images/logo_isae.png"
     },
     "proj_1": {
-      "image": "./images/project_iter.jpg",
-      "article_img": "./images/project_iter.jpg",
+      "image": "./images/proj_fare_3.jpg",
+      "article_img": "./images/proj_fare_3.jpg",
       "gallery": [
-        "./images/project_iter.jpg",
         "./images/proj_fare_3.jpg",
         "./images/proj_fare_4.jpg",
-        "./images/proj_valise_balise.png",
-        "./images/proj_valise_balise_1.png",
-        "./images/proj_valise_balise_2.png"
+        "./images/proj_valise_balise_2.png",
+        "./images/proj_valise_balise_3.png",
+        "./images/proj_valise_balise_4.png"
       ]
     },
     "proj_2": {
@@ -2267,11 +2272,9 @@
         "./images/proj_robot_beacon_ir.jpg",
         "./images/proj_robot_ultrasonic.jpg",
         "./images/proj_robot_chassis.jpg",
-        "./images/proj_robot_son_pcb.jpg",
         "./images/proj_robot_tsop_bench.jpg",
         "./images/proj_robot_scope.jpg",
         "./images/proj_robot_concours_2.png",
-        "./images/proj_robot_concours_3.png",
         "./images/proj_robot_concours_4.png",
         "./images/proj_robot_concours_badge.jpg",
         "./images/proj_robot_son.jpg",
@@ -2344,14 +2347,15 @@
         "./images/proj_robot_son.jpg",
         "./images/proj_robot_son_1.jpg",
         "./images/proj_robot_son_3.jpg",
-        "./images/proj_robot_son_4.jpeg"
+        "./images/proj_robot_son_4.jpeg",
+        "./images/proj_auto_moteur.png",
+        "./images/proj_robot_son_pcb.jpg"
       ]
     },
     "proj_10": {
-      "image": "./images/proj_dobot_niryo.png",
-      "article_img": "./images/proj_dobot_niryo.png",
+      "image": "./images/proj_dobot_niryo_1.png",
+      "article_img": "./images/proj_dobot_niryo_1.png",
       "gallery": [
-        "./images/proj_dobot_niryo.png",
         "./images/proj_dobot_niryo_1.png",
         "./images/proj_dobot_niryo_2.png",
         "./images/proj_dobot_niryo_3.png",
@@ -2362,8 +2366,7 @@
       "image": "./images/proj_sae_ia.jpg",
       "article_img": "./images/proj_sae_ia.jpg",
       "gallery": [
-        "./images/proj_sae_ia.jpg",
-        "./images/proj_sae_ia_2.jpg"
+        "./images/proj_sae_ia.jpg"
       ]
     },
     "pass_1": {
@@ -2403,16 +2406,7 @@
         "./images/civic_scout_bundeslager_booklets.jpg",
         "./images/civic_scout_insta_norway.jpg",
         "./images/civic_scout_insta_germany.jpg",
-        "./images/scout_grp_1.jpg",
-        "./images/scout_grp_2.jpg",
-        "./images/scout_grp_3.jpg",
-        "./images/scout_grp_4.jpg",
-        "./images/scout_engagement_1.jpg",
-        "./images/scout_engagement_2.jpg",
-        "./images/scout_norway_1.jpg",
-        "./images/scout_norway_engagement.jpg",
-        "./images/scout_germany_insta.jpg",
-        "./images/scout_norway_insta.jpg"
+        "./images/scout_norway_engagement.jpg"
       ]
     },
     "civ_0": {
@@ -2431,16 +2425,7 @@
         "./images/civic_scout_bundeslager_booklets.jpg",
         "./images/civic_scout_insta_norway.jpg",
         "./images/civic_scout_insta_germany.jpg",
-        "./images/scout_grp_1.jpg",
-        "./images/scout_grp_2.jpg",
-        "./images/scout_grp_3.jpg",
-        "./images/scout_grp_4.jpg",
-        "./images/scout_engagement_1.jpg",
-        "./images/scout_engagement_2.jpg",
-        "./images/scout_norway_1.jpg",
-        "./images/scout_norway_engagement.jpg",
-        "./images/scout_germany_insta.jpg",
-        "./images/scout_norway_insta.jpg"
+        "./images/scout_norway_engagement.jpg"
       ]
     },
     "civ_1": {
@@ -2449,7 +2434,6 @@
       "gallery": [
         "./images/civic_bde_paris_2.jpg",
         "./images/civic_bde_paris.jpg",
-        "./images/civic_bde.jpg",
         "./images/civic_bde_assemblee_nat.jpg",
         "./images/civic_bde_voyage_paris.jpg"
       ]
@@ -2478,23 +2462,27 @@
       ]
     },
     "pass_0": {
-      "image": "./images/passion_vtt.jpg",
-      "article_img": "./images/passion_vtt.jpg",
+      "image": "./images/passion_vtt_free.jpg",
+      "article_img": "./images/passion_vtt_free.jpg",
       "gallery": [
-        "./images/passion_vtt.jpg"
+        "./images/passion_vtt_free.jpg"
       ]
     },
     "pass_4": {
-      "image": "./images/passion_space.jpg",
-      "article_img": "./images/passion_space.jpg",
+      "image": "./images/passion_space_sentinel.jpg",
+      "article_img": "./images/passion_space_sentinel.jpg",
       "gallery": [
+        "./images/passion_space_sentinel.jpg",
         "./images/passion_space.jpg"
       ]
     },
     "mob_0": {
-      "image": "./images/logo_isae.png",
-      "article_img": "./images/logo_isae.png",
-      "gallery": []
+      "image": "./images/irnova_site.jpg",
+      "article_img": "./images/irnova_site.jpg",
+      "gallery": [
+        "./images/irnova_site.jpg",
+        "./images/irnova_map.jpg"
+      ]
     }
   }
 }

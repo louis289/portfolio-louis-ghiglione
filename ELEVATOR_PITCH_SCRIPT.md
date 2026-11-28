@@ -1,59 +1,100 @@
-# Video Elevator Pitch Script — Simple & Natural English (CAM L3 FISA S5)
+# Video Elevator Pitch Script — Louis Ghiglione (CAM L3 FISA S5)
 
-> **RÈGLE ÉLIMINATOIRE (0/20) :** Ne lis surtout pas un texte sur ton écran ou ton téléphone, et ne récite pas par cœur. Utilise la **Fiche Mémo** juste en dessous pendant l'enregistrement, et sers-toi du **Script en anglais simple** uniquement pour t'entraîner à voix haute 3 ou 4 fois avant de filmer !
+> ⚠️ **RÈGLE SANCTION ÉLIMINATOIRE (0/20) :**  
+> **Ne lis surtout pas** de texte à l'écran ou sur une feuille, et ne récite pas un texte par cœur mot à mot (les profs CAM le repèrent immédiatement).  
+> Utilise la **Fiche Mémo (Mots-clés)** ci-dessous collée juste à côté de l'objectif de ta caméra / téléphone, et entraîne-toi avec le script en t'exprimant naturellement avec tes propres mots.
 
-- **Durée cible :** 3 minutes (tolérance : 2 min 30 s – 3 min 30 s)
-- **Format :** En anglais, ton naturel et dynamique, sourire, regard caméra, tenue *smart casual*, fond propre sans bruit ni distraction.
-
----
-
-## 1. Fiche Mémo (à coller près de la caméra — mots-clés seulement)
-
-### NOW (~45 sec) — Who I am today
-- Hi, I'm **Louis Ghiglione**
-- **N7 (ENSEEIHT)** in 3EA (Electronics, Energy, Automation) + **Apprentice at ISAE-SUPAERO** (CIMI-DEOS group)
-- **Sensors for space & radiative environments:** Cadence Virtuoso (single-ramp ADC, 4T pixels) + **VHDL on Xilinx FPGA (Vivado)**
-- Joining **Tolosat** (student CubeSat project)
-
-### PAST (~35 sec) — Where I come from
-- Chose **apprenticeship** to work on real engineering projects from day one
-- **Fare Ingénierie:** automation on an 80m superyacht + LoRaWAN/MQTT safety sensors for **ITER** nuclear site
-- **Park4Move:** smart parking for disabled people → European Service Learning winner (Bucharest)
-- **Scout Leader (10+ years):** Roverway 2024 in Norway, camps in Europe + **Bouldering (6B+)**
-
-### FUTURE (~1 min 30 sec) — Where I'm going
-- **Target job:** **FPGA Design Engineer** for space systems (e.g., **Thales Alenia Space**, Toulouse)
-- **Summer 2027 Mobility (21 June – 17 September 2027, 13 weeks):** **IRnova AB** in Kista, Stockholm (Sweden) — cooled infrared detectors, arranged through ISAE-SUPAERO
-- **2 Real Interviews (My Job Glasses / LinkedIn):**
-  - *Contact 1:* [Name & role] → taught me [key lesson on FPGA / verification]
-  - *Contact 2:* [Name & role] → taught me [key lesson on teamwork / interfaces]
-- **Next 6–12 months:** improve VHDL verification, advance at ISAE-SUPAERO, prepare Sweden
-- **Final UVP (1 sentence):** *"I am the microelectronics engineer who connects space image sensors, FPGA logic, and real hardware testing — so critical space systems work reliably from silicon to mission."*
+- **Durée cible :** 3 minutes pile (tolérance officielle : 2 min 30 s – 3 min 30 s)
+- **Débit conseillé :** ~130–140 mots par minute → texte d'environ 390–420 mots
+- **Ton :** Direct, naturel, souriant, professionnel (*smart casual*), regard franc dans l'objectif.
 
 ---
 
-## 2. Script complet en anglais simple (~390 mots ≈ 2 min 50 s)
+## 1. Fiche Mémo (À coller à côté de la caméra — Mots-clés uniquement)
 
-> Phrases courtes, mots simples et faciles à prononcer. Entraîne-toi avec, puis range ce texte et parle librement avec les mots-clés ci-dessus !
+```
+[0:00 - 0:45] NOW (Qui je suis aujourd'hui)
+• Louis Ghiglione, 21 ans, élève-ingénieur N7 (3EA) à Toulouse
+• Apprenti chez ISAE-SUPAERO (équipe CIMI-DEOS)
+• Capteurs d'images CMOS pour le spatial & environnements radiatifs
+• ADCs (rampe simple), pixels 4T sur Cadence Virtuoso + VHDL sur FPGA Xilinx (Vivado)
+• Projet CubeSat Tolosat (rejoint au semestre prochain)
 
-**NOW (~45 seconds):**
-"Hi! My name is Louis Ghiglione. I am 21 years old, and I am an engineering student at INP-ENSEEIHT in Toulouse, studying electronics and automation. At the same time, I work as an apprentice microelectronics engineer at ISAE-SUPAERO, in the CIMI-DEOS research team.
+[0:45 - 1:25] PAST (Mon parcours & mes réalisations)
+• Bac général près d'Aix-en-Provence → BUT GEII à Salon-de-Provence
+• Alternance chez Fare Ingénierie : automate superyacht (80m) + capteurs LoRaWAN/MQTT pour ITER
+• Projet Park4Move : stationnement PMR connecté (prix européen Service Learning, Bucarest)
+• Scout depuis mes 10 ans, Chef depuis mes 17 ans (CGEF / FSE, Roverway 2024 en Norvège)
+• Candidat AE ENSEEIHT sur la liste 7xappeal (Direction Artistique & BDA) + escalade de bloc
 
-Every day, I work on CMOS image sensors made for space and radiative environments. My job is to design and test readout circuits in Cadence Virtuoso — like single-ramp ADCs and pixel matrices — and to write VHDL code on Xilinx FPGAs using Vivado. I am also joining Tolosat, the student CubeSat project between N7 and ISAE-SUPAERO."
+[1:25 - 2:40] FUTURE (Mon projet pro, mobilité & réseau)
+• Métier visé : Ingénieur Conception FPGA Spatial (ex: Thales Alenia Space, Toulouse)
+• Mobilité confirmée : IRnova AB à Stockholm (Suède), 21 juin – 17 sept. 2027 (13 semaines)
+  → Détecteurs infrarouge refroidis, bancs de test & interface numérique ROIC sur FPGA
+• 2 Interviews métiers réalisées :
+  1. Jean (Ingé FPGA spatial, incognito) : timing closure, testbenches RTL & rigueur spatiale
+  2. M. Durand (Lead hardware indus) : vision système, interfaces ICD & travail d'équipe
+• Prochains 6–12 mois : validation VHDL, tests capteurs CIMI, préparer la Suède
 
-**PAST (~35 seconds):**
-"I chose the apprenticeship path because I love learning by building real systems. Before ISAE-SUPAERO, I worked at Fare Ingénierie, where I updated the automation of an 80-meter yacht and built an industrial LoRaWAN sensor network for the ITER nuclear project.
+[2:40 - 3:00] CONCLUSION & UVP (Phrase d'impact)
+• UVP : "I am the microelectronics engineer who connects space image sensors, FPGA logic, and real hardware testing — so critical space systems work reliably from silicon to mission."
+• Remerciements & sourire
+```
 
-I also led a student project called Park4Move, a connected map to help people with reduced mobility find parking spots. We won the Aix-Marseille Service Learning award and presented it in Bucharest. Outside engineering, I have been a Scout Leader for over ten years, including Roverway 2024 in Norway, and I love bouldering."
+---
 
-**FUTURE (~1 minute 30 seconds):**
-"For my future career, I want to become an FPGA Design Engineer for space systems, for example at Thales Alenia Space in Toulouse, working on satellite payloads.
+## 2. Script Complet en Anglais Naturel (~410 mots ≈ 2 min 55 s)
 
-To get ready for that, I already have a confirmed international mobility next summer, from June 21 to September 17, 2027 — thirteen weeks at **IRnova AB** in Stockholm, Sweden. My supervisor at ISAE-SUPAERO helped arrange it with a partner company that builds high-tech infrared detectors for space and industry. It fits my sensor and FPGA work really well.
+*(Ce texte reprend et prolonge directement ta présentation au CIMI avec ton style fluide, simple et direct)*
 
-*(À compléter avec tes 2 vrais entretiens avant d'enregistrer :)*
-I also talked to two professionals to test my career plan. First, I spoke with **[Name]**, **[Role]** at **[Company]**, who told me that **[1 simple takeaway, e.g., simulation and testing take as much time as coding]**. Second, I interviewed **[Name]**, **[Role]** at **[Company]**, who showed me **[1 simple takeaway, e.g., clear communication between hardware and software teams is key]**.
+### [0:00 – 0:45] NOW: Who I am & My Current Apprenticeship
 
-Over the next six to twelve months, I want to get stronger in VHDL verification, deliver my projects at ISAE-SUPAERO, and prepare my summer in Sweden.
+"Hello everyone! My name is Louis, and today I'm going to present my background and my career project.
 
-To sum up: **I am the microelectronics engineer who connects space image sensors, FPGA logic, and real hardware testing — so critical space systems work reliably from silicon to mission.** Thank you for watching!"
+I am twenty-one years old, and I am currently in Toulouse doing a three-year engineering degree at ENSEEIHT, in the Electronics, Electrical Energy, and Automation department — 3EA. 
+
+I’m doing this program as an apprentice at ISAE-SUPAERO, in the CIMI-DEOS research group. Here, I work as an Apprentice Engineer in Analog and Digital Microelectronics. My main focus is on CMOS image sensors designed for space and radiative environments. Day to day, I design and simulate analog-to-digital converters — specifically single-ramp ADCs and 4T pixel matrices using Cadence Virtuoso — and I write VHDL routines on Xilinx FPGAs using Vivado to sequence and test our sensor chips. Next semester, I’m also joining Tolosat, the student CubeSat project between N7 and ISAE-SUPAERO."
+
+### [0:45 – 1:25] PAST: Where I come from & Key Projects
+
+"Before coming to Toulouse, I started with a general Baccalaureate near Aix-en-Provence. Then, I moved to Salon-de-Provence, where I did a Bachelor's degree — a BUT in Electrical Engineering and Industrial Computing. 
+
+I chose the apprenticeship track early because I wanted hands-on engineering experience. During my apprenticeship at Fare Ingénierie, I worked on the automation system of an 80-meter superyacht, and I developed an industrial LoRaWAN and MQTT sensor architecture for the ITER international nuclear fusion facility in Cadarache. 
+
+I also co-founded Park4Move, an IoT connected parking solution for disabled drivers. We won the Aix-Marseille Service Learning award and presented our project at a European conference in Bucharest. 
+
+Outside engineering, I have been a Scout since I was ten, and a Scout leader — a Chef — since I was seventeen in the European scouting federation, leading international camps like Roverway 2024 in Norway. At ENSEEIHT, I am also an active candidate on the 7xappeal student list for the AE student union, involved in artistic direction and the Bureau des Arts, and I practice bouldering regularly."
+
+### [1:25 – 2:35] FUTURE: Target Job, International Mobility & Interviews
+
+"Looking at my future career, my goal is to become an FPGA Design Engineer in space systems, for example at Thales Alenia Space in Toulouse, working on satellite payloads.
+
+To build towards this goal, I already have my international mobility confirmed for next summer, from June 21st to September 17th, 2027 — thirteen weeks at IRnova AB in Kista, Stockholm, Sweden. This was arranged directly through my apprenticeship supervisor at ISAE-SUPAERO. IRnova is a European leader in cooled infrared detectors and focal plane arrays. During my thirteen weeks there, I will work on detector characterization test benches and FPGA digital interfaces for their ROIC readout circuits, which directly extends my sensor work at CIMI.
+
+To test my career plan, I also conducted two professional interviews. First, I interviewed an FPGA and ASIC engineer working in space and defense — who asked to remain anonymous as Jean. He emphasized that in space-grade electronics, timing closure, strict XDC constraints, and rigorous RTL simulation testbenches are what make or break a mission. Second, I spoke with Mr. Durand, an embedded hardware lead, who highlighted that successful engineers must look beyond the chip and understand the whole system, clear interface documentation, and team collaboration."
+
+### [2:35 – 3:00] CONCLUSION & UVP
+
+"Over the next year, my priorities are clear: mastering advanced VHDL verification, delivering my sensor readout tests at ISAE-SUPAERO, and preparing my mission at IRnova in Sweden.
+
+To sum up: **I am the microelectronics engineer who connects space image sensors, FPGA logic, and real hardware testing — so critical space systems work reliably from silicon to mission.**
+
+Thank you very much for listening, and have a great day!"
+
+---
+
+## 3. Checklist Avant de Filmer
+
+- [ ] **Durée :** Chronomètre-toi 2 fois. Tu dois être entre 2 min 30 s et 3 min 15 s.
+- [ ] **Regard :** Fixe la lentille de la caméra (pas ton écran ni le retour vidéo).
+- [ ] **Fiche mémo :** Accroche la section 1 à hauteur de caméra en gros caractères.
+- [ ] **Débit :** Respire, fais de courtes pauses entre les 3 parties (Now / Past / Future).
+- [ ] **Prononciation clé :**
+  - *ISAE-SUPAERO* → /i-za-e su-pa-e-ro/
+  - *ENSEEIHT* → /en-sayt/ ou /n-7/
+  - *CMOS* → /ˈsiː.mɒs/ ("see-moss")
+  - *FPGA* → /ef-pee-jee-ay/
+  - *VHDL* → /vee-aych-dee-el/
+  - *ADC* → /ay-dee-see/
+  - *IRnova* → /eye-are-no-vah/
+  - *Kista* → /ˈɕiː.sta/ ("Shee-stah")
