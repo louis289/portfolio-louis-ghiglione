@@ -23,13 +23,6 @@ export const PASSWORD_PROFILES = {
     role: 'evaluator',
     company: 'INP-ENSEEIHT'
   },
-  'n7': {
-    id: 'student_n7',
-    code: 'n7',
-    label: 'Accès Standard N7',
-    role: 'student',
-    company: 'INP-ENSEEIHT'
-  },
   'cam2026': {
     id: 'evaluator_cam',
     code: 'cam2026',

@@ -26,11 +26,10 @@
           "i18nDesc": "mobility.d1_desc"
         }
       ],
-      "site_password": "n7",
+      "site_password": "N7cam2026/l",
       "passwords": {
         "TtHhygQB": "Recruiter / Employer",
         "N7cam2026/l": "CAM Evaluator S5",
-        "n7": "N7 Student / Standard",
         "cam2026": "CAM General"
       },
       "email_inp": "louis.ghiglione@etu.toulouse-inp.fr",
@@ -1227,11 +1226,10 @@
           "i18nDesc": "mobility.d1_desc"
         }
       ],
-      "site_password": "n7",
+      "site_password": "N7cam2026/l",
       "passwords": {
         "TtHhygQB": "Recruteur Entreprise Ciblée",
         "N7cam2026/l": "Évaluateur CAM FISA S5",
-        "n7": "Accès N7 Standard",
         "cam2026": "Accès CAM Général"
       },
       "email_inp": "louis.ghiglione@etu.toulouse-inp.fr",
