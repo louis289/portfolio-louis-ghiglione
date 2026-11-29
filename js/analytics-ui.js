@@ -148,6 +148,27 @@ function handleGenerateReport() {
     `;
   });
 
+  // Render project view duration bars
+  let projectBarsHtml = '';
+  if (report.projectEntries && report.projectEntries.length > 0) {
+    const maxProjSecs = Math.max(...report.projectEntries.map(p => p[1])) || 1;
+    report.projectEntries.forEach(([projTitle, secs]) => {
+      const pct = Math.round((secs / maxProjSecs) * 100);
+      const minDisplay = secs >= 60 ? `${Math.floor(secs / 60)}m ${secs % 60}s` : `${secs}s`;
+      projectBarsHtml += `
+        <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 0.75rem;">
+          <span style="flex: 0 0 240px; font-weight: 500; font-size: 0.88rem; color: #f0f4ff; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;" title="${projTitle}">${projTitle}</span>
+          <div style="flex: 1; height: 12px; background: rgba(255,255,255,0.06); border-radius: 6px; overflow: hidden;">
+            <div style="height: 100%; width: ${pct}%; background: linear-gradient(90deg, #10b981, #00d4ff); border-radius: 6px;"></div>
+          </div>
+          <span style="flex: 0 0 65px; text-align: right; font-weight: 600; color: #34d399; font-size: 0.88rem;">${minDisplay}</span>
+        </div>
+      `;
+    });
+  } else {
+    projectBarsHtml = '<p style="color: var(--color-muted); font-size: 0.9rem;">Aucun temps spécifique enregistré sur les projets lors de cette session.</p>';
+  }
+
   // Render top cards inspected
   let topCardsHtml = report.topCards.length > 0 
     ? report.topCards.map(([cardTitle, count]) => `<span class="badge" style="margin-right: 0.5rem; margin-bottom: 0.5rem;">${cardTitle} (${count}x)</span>`).join('')
@@ -185,6 +206,13 @@ function handleGenerateReport() {
         </div>
       </div>
 
+      <div style="margin-top: 1rem; margin-bottom: 1.5rem; background: rgba(0, 0, 0, 0.25); padding: 1.25rem; border-radius: 8px; border: 1px solid rgba(255, 255, 255, 0.08);">
+        <h4 style="color: #fff; margin-bottom: 1rem; font-size: 0.95rem; display: flex; align-items: center; gap: 0.5rem;">
+          ⏱️ Temps de vue par projet (sur cette visite) :
+        </h4>
+        ${projectBarsHtml}
+      </div>
+
       <div class="reco-box">
         <div class="reco-title">Conseils & Stratégie pour votre Entretien :</div>
         <ul class="reco-list">
@@ -202,7 +230,8 @@ function handleGenerateReport() {
   container.style.display = 'block';
 
   document.getElementById('btn-copy-report')?.addEventListener('click', () => {
-    const textToCopy = `RAPPORT D'ENTRETIEN — ${report.user?.label}\nDate: ${dateStr}\nDurée: ${report.totalTimeMin} min\nIntérêt: ${report.interestLevel}\nOnglet principal: ${report.primaryTab} (${report.primaryTabTime}s)\nCV Téléchargé: ${report.cvDownloaded ? 'Oui' : 'Non'}\n\nRecommandations pour l'entretien:\n${report.recommendations.map(r => '- ' + r.replace(/\*\*/g, '')).join('\n')}`;
+    const projSummary = (report.projectEntries || []).map(([t, s]) => `- ${t}: ${s}s`).join('\n');
+    const textToCopy = `RAPPORT D'ENTRETIEN — ${report.user?.label}\nDate: ${dateStr}\nDurée: ${report.totalTimeMin} min\nIntérêt: ${report.interestLevel}\nOnglet principal: ${report.primaryTab} (${report.primaryTabTime}s)\nCV Téléchargé: ${report.cvDownloaded ? 'Oui' : 'Non'}\n\nTemps de vue par projet:\n${projSummary || '- Aucun projet spécifique'}\n\nRecommandations pour l'entretien:\n${report.recommendations.map(r => '- ' + r.replace(/\*\*/g, '')).join('\n')}`;
     navigator.clipboard.writeText(textToCopy);
     alert('Rapport copié dans le presse-papier !');
   });

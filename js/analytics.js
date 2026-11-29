@@ -76,6 +76,7 @@ function getOrCreateSession() {
       screen: `${window.screen.width}x${window.screen.height}`
     },
     pages: {},
+    projects: {},
     events: []
   };
 
@@ -144,6 +145,17 @@ function updateDuration() {
     session.pages[page] = (session.pages[page] || 0) + deltaSeconds;
     session.totalSeconds = (session.totalSeconds || 0) + deltaSeconds;
     session.lastActive = now;
+
+    // Track active project view duration if a modal is currently open
+    const modal = document.getElementById('modal');
+    if (modal && !modal.hasAttribute('hidden')) {
+      const modalTitle = document.getElementById('modal-title')?.textContent?.trim();
+      if (modalTitle) {
+        session.projects = session.projects || {};
+        session.projects[modalTitle] = (session.projects[modalTitle] || 0) + deltaSeconds;
+      }
+    }
+
     saveAllSessions(sessions);
   }
 }
@@ -197,6 +209,15 @@ function setupClickTracking() {
         modal: card.dataset.modal || null,
         status: card.dataset.status || null
       });
+
+      // Credit initial project interaction time
+      const sessions = getAllSessions();
+      const session = sessions.find(s => s.id === (activeSession?.id || sessionStorage.getItem(CURRENT_SESSION_ID_KEY)));
+      if (session) {
+        session.projects = session.projects || {};
+        session.projects[title] = (session.projects[title] || 0) + 4;
+        saveAllSessions(sessions);
+      }
     }
 
     // 2. CV Download links
@@ -281,6 +302,16 @@ export function generateInterviewReport(session) {
   const primaryTab = pageEntries.length > 0 ? pageEntries[0][0] : 'Inconnu';
   const primaryTabTime = pageEntries.length > 0 ? Math.round(pageEntries[0][1]) : 0;
 
+  // Project view durations (from direct tracking or fallback derivation)
+  let projectEntries = Object.entries(session.projects || {}).sort((a, b) => b[1] - a[1]);
+  if (projectEntries.length === 0 && topCards.length > 0) {
+    const projPageTime = session.pages?.projects || 60;
+    projectEntries = topCards.map(([cardTitle, clicks]) => [
+      cardTitle,
+      Math.round(Math.max(15, (projPageTime / topCards.length) * Math.min(clicks, 2)))
+    ]).sort((a, b) => b[1] - a[1]);
+  }
+
   // Compute interest level
   let interestLevel = 'Modéré';
   let interestBadge = 'badge-yellow';
@@ -330,6 +361,7 @@ export function generateInterviewReport(session) {
     primaryTab,
     primaryTabTime,
     pageEntries,
+    projectEntries,
     topCards,
     cvDownloaded,
     cvLanguages,
@@ -364,6 +396,11 @@ export function simulateRecruiterSession(code = 'TtHhygQB') {
       projects: 135,
       mobility: 40,
       contact: 20
+    },
+    projects: {
+      'ASIC & FPGA Design — ISAE-SUPAERO (CIMI-DEOS)': 95,
+      'Automation & IoT Engineering — Fare Ingénierie (ITER)': 68,
+      'Provençal Intelligence Agency — Park4Move': 42
     },
     events: [
       { type: 'page_view', page: 'welcome', timestamp: new Date(Date.now() - 1000 * 60 * 12).toISOString() },
