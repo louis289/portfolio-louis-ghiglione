@@ -1,6 +1,6 @@
 {
   "_comment": "Portfolio Settings Configuration. Modify this file non-destructively to customize allowed themes, effects, languages, and first-connection onboarding.",
-  "firstVisitOnboarding": true,
+  "firstVisitOnboarding": false,
   "forcedLanguage": "en",
   "allowedLanguages": [
     "en"
@@ -24,6 +24,6 @@
     ]
   },
   "showPdfDownload": false,
-  "showAnalyticsLink": true,
+  "showAnalyticsLink": false,
   "showSecurityLock": true
 }
