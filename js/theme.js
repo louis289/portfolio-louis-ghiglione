@@ -34,22 +34,10 @@ export function initTheme() {
   else if (storedTheme) {
     setTheme(storedTheme);
   } 
-  // 3. Then System Preference
-  else if (prefersLight.matches) {
-    setTheme('light-default');
-  } 
-  // Default is dark
+  // 3. Default is strictly Dark (dark-default)
   else {
     setTheme('dark-default');
   }
-
-  // Listen to system changes
-  prefersLight.addEventListener('change', (e) => {
-    // Only auto-switch if user hasn't explicitly set a preference via URL
-    if (!urlParams.get('theme')) {
-        setTheme(e.matches ? 'light-default' : 'dark-default');
-    }
-  });
 
   // Handle theme change requests from settings modal
   window.addEventListener('request-theme', (e) => {
