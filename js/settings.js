@@ -117,59 +117,63 @@ async function applySettingsConfiguration() {
     console.warn('[settings] Could not fetch settings-config.json, using defaults.', err);
   }
 
-  // 1. Filter Dark Themes (only configured themes, e.g. the 3 with "dark" in the name)
-  const themeSelector = document.getElementById('theme-selector');
-  if (themeSelector && config.allowedThemes) {
-    if (config.allowedThemes.dark) {
-      const darkGroup = themeSelector.querySelector('optgroup[label*="Dark"]');
-      if (darkGroup) {
-        Array.from(darkGroup.options).forEach(opt => {
-          if (!config.allowedThemes.dark.includes(opt.value)) {
-            opt.remove();
-          }
-        });
+  try {
+    // 1. Filter Dark Themes (only configured themes, e.g. the 3 with "dark" in the name)
+    const themeSelector = document.getElementById('theme-selector');
+    if (themeSelector && config.allowedThemes) {
+      if (config.allowedThemes.dark) {
+        const darkGroup = themeSelector.querySelector('optgroup[label*="Dark"]');
+        if (darkGroup) {
+          Array.from(darkGroup.querySelectorAll('option')).forEach(opt => {
+            if (!config.allowedThemes.dark.includes(opt.value)) {
+              opt.remove();
+            }
+          });
+        }
+      }
+      // Filter Light Themes (only configured themes, e.g. 1st, 2nd, 3rd, 4th and 6th)
+      if (config.allowedThemes.light) {
+        const lightGroup = themeSelector.querySelector('optgroup[label*="Light"]');
+        if (lightGroup) {
+          Array.from(lightGroup.querySelectorAll('option')).forEach(opt => {
+            if (!config.allowedThemes.light.includes(opt.value)) {
+              opt.remove();
+            }
+          });
+        }
       }
     }
-    // Filter Light Themes (only configured themes, e.g. 1st, 2nd, 3rd, 4th and 6th)
-    if (config.allowedThemes.light) {
-      const lightGroup = themeSelector.querySelector('optgroup[label*="Light"]');
-      if (lightGroup) {
-        Array.from(lightGroup.options).forEach(opt => {
-          if (!config.allowedThemes.light.includes(opt.value)) {
-            opt.remove();
-          }
-        });
+
+    // 2. Filter Background FX (e.g. only "clean" / none and "electric")
+    const fxSelector = document.getElementById('fx-selector');
+    if (fxSelector && config.allowedFx) {
+      Array.from(fxSelector.querySelectorAll('option')).forEach(opt => {
+        if (!config.allowedFx.includes(opt.value)) {
+          opt.remove();
+        }
+      });
+    }
+
+    // 3. Languages: hide disallowed languages (e.g. French if English is strictly forced)
+    const frBtn = document.getElementById('set-lang-fr');
+    if (frBtn) {
+      if (config.allowedLanguages && !config.allowedLanguages.includes('fr')) {
+        frBtn.style.display = 'none';
+      } else {
+        frBtn.style.display = '';
       }
     }
-  }
 
-  // 2. Filter Background FX (e.g. only "clean" / none and "electric")
-  const fxSelector = document.getElementById('fx-selector');
-  if (fxSelector && config.allowedFx) {
-    Array.from(fxSelector.options).forEach(opt => {
-      if (!config.allowedFx.includes(opt.value)) {
-        opt.remove();
+    // 4. Download PDF option
+    const downloadBtn = document.getElementById('btn-download-pdf');
+    if (downloadBtn) {
+      const downloadGroup = downloadBtn.closest('.settings-group');
+      if (downloadGroup) {
+        downloadGroup.style.display = config.showPdfDownload ? '' : 'none';
       }
-    });
-  }
-
-  // 3. Languages: hide disallowed languages (e.g. French if English is strictly forced)
-  const frBtn = document.getElementById('set-lang-fr');
-  if (frBtn) {
-    if (config.allowedLanguages && !config.allowedLanguages.includes('fr')) {
-      frBtn.style.display = 'none';
-    } else {
-      frBtn.style.display = '';
     }
-  }
-
-  // 4. Download PDF option
-  const downloadBtn = document.getElementById('btn-download-pdf');
-  if (downloadBtn) {
-    const downloadGroup = downloadBtn.closest('.settings-group');
-    if (downloadGroup) {
-      downloadGroup.style.display = config.showPdfDownload ? '' : 'none';
-    }
+  } catch (domErr) {
+    console.error('[settings] Error filtering settings options:', domErr);
   }
 
   // 5. First-connection onboarding prompt
