@@ -43,6 +43,8 @@ export function applyA11yLuminanceContrast() {
     '.about-card',
     '.uvp-card',
     '.pitch-card',
+    '.contact-card',
+    '.contact-card__link',
     '.page-header',
     '.section-header',
     '.career-item',
@@ -63,6 +65,13 @@ export function applyA11yLuminanceContrast() {
     el.style.setProperty('--card-title-color', chosenTextColor);
     el.style.setProperty('--card-muted-color', chosenTextColor);
     el.style.setProperty('color', chosenTextColor);
+
+    // Enforce high-contrast card border contour on contact-card in accessibility mode
+    if (el.classList.contains('contact-card')) {
+      el.style.borderColor = chosenTextColor === '#000000' ? '#000000' : '#ffffff';
+      el.style.borderWidth = '2px';
+      el.style.borderStyle = 'solid';
+    }
 
     // Apply directly to text nodes inside this surface
     const textChildren = el.querySelectorAll('h1, h2, h3, h4, p, span, li, a, strong, em, button');
@@ -110,6 +119,9 @@ export function removeA11yLuminanceContrast() {
     el.style.removeProperty('--card-title-color');
     el.style.removeProperty('--card-muted-color');
     el.style.removeProperty('color');
+    el.style.removeProperty('border-color');
+    el.style.removeProperty('border-width');
+    el.style.removeProperty('border-style');
     el.removeAttribute('data-a11y-lum');
     el.removeAttribute('data-a11y-text');
 
