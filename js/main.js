@@ -64,7 +64,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   await initNav();
   
   // 1.6 Init settings modal UI and contact long-press export (after nav is loaded)
-  initSettingsUI();
+  await initSettingsUI();
   initContactExport();
   initPdfGenerator();
 

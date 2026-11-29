@@ -43,6 +43,12 @@
 <div class="settings-backdrop" id="settings-modal" aria-hidden="true">
   <div class="settings-content" role="dialog" aria-modal="true" aria-label="Settings">
     <button class="settings-close" id="settings-close" aria-label="Close settings">&times;</button>
+    
+    <div id="settings-onboarding-banner" style="display:none; margin-bottom: 1.25rem; padding: 0.85rem 1.1rem; border-radius: 8px; background: rgba(0, 212, 255, 0.08); border: 1px solid rgba(0, 212, 255, 0.3); text-align: left;">
+      <div style="font-weight: 700; font-size: 1rem; color: var(--color-accent2); margin-bottom: 0.25rem;" data-i18n="settings.onboarding_title">Welcome to my Portfolio!</div>
+      <div style="font-size: 0.85rem; color: var(--color-muted); line-height: 1.4;" data-i18n="settings.onboarding_subtitle">Customize your display settings (Theme, Background FX, Accessibility) to personalize your visit.</div>
+    </div>
+
     <h2 data-i18n="settings.title">Settings</h2>
     
     <div class="settings-group">
@@ -115,6 +121,10 @@
     <div class="settings-group">
       <h3 data-i18n="settings.security">Security</h3>
       <button class="settings-btn" id="btn-lock-site" style="border-color: rgba(255, 80, 80, 0.4); color: #ff8080;" data-i18n="settings.lock_btn">Lock Portfolio</button>
+    </div>
+
+    <div class="settings-group" style="margin-top: 1.5rem; text-align: center;">
+      <button class="settings-btn" id="settings-save-btn" style="width: 100%; background: var(--color-accent); color: #ffffff; border: none; font-weight: 600; padding: 0.75rem 1.5rem; border-radius: 6px; cursor: pointer;" data-i18n="settings.apply_close">Save & Continue</button>
     </div>
   </div>
 </div>

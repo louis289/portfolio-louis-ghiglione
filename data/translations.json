@@ -881,6 +881,9 @@
     },
     "settings": {
       "title": "Settings",
+      "onboarding_title": "Welcome to my Portfolio!",
+      "onboarding_subtitle": "Customize your display settings (Theme, Background FX, Accessibility) to personalize your visit.",
+      "apply_close": "Save & Continue",
       "theme": "Theme",
       "theme_dark": "Dark",
       "theme_light": "Light",
@@ -2081,6 +2084,9 @@
     },
     "settings": {
       "title": "Paramètres",
+      "onboarding_title": "Bienvenue sur mon Portfolio !",
+      "onboarding_subtitle": "Personnalisez vos préférences d'affichage (Thème, Effets, Accessibilité) pour démarrer votre visite.",
+      "apply_close": "Enregistrer & Continuer",
       "theme": "Thème",
       "theme_dark": "Sombre",
       "theme_light": "Clair",

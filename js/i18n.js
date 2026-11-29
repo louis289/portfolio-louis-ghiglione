@@ -130,13 +130,29 @@ export async function initI18n(defaultLang = 'en', translationsPath = './data/tr
     return null;
   }
 
+  // Check if forced or restricted by settings-config.json
+  let forcedLang = null;
+  let allowedLanguages = null;
+  try {
+    const cfgRes = await fetch('./data/settings-config.json');
+    if (cfgRes.ok) {
+      const cfg = await cfgRes.json();
+      if (cfg.forcedLanguage) forcedLang = cfg.forcedLanguage;
+      if (cfg.allowedLanguages) allowedLanguages = cfg.allowedLanguages;
+    }
+  } catch (e) {
+    // Graceful fallback
+  }
+
   const urlLang = getUrlParam('lang');
   const savedLang = localStorage.getItem(STORAGE_KEY);
   let lang = defaultLang;
 
-  if (urlLang && (urlLang in translations)) {
+  if (forcedLang && (forcedLang in translations)) {
+    lang = forcedLang;
+  } else if (urlLang && (urlLang in translations) && (!allowedLanguages || allowedLanguages.includes(urlLang))) {
     lang = urlLang;
-  } else if (savedLang && (savedLang in translations)) {
+  } else if (savedLang && (savedLang in translations) && (!allowedLanguages || allowedLanguages.includes(savedLang))) {
     lang = savedLang;
   }
   
@@ -144,8 +160,17 @@ export async function initI18n(defaultLang = 'en', translationsPath = './data/tr
   
   // Listen for language changes from settings modal
   window.addEventListener('request-lang', (e) => {
-    if (e.detail in translations) {
-      applyLang(e.detail);
+    const targetLang = e.detail;
+    if (forcedLang && targetLang !== forcedLang) {
+      console.warn(`[i18n] Language switch to "${targetLang}" blocked by forcedLanguage="${forcedLang}"`);
+      return;
+    }
+    if (allowedLanguages && !allowedLanguages.includes(targetLang)) {
+      console.warn(`[i18n] Language switch to "${targetLang}" blocked by allowedLanguages configuration`);
+      return;
+    }
+    if (targetLang in translations) {
+      applyLang(targetLang);
     }
   });
   
