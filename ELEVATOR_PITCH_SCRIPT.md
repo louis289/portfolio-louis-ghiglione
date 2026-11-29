@@ -26,6 +26,7 @@
 • Projet Park4Move : stationnement PMR connecté (prix européen Service Learning, Bucarest)
 • Scout depuis mes 10 ans, Chef depuis mes 17 ans (EDLN, 1 an Chef EEDF, BuLa 2026 en Allemagne pour des 11-17 ans, Roverway 2024 en Norvège)
 • Candidat AE ENSEEIHT sur la liste 7xappeal (Direction Artistique & BDA) + membre de 7Robot et N7 Racing Team + escalade de bloc
+• Pratique régulière de jeux de société & JDR à l'année au Club du Cartel (stratégie, coopération, adaptation aux imprévus)
 
 [1:25 - 2:40] FUTURE (Mon projet pro, mobilité & réseau)
 • Métier visé : Ingénieur Conception FPGA Spatial (ex: Thales Alenia Space, Toulouse)
@@ -63,7 +64,7 @@ I chose the apprenticeship track early because I wanted hands-on engineering exp
 
 I also co-founded Park4Move, an IoT connected parking solution for disabled drivers. We won the Aix-Marseille Service Learning award and presented our project at a European conference in Bucharest. 
 
-Outside engineering, I have been a Scout since I was ten, and a Scout leader — a Chef — since I was seventeen with the EDLN and EEDF, leading youth camps like the Bundeslager in Germany where I brought an 11 to 17 youth unit in summer 2026, and Roverway 2024 in Norway. At ENSEEIHT, I am also an active candidate on the 7xappeal student list for the AE student union, involved in artistic direction and the Bureau des Arts, an active member of 7Robot and N7 Racing Team, and I practice bouldering regularly."
+Outside engineering, I have been a Scout since I was ten, and a Scout leader — a Chef — since I was seventeen with the EDLN and EEDF, leading youth camps like the Bundeslager in Germany where I brought an 11 to 17 youth unit in summer 2026, and Roverway 2024 in Norway. At ENSEEIHT, I am also an active candidate on the 7xappeal student list for the AE student union, involved in artistic direction and the Bureau des Arts, an active member of 7Robot and N7 Racing Team, and I practice bouldering as well as tabletop role-playing and strategy board games regularly at the campus Cartel club."
 
 ### [1:25 – 2:35] FUTURE: Target Job, International Mobility & Interviews
 

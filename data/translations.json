@@ -676,6 +676,33 @@
             "ISAE-SUPAERO"
           ],
           "id": "pass_4"
+        },
+        {
+          "id": "pass_5",
+          "status": "ongoing",
+          "title": "Board Games & Tabletop RPGs (TTRPG)",
+          "desc": "Year-round role-playing games and regular modern board gaming at the Cartel Club — strategy, collective thinking, cooperation, and adaptability to unexpected events.",
+          "tags": [
+            "Board Games",
+            "Tabletop RPG",
+            "Cartel Club",
+            "Strategy",
+            "Cooperation",
+            "Adaptability"
+          ],
+          "article": {
+            "title": "Board Games & Tabletop RPGs — Strategy, Collective Thinking & Team Adaptability",
+            "tag": "Passion & Tactical Mindset",
+            "body": "<p>An avid enthusiast of <strong>modern board games</strong> and <strong>tabletop role-playing games (TTRPG)</strong>, I play role-playing campaigns year-round and regularly participate in strategy board gaming sessions. I am an active member of the <strong>Club du Cartel</strong>, the campus gaming and tabletop role-playing club.</p>\n<h4>Key dimensions and skills cultivated through gaming:</h4>\n<ul>\n  <li><strong>Deep Strategy & Critical Thinking:</strong> Analyzing rule frameworks, tactical optimization, scarce resource management, and multi-turn forward planning within complex systemic environments.</li>\n  <li><strong>Cooperation & Team Synergy:</strong> Both in cooperative board games and TTRPG campaigns, team success hinges on active communication, role complementarity, negotiation, and empathetic listening.</li>\n  <li><strong>Adaptability & Handling the Unexpected:</strong> Whether facing unfavorable dice rolls, sudden narrative twists, or unpredictable rule events, gaming trains decision-making under uncertainty, quickly pivoting to contingency plans with composure.</li>\n</ul>\n<p>To me, board gaming and tabletop RPGs are an exceptional playground for engineering challenges: building robust plans, collaborating across diverse minds, and adapting with agility when facing unexpected friction.</p>",
+            "tags": [
+              "Board Games",
+              "Tabletop RPG",
+              "Cartel Club",
+              "Strategy",
+              "Cooperation",
+              "Adaptability"
+            ]
+          }
         }
       ]
     },
@@ -1162,6 +1189,14 @@
         "category": "International Scouting Event",
         "description": "European scout & guide gathering hosted in Norway in 2024 bringing together thousands of young adults from across Europe for two weeks of international teamwork and wilderness expeditions.",
         "link": "https://www.instagram.com/p/C5WH8b7q4Gt/"
+      },
+      "Board Games": {
+        "category": "Hobby & Strategy",
+        "description": "Regular tabletop strategy and cooperative modern board gaming at the Cartel Club: forward planning, tactical thinking and crisis management."
+      },
+      "Tabletop RPG": {
+        "category": "Creativity & Teamwork",
+        "description": "Year-round tabletop role-playing campaigns: collaborative storytelling, collective problem solving and agile adaptation under uncertainty."
       }
     }
   },
@@ -1842,6 +1877,33 @@
             "ISAE-SUPAERO"
           ],
           "id": "pass_4"
+        },
+        {
+          "id": "pass_5",
+          "status": "ongoing",
+          "title": "Jeux de Société & Jeux de Rôle (JDR)",
+          "desc": "Pratique régulière de jeux de société modernes et de jeux de rôle à l'année au Club du Cartel — stratégie, réflexion collective, coopération et adaptation face aux imprévus.",
+          "tags": [
+            "Jeux de Société",
+            "Jeux de Rôle",
+            "Club du Cartel",
+            "Stratégie",
+            "Coopération",
+            "Adaptabilité"
+          ],
+          "article": {
+            "title": "Jeux de Société & Jeux de Rôle — Réflexion, Stratégie & Coopération",
+            "tag": "Passion & Esprit Tactique",
+            "body": "<p>Passionné par les <strong>jeux de société modernes</strong> et les <strong>jeux de rôle sur table (JDR)</strong>, je pratique le jeu de rôle à l'année et participe très régulièrement à des sessions de jeux de plateau et de stratégie. Je suis membre actif du <strong>Club du Cartel</strong>, le club dédié aux jeux de société et de rôle à l'école.</p>\n<h4>Ce que cette pratique m'apporte au quotidien :</h4>\n<ul>\n  <li><strong>Stratégie & réflexion approfondie :</strong> Analyse des systèmes de règles, optimisation tactique, gestion de ressources limitées et planification à plusieurs coups d'avance dans des environnements complexes.</li>\n  <li><strong>Coopération & dynamique d'équipe :</strong> Dans les jeux coopératifs comme en jeu de rôle, la réussite repose sur la communication active, la complémentarité des rôles, la négociation et l'écoute mutuelle.</li>\n  <li><strong>Adaptation aux imprévus & gestion de l'aléa :</strong> Qu'il s'agisse d'un jet de dé défavorable, d'un événement aléatoire ou d'un revirement de situation, le jeu enseigne à garder la tête froide, reformuler rapidement un plan B et transformer une contrainte imprévue en opportunité.</li>\n</ul>\n<p>Pour moi, l'univers du jeu de société et du jeu de rôle est un formidable terrain d'entraînement aux défis d'ingénierie : concevoir une stratégie robuste, collaborer efficacement en équipe et savoir réagir avec agilité et calme face à l'inconnu.</p>",
+            "tags": [
+              "Jeux de Société",
+              "Jeux de Rôle",
+              "Club du Cartel",
+              "Stratégie",
+              "Coopération",
+              "Adaptabilité"
+            ]
+          }
         }
       ]
     },
@@ -2323,6 +2385,14 @@
         "category": "Rassemblement Européen",
         "description": "Rassemblement scout européen organisé en Norvège en 2024, réunissant des participants de toute l'Europe pour deux semaines d'itinérance et de projets interculturels.",
         "link": "https://www.instagram.com/p/C5WH8b7q4Gt/"
+      },
+      "Jeux de Société": {
+        "category": "Loisir & Stratégie",
+        "description": "Pratique régulière de jeux de société modernes de stratégie et de coopération au Club du Cartel : réflexion, planification et gestion de l'aléa."
+      },
+      "Jeux de Rôle": {
+        "category": "Créativité & Coopération",
+        "description": "Campagnes de jeux de rôle sur table (JDR) à l'année : narration partagée, travail d'équipe et improvisation face aux imprévus."
       }
     }
   },
@@ -2568,6 +2638,14 @@
       "article_img": "./images/logo_n7.png",
       "gallery": [
         "./images/logo_n7.png"
+      ]
+    },
+    "pass_5": {
+      "image": "./images/passion_boardgames.jpg",
+      "article_img": "./images/passion_boardgames.jpg",
+      "gallery": [
+        "./images/passion_boardgames.jpg",
+        "./images/passion_boardgames_2.jpg"
       ]
     }
   }
