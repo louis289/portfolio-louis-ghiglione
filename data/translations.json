@@ -622,23 +622,29 @@
         },
         {
           "title": "Scouting",
-          "desc": "Scout Leader for over 10 years — leading teams, designing educational projects, Roverway 2024 in Norway.",
+          "desc": "Scout Leader (EDLN, EEDF) — 10+ years of active scouting, youth mentorship (BuLa 2026 in Germany leading 11-17 year olds, Roverway 2024 in Norway).",
           "article": {
             "title": "Scouting — Chef Scout",
             "tag": "Passion & Leadership",
-            "body": "<p>I am a member of the <strong>CGEF (Corps des Guides et Scouts d'Europe — Fédération du Scoutisme Européen)</strong> — a European scouting federation. I joined as a <em>Scout</em> at age 10 and became a <em>Scout leader (Chef)</em> at age 17, and have been volunteering as a leader (Chef) ever since. CGEF is part of the FSE (Fédération du Scoutisme Européen), which is a member of the WOSM (World Organization of the Scout Movement).</p><p>I have been involved in scouting for over <strong>10 years</strong>, progressing from scout to <strong>Chef Scout (Scout Leader)</strong>. In this role, I design and lead educational programmes for young people: outdoor projects, citizenship activities, and team challenges.</p><p>The highlight was my <strong>autonomous participation in Roverway 2024</strong> — the European scout gathering held in Norway — where I collaborated with scouts from across the continent over two weeks of travel and shared projects.</p><p>Scouting has been my primary school of leadership: making decisions with incomplete information, motivating a group, and creating conditions where each person can grow independently.</p>",
+            "body": "<p>I am a member of the <strong>EDLN (Éclaireuses et Éclaireurs de la Nature)</strong>. I joined scouting at the age of <strong>10</strong> as a youth, and became a <strong>Scout Leader (Chef) at age 17</strong>. I have been volunteering as a leader ever since.</p>\n<p>I also served for <strong>one year as a Scout Leader with the EEDF (Éclaireuses et Éclaireurs de France)</strong>. Over more than 10 years in the movement, my role has centered on designing and leading experiential educational programs for youth: wilderness projects, outdoor activities, citizenship values, and collaborative team challenges.</p>\n<p>Key international leadership milestones include:</p>\n<ul>\n  <li><strong>Bundeslager (BuLa in Germany — Summer 2026):</strong> Scout Leader directing and mentoring an international camp unit of youth aged 11 to 17, managing campcraft, safety, and intercultural cooperation.</li>\n  <li><strong>Roverway 2024 (Norway — Summer 2024):</strong> Autonomous participation in the European rover gathering, trekking and collaborating with scouts from across Europe over two weeks of expedition across Norwegian fjords.</li>\n</ul>\n<p>Scouting has been my premier leadership school: making grounded decisions with incomplete information, inspiring and uniting a team, and establishing the trust and conditions for young people to grow independently.</p>",
             "tags": [
               "Scouting",
-              "Chef Scout",
-              "Leadership",
-              "Roverway 2024"
+              "EDLN",
+              "EEDF",
+              "Scout Leader",
+              "BuLa 2026",
+              "Roverway 2024",
+              "Leadership"
             ]
           },
           "tags": [
             "Scouting",
-            "Chef Scout",
-            "Leadership",
-            "Roverway 2024"
+            "EDLN",
+            "EEDF",
+            "Scout Leader",
+            "BuLa 2026",
+            "Roverway 2024",
+            "Leadership"
           ],
           "id": "pass_3"
         },
@@ -648,7 +654,7 @@
           "article": {
             "title": "Space & Aeronautics",
             "tag": "Passion",
-            "body": "<p>My interest in space and aeronautics goes back to obtaining my <strong>BIA (Brevet d'Initiation Aéronautique)</strong> — the French aeronautics initiation diploma, covering flight mechanics, navigation, and aerospace engineering fundamentals.</p>\n<p>Starting <strong>next semester</strong>, I will be joining <strong>Tolosat</strong> — the student CubeSat project run jointly by N7 (ENSEEIHT) and ISAE-SUPAERO. Tolosat aims to design, build, and launch a 1U CubeSat, giving students hands-on mission experience from system design to orbital operations. My microelectronics background (CMOS image sensor readout chains, FPGA integration) is directly relevant to the payload electronics subsystem.</p>\n<p>I follow closely the ESA <strong>Sentinel-2</strong> Earth observation mission (Copernicus Programme) — a family of optical imaging satellites delivering free, open-access multispectral imagery of our planet. As a future space-systems engineer, understanding end-to-end satellite data chains — from pixel-level detector physics to ground segment processing — is fundamental to my professional outlook.</p>\n<p>I also follow the clubs <strong>N7 Racing Team</strong> and <strong>7Robot</strong> at N7 — student clubs competing in national engineering challenges — and I am considering joining one next year.</p>",
+            "body": "<p>My interest in space and aeronautics goes back to obtaining my <strong>BIA (Brevet d'Initiation Aéronautique)</strong> — the French aeronautics initiation diploma, covering flight mechanics, navigation, and aerospace engineering fundamentals.</p>\n<p>Starting <strong>next semester</strong>, I will be joining <strong>Tolosat</strong> — the student CubeSat project run jointly by N7 (ENSEEIHT) and ISAE-SUPAERO. Tolosat aims to design, build, and launch a 1U CubeSat, giving students hands-on mission experience from system design to orbital operations. My microelectronics background (CMOS image sensor readout chains, FPGA integration, VHDL control) is directly relevant to the payload electronics subsystem.</p>",
             "links": [
               {
                 "label": "Tolosat website",
@@ -656,13 +662,11 @@
               }
             ],
             "tags": [
+              "BIA",
+              "Aeronautics",
               "Space",
               "Tolosat",
-              "BIA",
-              "ISAE-SUPAERO",
-              "ESA",
-              "CubeSat",
-              "Sentinel-2"
+              "CubeSat"
             ]
           },
           "tags": [
@@ -681,18 +685,20 @@
       "desc": "Volunteer work, associations, and community involvement.",
       "items": [
         {
-          "title": "Scouting — Scout Leader (Toulouse)",
-          "desc": "Lifelong scout (since age 10) and Scout Leader. Currently leading the 14-17 age group in Toulouse. Led multiple camps across Europe.",
+          "title": "Scouting — Scout Leader EDLN & EEDF (Toulouse)",
+          "desc": "Scout Leader at EDLN and former EEDF Leader — youth mentorship at Bundeslager 2026 in Germany (11-17 unit) and Roverway 2024 in Norway.",
           "article": {
-            "title": "Scouting — A Lifelong Commitment",
+            "title": "Scouting — Scout Leader EDLN & EEDF (Toulouse)",
             "tag": "Civic Engagement",
-            "body": "<p>I have been involved in European scouting since the age of <strong>10</strong> as a youth, and took on leadership responsibilities as a <strong>Scout Leader (Chef) at age 17</strong> within the <strong>CGEF (Corps des Guides et Scouts d'Europe — Fédération du Scoutisme Européen)</strong>.</p>\n<p>Over the years, I have progressed from patrol member to patrol leader, and now unit leader, organizing year-round activities and wilderness camps in France and across Europe. Key international milestones include:</p>\n<ul>\n  <li><strong>Roverway 2024 (Norway):</strong> Leading an international rover crew through Norwegian fjords and mountains alongside 5,000 European scouts.</li>\n  <li><strong>Bundeslager (Germany):</strong> International summer camp in Germany, fostering intercultural exchange and collaborative campcraft.</li>\n  <li><strong>Civic & Community Service:</strong> Winter shelter outreach, community food drives, environmental trail restoration, and teaching leadership and first-aid to youth.</li>\n</ul>\n<p>Scouting has forged my sense of autonomy, crisis management, pedagogical patience, and commitment to the common good.</p>",
+            "body": "<p>I have been involved in scouting since the age of <strong>10</strong> as a youth, and took on leadership responsibilities as a <strong>Scout Leader (Chef) at age 17</strong> within the <strong>EDLN (Éclaireuses et Éclaireurs de la Nature)</strong>. I also served for one year as a Scout Leader with the <strong>EEDF (Éclaireuses et Éclaireurs de France)</strong>.</p>\n<p>Over the years, I progressed from scout to patrol leader, then to unit leader, organizing year-round activities and wilderness camps in France and abroad. Key international milestones include:</p>\n<ul>\n  <li><strong>Bundeslager (BuLa in Germany — Summer 2026):</strong> Scout Leader directing a unit of youth aged 11 to 17 during the major scout gathering in Germany, overseeing youth education, camp logistics, and safety.</li>\n  <li><strong>Roverway 2024 (Norway — Summer 2024):</strong> Autonomous backcountry expedition through Norwegian fjords with an international crew alongside 5,000 European scouts.</li>\n  <li><strong>Civic & Community Service:</strong> Winter outreach, conservation projects, trail restoration, and teaching leadership and first-aid to youth.</li>\n</ul>\n<p>This volunteer leadership has forged my autonomy, crisis management, pedagogical patience, and dedication to the common good.</p>",
             "tags": [
               "Scouting",
-              "Chef Scout",
-              "Leadership",
               "EDLN",
-              "Roverway 2024"
+              "EEDF",
+              "Scout Leader",
+              "BuLa 2026",
+              "Roverway 2024",
+              "Leadership"
             ],
             "links": [
               {
@@ -715,10 +721,12 @@
           },
           "tags": [
             "Scouting",
-            "Chef Scout",
-            "Leadership",
             "EDLN",
-            "Roverway 2024"
+            "EEDF",
+            "Scout Leader",
+            "BuLa 2026",
+            "Roverway 2024",
+            "Leadership"
           ],
           "id": "civ_0",
           "status": "ongoing"
@@ -729,7 +737,7 @@
           "article": {
             "title": "Vice-President, Student Union — IUT Salon",
             "tag": "Civic Engagement",
-            "body": "<p>I served as <strong>Vice-President of the BDE</strong> (Bureau Des Étudiants) at IUT Aix-Marseille (Salon-de-Provence), representing over 300 engineering technology students. I co-managed student budgets, organized academic and social events, coordinated corporate relations, and led a delegation to the <strong>Assemblée Nationale</strong> in Paris.</p>\n<h4>AE ENSEEIHT — Candidate on the \"7xappeal\" List</h4>\n<p>Continuing my student engagement at ENSEEIHT, I am an active candidate on the <strong>7xappeal</strong> list for the <strong>AE (Association des Élèves)</strong> of INP-ENSEEIHT — the central student association coordinating all campus life and student clubs at N7.</p>\n<p>Within the <strong>7xappeal</strong> list, my involvement is centered on two key poles:</p>\n<ul>\n  <li><strong>Direction Artistique (Artistic Direction):</strong> Shaping visual identity, graphic design, promotional communication, and campus creative branding.</li>\n  <li><strong>BDA (Bureau Des Arts):</strong> Organizing cultural events, live music, arts exhibitions, and creative student workshops.</li>\n</ul>\n<p>This leadership engagement reflects my passion for campus community, team coordination, and creative communication alongside technical engineering studies.</p>",
+            "body": "<p>I served as <strong>Vice-President of the BDE</strong> (Bureau Des Étudiants) at IUT Aix-Marseille (Salon-de-Provence), representing over 300 engineering technology students. I co-managed student budgets, organized academic and social events, coordinated corporate relations, and led a student delegation to the <strong>Assemblée Nationale</strong> in Paris.</p>\n<p>I was also an active student organizer for the <strong>National GEII 2024 Colloquium</strong> in Marseille, supporting logistics and hosting university delegations from across France.</p>",
             "tags": [
               "BDE",
               "IUT Salon",
@@ -778,6 +786,37 @@
           ],
           "id": "civ_2",
           "status": "past"
+        },
+        {
+          "id": "civ_3",
+          "status": "ongoing",
+          "title": "AE ENSEEIHT — 7xappeal List & N7 Clubs (7Robot, N7 Racing Team)",
+          "desc": "Candidate on the 7xappeal list for the AE student union (Artistic Direction & BDA) and currently member of 7Robot and N7 Racing Team.",
+          "tags": [
+            "AE ENSEEIHT",
+            "7xappeal",
+            "7Robot",
+            "N7 Racing Team",
+            "Student Life"
+          ],
+          "article": {
+            "title": "AE ENSEEIHT — 7xappeal List, Artistic Direction, BDA & Technical Clubs",
+            "tag": "Civic Engagement & Student Union",
+            "body": "<p>Deeply engaged in the student community at ENSEEIHT, I am an active candidate on the <strong>7xappeal</strong> list for the <strong>AE (Association des Élèves)</strong> of INP-ENSEEIHT — the central student governing body coordinating campus life, cultural initiatives, and student clubs across N7.</p>\n<h4>Key roles within the 7xappeal campaign:</h4>\n<ul>\n  <li><strong>Artistic Direction (Direction Artistique):</strong> Shaping visual identity, graphic design, brand communication, posters, and creative campaigns for campus-wide events.</li>\n  <li><strong>Arts Bureau (BDA - Bureau des Arts):</strong> Planning and organizing cultural programming, live music performances, exhibitions, and hands-on creative workshops for students.</li>\n</ul>\n<h4>Active engagement in N7 technical clubs:</h4>\n<p>Alongside my AE candidacy, <strong>I am currently a member of both N7 Racing Team and 7Robot</strong>:</p>\n<ul>\n  <li><strong>N7 Racing Team:</strong> Engineering development for the Formula Student competition, focusing on electronic hardware integration, telemetry, and sensors.</li>\n  <li><strong>7Robot:</strong> Autonomous robotics engineering (French Robotics Cup), embedded programming, and hardware design.</li>\n</ul>\n<p>This dual creative and technical commitment reflects my dedication to team leadership, engineering passion, and campus vitality.</p>",
+            "links": [
+              {
+                "label": "INP-ENSEEIHT Website",
+                "url": "https://www.enseeiht.fr"
+              }
+            ],
+            "tags": [
+              "AE ENSEEIHT",
+              "7xappeal",
+              "7Robot",
+              "N7 Racing Team",
+              "Student Life"
+            ]
+          }
         }
       ]
     },
@@ -941,8 +980,8 @@
       },
       "Scouting": {
         "category": "Engagement & Leadership",
-        "description": "Over 10 years of active scouting leadership: designing youth education programs, crisis prevention, wilderness safety, and representing France at Roverway 2024 in Norway.",
-        "link": "https://www.scouts-europe.org"
+        "description": "Over 10 years of scouting commitment including Scout Leader at EDLN and EEDF: youth mentorship (Bundeslager 2026 in Germany with 11-17 youth unit, Roverway 2024 in Norway), wilderness safety and autonomous youth growth.",
+        "link": "https://www.edln.org"
       },
       "Chef Scout": {
         "category": "Role & Responsibility",
@@ -1749,23 +1788,29 @@
         },
         {
           "title": "Scoutisme",
-          "desc": "Chef Scout depuis plus de 10 ans — animation de projets éducatifs, encadrement d'équipes, Roverway 2024 en Norvège.",
+          "desc": "Chef Scout (EDLN, EEDF) — plus de 10 ans d'engagement, encadrement de jeunes (BuLa 2026 en Allemagne pour des 11-17 ans, Roverway 2024 en Norvège).",
           "article": {
             "title": "Scoutisme — Chef Scout",
             "tag": "Passion & Leadership",
-            "body": "<p>Je suis membre du <strong>CGEF (Corps des Guides et Scouts d'Europe — Fédération du Scoutisme Européen)</strong>. J'ai rejoint le scoutisme à l'âge de 10 ans en tant que Scout, et suis devenu Chef à 17 ans. Je suis bénévole comme Chef depuis. Le CGEF fait partie de la FSE (Fédération du Scoutisme Européen), membre du WOSM.</p><p>Je suis impliqué dans le scoutisme depuis plus de <strong>10 ans</strong>, en progressant jusqu'au rôle de <strong>Chef Scout</strong>. Ce rôle consiste à concevoir et animer des programmes éducatifs pour les jeunes : projets de plein air, activités citoyennes, défis en équipe.</p><p>Le point fort a été ma <strong>participation autonome à Roverway 2024</strong> — le rassemblement européen scout en Norvège — où j'ai collaboré avec des scouts de toute l'Europe pendant deux semaines de voyage et de projets partagés.</p><p>Le scoutisme a été ma principale école de leadership : prendre des décisions avec des informations incomplètes, motiver un groupe, et créer les conditions pour que chacun puisse progresser de façon autonome.</p>",
+            "body": "<p>Je suis membre des <strong>EDLN (Éclaireuses et Éclaireurs de la Nature)</strong>. J'ai rejoint le scoutisme à l'âge de <strong>10 ans</strong> en tant que scout, et suis devenu <strong>Chef à 17 ans</strong>. Je suis bénévole comme Chef depuis.</p>\n<p>J'ai également été <strong>Chef pendant un an aux EEDF (Éclaireuses et Éclaireurs de France)</strong>. Mon engagement associatif de plus de 10 ans consiste à concevoir et animer des programmes éducatifs pour les jeunes : projets de plein air, grands jeux en nature, sécurité en autonomie et pédagogie active.</p>\n<p>Parmi les temps forts majeurs de mon parcours de Chef et routier :</p>\n<ul>\n  <li><strong>Bundeslager (le BuLa en Allemagne — été 2026) :</strong> Chef d'unité encadrant et menant un camp international pour des jeunes de 11 à 17 ans, en pleine autonomie de vie en camp et échange interculturel.</li>\n  <li><strong>Roverway 2024 (Norvège — été 2024) :</strong> Participation autonome au rassemblement européen scout, collaborant avec des scouts de toute l'Europe pendant deux semaines d'expédition et de projets partagés dans les fjords.</li>\n</ul>\n<p>Le scoutisme a été ma principale école de leadership : prendre des décisions avec des informations incomplètes, motiver et souder un groupe, et créer les conditions pour que chaque jeune puisse progresser de façon autonome.</p>",
             "tags": [
               "Scoutisme",
+              "EDLN",
+              "EEDF",
               "Chef Scout",
-              "Leadership",
-              "Roverway 2024"
+              "BuLa 2026",
+              "Roverway 2024",
+              "Leadership"
             ]
           },
           "tags": [
             "Scoutisme",
+            "EDLN",
+            "EEDF",
             "Chef Scout",
-            "Leadership",
-            "Roverway 2024"
+            "BuLa 2026",
+            "Roverway 2024",
+            "Leadership"
           ],
           "id": "pass_3"
         },
@@ -1775,7 +1820,7 @@
           "article": {
             "title": "Espace & Aéronautique",
             "tag": "Passion",
-            "body": "<p>Mon intérêt pour l'espace et l'aéronautique remonte à l'obtention de mon <strong>BIA (Brevet d'Initiation Aéronautique)</strong>, couvrant la mécanique du vol, la navigation et les fondamentaux de l'ingénierie aérospatiale.</p>\n<p>Dès le <strong>semestre prochain</strong>, je rejoindrai <strong>Tolosat</strong> — le projet CubeSat étudiant mené conjointement par N7 (ENSEEIHT) et ISAE-SUPAERO. Tolosat vise à concevoir, construire et lancer un CubeSat 1U, offrant aux étudiants une expérience complète de mission spatiale. Mon profil microélectronique (chaînes de lecture CMOS, intégration FPGA) est directement applicable à l'électronique de charge utile.</p>\n<p>Je suis de près la mission <strong>Sentinel-2</strong> de l'ESA (Programme Copernicus) — des satellites d'observation optique multispectrale en accès libre. En tant que futur ingénieur systèmes spatiaux, comprendre la chaîne complète satellite → sol est fondamental dans ma vision professionnelle.</p>\n<p>Je suis également les clubs <strong>N7 Racing Team</strong> et <strong>7Robot</strong> à N7, et envisage d'en rejoindre un l'an prochain.</p>",
+            "body": "<p>Mon intérêt pour l'espace et l'aéronautique remonte à l'obtention de mon <strong>BIA (Brevet d'Initiation Aéronautique)</strong>, couvrant la mécanique du vol, la navigation et les fondamentaux de l'ingénierie aérospatiale.</p>\n<p>Dès le <strong>semestre prochain</strong>, je rejoindrai <strong>Tolosat</strong> — le projet CubeSat étudiant mené conjointement par l'ENSEEIHT et l'ISAE-SUPAERO. Tolosat vise à concevoir, construire et lancer un CubeSat 1U, offrant aux étudiants une expérience complète de mission spatiale. Mon profil microélectronique (chaînes de lecture de capteurs d'images CMOS, intégration FPGA et routines VHDL) est directement applicable à l'électronique de charge utile.</p>",
             "links": [
               {
                 "label": "Site Tolosat",
@@ -1783,13 +1828,11 @@
               }
             ],
             "tags": [
+              "BIA",
+              "Aéronautique",
               "Espace",
               "Tolosat",
-              "BIA",
-              "ISAE-SUPAERO",
-              "ESA",
-              "CubeSat",
-              "Sentinel-2"
+              "CubeSat"
             ]
           },
           "tags": [
@@ -1808,18 +1851,20 @@
       "desc": "Bénévolat, milieu associatif et engagement communautaire.",
       "items": [
         {
-          "title": "Scoutisme — Chef Scout (Toulouse)",
-          "desc": "Scout depuis mes 10 ans et Chef Scout. Actuellement chef de la tranche 14-17 ans à Toulouse. Auparavant chef de camps en France et en Allemagne.",
+          "title": "Scoutisme — Chef Scout EDLN & EEDF (Toulouse)",
+          "desc": "Chef Scout aux EDLN et ancien Chef EEDF — encadrement de jeunes de 11 à 17 ans au BuLa 2026 en Allemagne et Roverway 2024 en Norvège.",
           "article": {
-            "title": "Scoutisme — Un Engagement de Longue Date",
+            "title": "Scoutisme — Chef Scout EDLN & EEDF (Toulouse)",
             "tag": "Engagement Citoyen",
-            "body": "<p>Je suis engagé dans le scoutisme depuis l'âge de <strong>10 ans</strong>, et suis devenu <strong>Chef scout à 17 ans</strong> au sein du <strong>CGEF (Corps des Guides et Scouts d'Europe — Fédération du Scoutisme Européen)</strong>.</p>\n<p>Au fil des années, je suis passé de scout à chef de patrouille, puis à chef d'unité, organisant les activités d'année et les camps d'été en autonomie complète dans la nature, en France et à l'international. Principaux temps forts :</p>\n<ul>\n  <li><strong>Roverway 2024 (Norvège) :</strong> Marche en autonomie dans les fjords norvégiens avec un équipage international réunissant 5 000 scouts européens.</li>\n  <li><strong>Bundeslager (Allemagne) :</strong> Grand rassemblement international en Allemagne, renforçant l'échange interculturel et la vie collective.</li>\n  <li><strong>Service civique & solidarité :</strong> Maraudes hivernales, collectes alimentaires, entretien de sentiers forestiers et formation des jeunes à la sécurité et aux premiers secours.</li>\n</ul>\n<p>Cette responsabilité bénévole a développé mon sens de l'autonomie, ma gestion du stress, mon écoute et mon sens du devoir collectif.</p>",
+            "body": "<p>Je suis engagé dans le scoutisme depuis l'âge de <strong>10 ans</strong>, et suis devenu <strong>Chef scout à 17 ans</strong> au sein des <strong>EDLN (Éclaireuses et Éclaireurs de la Nature)</strong>. J'ai également exercé pendant un an comme Chef auprès des <strong>EEDF (Éclaireuses et Éclaireurs de France)</strong>.</p>\n<p>Au fil des années, j'ai progressé de scout à chef d'équipe, puis à chef d'unité, organisant les activités d'année et les camps d'été en autonomie complète dans la nature, en France et à l'international. Principaux temps forts :</p>\n<ul>\n  <li><strong>Bundeslager (le BuLa en Allemagne — été 2026) :</strong> Chef d'unité responsable d'un groupe de jeunes de 11 à 17 ans lors du grand rassemblement scout en Allemagne, assurant la pédagogie, la vie collective et la sécurité.</li>\n  <li><strong>Roverway 2024 (Norvège — été 2024) :</strong> Expédition en autonomie dans les fjords norvégiens avec un équipage international réunissant 5 000 scouts européens.</li>\n  <li><strong>Engagement citoyen & solidarité :</strong> Maraudes hivernales, chantiers nature, sensibilisation à l'environnement et formation des jeunes aux premiers secours et au vivre-ensemble.</li>\n</ul>\n<p>Cette responsabilité bénévole a forgé mon sens de l'autonomie, ma gestion du stress et des imprévus, mon écoute et mon engagement pour l'intérêt collectif.</p>",
             "tags": [
               "Scoutisme",
-              "Chef Scout",
-              "Leadership",
               "EDLN",
-              "Roverway 2024"
+              "EEDF",
+              "Chef Scout",
+              "BuLa 2026",
+              "Roverway 2024",
+              "Leadership"
             ],
             "links": [
               {
@@ -1842,10 +1887,12 @@
           },
           "tags": [
             "Scoutisme",
-            "Chef Scout",
-            "Leadership",
             "EDLN",
-            "Roverway 2024"
+            "EEDF",
+            "Chef Scout",
+            "BuLa 2026",
+            "Roverway 2024",
+            "Leadership"
           ],
           "id": "civ_0",
           "status": "ongoing"
@@ -1856,7 +1903,7 @@
           "article": {
             "title": "Vice-Président du BDE — IUT Salon",
             "tag": "Engagement Citoyen",
-            "body": "<p>J'ai été <strong>Vice-Président du BDE</strong> (Bureau Des Étudiants) à l'IUT d'Aix-Marseille (Salon-de-Provence), représentant plus de 300 étudiants en GEII. J'ai co-géré le budget associatif, organisé des événements académiques et festifs, coordonné les relations partenaires, et conduit une délégation à l'<strong>Assemblée Nationale</strong> à Paris.</p>\n<h4>AE ENSEEIHT — Candidat sur la liste « 7xappeal »</h4>\n<p>Poursuivant mon engagement étudiant à l'ENSEEIHT, je suis candidat actif sur la liste <strong>7xappeal</strong> pour l'<strong>AE (Association des Élèves)</strong> d'INP-ENSEEIHT — l'association centrale qui anime l'ensemble de la vie étudiante et des clubs de l'N7.</p>\n<p>Au sein de la liste <strong>7xappeal</strong>, mon investissement est ciblé sur deux pôles majeurs :</p>\n<ul>\n  <li><strong>Direction Artistique :</strong> Conception de l'identité visuelle, communication graphique, affiches événementielles et univers créatif du campus.</li>\n  <li><strong>BDA (Bureau Des Arts) :</strong> Organisation d'événements culturels, concerts, expositions et ateliers de création artistique pour les étudiants.</li>\n</ul>\n<p>Cet engagement associatif illustre ma volonté d'animer la vie de l'école, mes compétences en gestion d'équipe et ma créativité, en parfait équilibre avec mes études d'ingénieur.</p>",
+            "body": "<p>J'ai été <strong>Vice-Président du BDE</strong> (Bureau Des Étudiants) à l'IUT d'Aix-Marseille (Salon-de-Provence), représentant plus de 300 étudiants en GEII. J'ai co-géré le budget associatif, organisé des événements académiques et festifs, coordonné les relations partenaires, et conduit une délégation à l'<strong>Assemblée Nationale</strong> à Paris.</p>\n<p>J'ai également participé activement en tant qu'élève organisateur au <strong>Colloque National GEII 2024</strong> à Marseille, contribuant à la logistique d'accueil de délégations universitaires de toute la France.</p>",
             "tags": [
               "BDE",
               "IUT Salon",
@@ -1905,6 +1952,37 @@
           ],
           "id": "civ_2",
           "status": "past"
+        },
+        {
+          "id": "civ_3",
+          "status": "ongoing",
+          "title": "AE ENSEEIHT — Liste 7xappeal & Clubs N7 (7Robot, N7 Racing Team)",
+          "desc": "Candidat sur la liste 7xappeal pour l'AE (Direction Artistique & BDA) et actuellement membre de 7Robot et N7 Racing Team.",
+          "tags": [
+            "AE ENSEEIHT",
+            "7xappeal",
+            "7Robot",
+            "N7 Racing Team",
+            "Vie Étudiante"
+          ],
+          "article": {
+            "title": "AE ENSEEIHT — Liste 7xappeal, Direction Artistique, BDA & Clubs Techniques",
+            "tag": "Engagement Citoyen & Associatif",
+            "body": "<p>Très investi dans la dynamique étudiante et associative de l'ENSEEIHT, je suis candidat actif sur la liste <strong>7xappeal</strong> pour l'<strong>AE (Association des Élèves)</strong> de l'INP-ENSEEIHT — la structure centrale fédérant l'ensemble de la vie étudiante, des événements et des clubs de l'école.</p>\n<h4>Mes pôles d'action au sein de la liste 7xappeal :</h4>\n<ul>\n  <li><strong>Direction Artistique :</strong> Conception de l'identité visuelle, création des chartes graphiques, communication visuelle, affiches et supports promotionnels pour animer le campus.</li>\n  <li><strong>Bureau des Arts (BDA) :</strong> Coordination et organisation d'événements culturels, concerts, expositions et ateliers de création pour encourager la diversité artistique à l'école.</li>\n</ul>\n<h4>Engagement dans les clubs techniques de l'N7 :</h4>\n<p>En parallèle de ma candidature à l'AE, <strong>je suis actuellement à N7 Racing Team et 7Robot</strong> :</p>\n<ul>\n  <li><strong>N7 Racing Team :</strong> Conception et développement technique pour la compétition automobile étudiante Formula Student (intégration électronique et télémétrie).</li>\n  <li><strong>7Robot :</strong> Participation aux défis de robotique autonome de l'école (Coupe de France de Robotique), conception matérielle et programmation embarquée.</li>\n</ul>\n<p>Cet engagement associatif et technique allie créativité, esprit d'équipe, passion de l'ingénierie et leadership au service de la communauté N7.</p>",
+            "links": [
+              {
+                "label": "Site INP-ENSEEIHT",
+                "url": "https://www.enseeiht.fr"
+              }
+            ],
+            "tags": [
+              "AE ENSEEIHT",
+              "7xappeal",
+              "7Robot",
+              "N7 Racing Team",
+              "Vie Étudiante"
+            ]
+          }
         }
       ]
     },
@@ -2063,8 +2141,8 @@
       },
       "Scoutisme": {
         "category": "Engagement & Leadership",
-        "description": "Plus de 10 ans d'engagement bénévole dont plusieurs années comme Chef Scout : conception et animation de projets éducatifs, gestion de crise, sécurité en pleine nature et délégation française au Roverway 2024 en Norvège.",
-        "link": "https://www.scouts-europe.org"
+        "description": "Plus de 10 ans d'engagement dont Chef Scout aux EDLN et EEDF : encadrement de jeunes (BuLa 2026 en Allemagne pour des 11-17 ans, Roverway 2024 en Norvège), sécurité en pleine nature et autonomie.",
+        "link": "https://www.edln.org"
       },
       "Chef Scout": {
         "category": "Rôle & Responsabilité",
@@ -2289,7 +2367,6 @@
         "./images/proj_robot_concours_7.jpg",
         "./images/proj_robot_concours_8.jpg",
         "./images/proj_robot_concours_9.jpg",
-        "./images/proj_robot_analog.jpg",
         "./images/proj_robot_temp.jpg"
       ]
     },
@@ -2350,6 +2427,7 @@
       "image": "./images/proj_robot_son.jpg",
       "article_img": "./images/proj_robot_son.jpg",
       "gallery": [
+        "./images/proj_robot_analog.jpg",
         "./images/proj_robot_son.jpg",
         "./images/proj_robot_son_1.jpg",
         "./images/proj_robot_son_3.jpg",
@@ -2483,6 +2561,13 @@
         "./images/irnova_site.jpg",
         "./images/irnova_cleanroom.jpg",
         "./images/irnova_map.jpg"
+      ]
+    },
+    "civ_3": {
+      "image": "./images/logo_n7.png",
+      "article_img": "./images/logo_n7.png",
+      "gallery": [
+        "./images/logo_n7.png"
       ]
     }
   }
