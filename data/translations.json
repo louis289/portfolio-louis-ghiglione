@@ -55,7 +55,7 @@
     "welcome": {
       "tag": "E-Portfolio · INP N7 · 2026",
       "hero_name": "Louis<br/>Ghiglione",
-      "hero_sub": "Engineering student at ENSEEIHT (N7, 3EA) and apprentice microelectronics design engineer in Integrated Image Sensors (CIMI-DEOS) at ISAE-SUPAERO. Confirmed Summer 2027 international mobility (21 June – 17 September) at IRnova AB (Stockholm, Sweden).",
+      "hero_sub": "Engineering student at ENSEEIHT (N7, 3EA) and apprentice microelectronics design engineer in Integrated Image Sensors (CIMI-DEOS) at ISAE-SUPAERO.",
       "hero_cta": "Discover my profile →",
       "about_tag": "About me",
       "about_title": "Who am I?",
@@ -750,8 +750,12 @@
           "article": {
             "title": "Provençal Intelligence Agency — Park4Move",
             "tag": "Civic Engagement",
-            "body": "<p>As <strong>Secretary of the Provençal Intelligence Agency (PIA)</strong> — a student association of 10–20 committed students at IUT Salon-de-Provence — I contributed to the <strong>Park4Move</strong> project: an open-source connected urban mobility solution designed for people with reduced mobility (PMR) and the elderly.</p><p><strong>Association Objectives:</strong></p><ul><li>Improve local residents' quality of life in Salon-de-Provence through inclusive urban technology.</li><li>Build hands-on engineering skills and apply university knowledge in the field.</li><li>Collaborate with public institutions (City of Salon-de-Provence) and private partners.</li></ul><p><strong>Key Achievements:</strong></p><ul><li>Winner of the Aix-Marseille University <strong>Service Learning award</strong>.</li><li>Selected to represent AMU at the <strong>European Service Learning Forum in Bucharest</strong> (among 10 projects from 5 European universities).</li><li>Demonstrated Park4Move to the French Minister of Higher Education and local officials.</li></ul>",
+            "body": "<p>As <strong>Secretary of the Provençal Intelligence Agency (PIA)</strong> — a student association of 10–20 committed students at IUT Salon-de-Provence — I contributed to the <strong>Park4Move</strong> project: an open-source connected urban mobility solution designed for people with reduced mobility (PMR) and the elderly.</p><p><strong>Association Objectives:</strong></p><ul><li>Improve local residents' quality of life in Salon-de-Provence through inclusive urban technology.</li><li>Build hands-on engineering skills and apply university knowledge in the field.</li><li>Collaborate with public institutions (City of Salon-de-Provence) and private partners.</li></ul><p><strong>Key Achievements:</strong></p><ul><li>Winner of the Aix-Marseille University <strong>Service Learning award</strong>.</li><li>Selected to represent AMU at the <strong>European Service Learning Forum in Bucharest</strong> (among 10 projects from 5 European universities).</li><li>Demonstrated Park4Move to the French Minister of Higher Education and local officials.</li></ul><p><strong>Project Video:</strong> Watch the video presentation and field demonstration on <a href=\"https://www.youtube.com/watch?v=pqvNx-Vwr-8\" target=\"_blank\" rel=\"noopener\">YouTube</a>.</p>",
             "links": [
+              {
+                "label": "Watch Project Video (YouTube)",
+                "url": "https://www.youtube.com/watch?v=pqvNx-Vwr-8"
+              },
               {
                 "label": "park4move.fr",
                 "url": "https://park4move.fr"
@@ -1178,7 +1182,7 @@
     "welcome": {
       "tag": "E-Portfolio · INP N7 · 2026",
       "hero_name": "Louis<br/>Ghiglione",
-      "hero_sub": "Élève-Ingénieur à l'ENSEEIHT (N7, 3EA) et apprenti ingénieur conception microélectronique dans le groupe Capteurs d'Image Intégrés (CIMI-DEOS) à l'ISAE-SUPAERO. Mobilité internationale confirmée du 21 juin au 17 septembre 2027 chez IRnova AB (Stockholm, Suède).",
+      "hero_sub": "Élève-Ingénieur à l'ENSEEIHT (N7, 3EA) et apprenti ingénieur conception microélectronique dans le groupe Capteurs d'Image Intégrés (CIMI-DEOS) à l'ISAE-SUPAERO.",
       "hero_cta": "Découvrir mon profil →",
       "about_tag": "À propos",
       "about_title": "Qui suis-je ?",
@@ -1873,8 +1877,12 @@
           "article": {
             "title": "Provençal Intelligence Agency — Park4Move",
             "tag": "Engagement Citoyen",
-            "body": "<p>En tant que <strong>Secrétaire de la Provençal Intelligence Agency (PIA)</strong> — association étudiante de l'IUT de Salon-de-Provence regroupant 10 à 20 membres engagés — j'ai contribué au projet <strong>Park4Move</strong> : une solution open-source de mobilité urbaine connectée pour les PMR (Personnes à Mobilité Réduite) et les seniors.</p><p><strong>Objectifs de l'association :</strong></p><ul><li>Améliorer la qualité de vie des Salonais grâce à des solutions citoyennes accessibles.</li><li>Gagner en compétences techniques et mettre en pratique notre expérience universitaire.</li><li>Interagir activement avec des partenaires publics (Ville de Salon-de-Provence) et privés.</li></ul><p><strong>Réalisations clés :</strong></p><ul><li>Lauréat du prix <strong>Service Learning</strong> d'Aix-Marseille Université.</li><li>Sélectionné pour représenter AMU au <strong>Forum Européen de Service Learning à Bucarest</strong> (10 projets issus de 5 universités européennes).</li><li>Présentation officielle à la Ministre de l'Enseignement Supérieur et aux élus locaux.</li></ul>",
+            "body": "<p>En tant que <strong>Secrétaire de la Provençal Intelligence Agency (PIA)</strong> — association étudiante de l'IUT de Salon-de-Provence regroupant 10 à 20 membres engagés — j'ai contribué au projet <strong>Park4Move</strong> : une solution open-source de mobilité urbaine connectée pour les PMR (Personnes à Mobilité Réduite) et les seniors.</p><p><strong>Objectifs de l'association :</strong></p><ul><li>Améliorer la qualité de vie des Salonais grâce à des solutions citoyennes accessibles.</li><li>Gagner en compétences techniques et mettre en pratique notre expérience universitaire.</li><li>Interagir activement avec des partenaires publics (Ville de Salon-de-Provence) et privés.</li></ul><p><strong>Réalisations clés :</strong></p><ul><li>Lauréat du prix <strong>Service Learning</strong> d'Aix-Marseille Université.</li><li>Sélectionné pour représenter AMU au <strong>Forum Européen de Service Learning à Bucarest</strong> (10 projets issus de 5 universités européennes).</li><li>Présentation officielle à la Ministre de l'Enseignement Supérieur et aux élus locaux.</li></ul><p><strong>Vidéo du projet :</strong> Découvrez la présentation et la démonstration terrain sur <a href=\"https://www.youtube.com/watch?v=pqvNx-Vwr-8\" target=\"_blank\" rel=\"noopener\">YouTube</a>.</p>",
             "links": [
+              {
+                "label": "Voir la vidéo du projet (YouTube)",
+                "url": "https://www.youtube.com/watch?v=pqvNx-Vwr-8"
+              },
               {
                 "label": "park4move.fr",
                 "url": "https://park4move.fr"
@@ -2250,10 +2258,7 @@
       "article_img": "./images/proj_fare_3.jpg",
       "gallery": [
         "./images/proj_fare_3.jpg",
-        "./images/proj_fare_4.jpg",
-        "./images/proj_valise_balise_2.png",
-        "./images/proj_valise_balise_3.png",
-        "./images/proj_valise_balise_4.png"
+        "./images/proj_fare_4.jpg"
       ]
     },
     "proj_2": {
@@ -2279,7 +2284,6 @@
         "./images/proj_robot_concours_2.png",
         "./images/proj_robot_concours_4.png",
         "./images/proj_robot_concours_badge.jpg",
-        "./images/proj_robot_son.jpg",
         "./images/proj_robot_concours_5.jpg",
         "./images/proj_robot_concours_6.jpg",
         "./images/proj_robot_concours_7.jpg",
@@ -2350,7 +2354,6 @@
         "./images/proj_robot_son_1.jpg",
         "./images/proj_robot_son_3.jpg",
         "./images/proj_robot_son_4.jpeg",
-        "./images/proj_auto_moteur.png",
         "./images/proj_robot_son_pcb.jpg"
       ]
     },
@@ -2388,8 +2391,7 @@
       "article_img": "./images/passion_maker.jpg",
       "gallery": [
         "./images/passion_maker.jpg",
-        "./images/passion_maker_hyperion.mp4",
-        "./images/passion_maker_2.jpg"
+        "./images/passion_maker_hyperion.mp4"
       ]
     },
     "pass_3": {
@@ -2431,11 +2433,9 @@
       ]
     },
     "civ_1": {
-      "image": "./images/civic_bde_paris_2.jpg",
-      "article_img": "./images/civic_bde_paris_2.jpg",
+      "image": "./images/civic_bde_assemblee_nat.jpg",
+      "article_img": "./images/civic_bde_assemblee_nat.jpg",
       "gallery": [
-        "./images/civic_bde_paris_2.jpg",
-        "./images/civic_bde_paris.jpg",
         "./images/civic_bde_assemblee_nat.jpg",
         "./images/civic_bde_voyage_paris.jpg"
       ]
@@ -2447,8 +2447,7 @@
         "./images/civic_pia_banner.jpg",
         "./images/park4move_map.png",
         "./images/park4move_association.png",
-        "./images/park4move_fonctionnement.png",
-        "./images/civic_pia_engagement.jpg"
+        "./images/park4move_fonctionnement.png"
       ]
     },
     "car_0": {
@@ -2474,8 +2473,7 @@
       "image": "./images/passion_space_sentinel.jpg",
       "article_img": "./images/passion_space_sentinel.jpg",
       "gallery": [
-        "./images/passion_space_sentinel.jpg",
-        "./images/passion_space.jpg"
+        "./images/passion_space_sentinel.jpg"
       ]
     },
     "mob_0": {
