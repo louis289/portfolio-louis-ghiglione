@@ -105,8 +105,16 @@
           <p class="section-desc"   data-i18n="welcome.pitch_desc"></p>
         </div>
         <div class="pitch-card card">
-          <div class="placeholder-media" role="img" aria-label="Elevator pitch video placeholder">
-            <span data-i18n="welcome.pitch_placeholder"></span>
+          <div class="pitch-video-wrapper" style="max-width: 520px; margin: 0 auto; display: flex; flex-direction: column; align-items: center;">
+            <video 
+              src="./images/pitch_video.mp4" 
+              controls 
+              preload="metadata" 
+              playsinline
+              style="width: 100%; max-height: 620px; border-radius: var(--radius-md); box-shadow: 0 8px 24px rgba(0,0,0,0.3); background: #000;"
+            >
+              <p>Your browser does not support HTML5 video. Here is a <a href="./images/pitch_video.mp4">link to the video</a> instead.</p>
+            </video>
           </div>
         </div>
       </section>
